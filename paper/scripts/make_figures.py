@@ -119,14 +119,14 @@ def fig3():
     for _, r in t.iterrows(): ax.text(r['size'] * 100, 1.075, 'tie' if r.p < 0.05 else 'open', ha='center', fontsize=6, color=GREEN if r.p < 0.05 else RED)
     ax.set_xscale('log'); ax.set_xticks([10, 25, 50, 75, 100]); ax.set_xticklabels(['10', '25', '50', '75', '100']); ax.set_xlabel('Training data kept (%)'); ax.set_ylabel('Ratio (90% interval)'); ax.set_ylim(0.96, 1.09); ax.text(0.02, 0.04, 'tie: shown, open: not settled', transform=ax.transAxes, fontsize=6)
     b = pd.read_csv(F / 'v222/curves_panelB_rows_vs_best_simple.csv'); dp = pd.read_csv(F / 'v222/curves_panelC_deep_vs_best_simple.csv')
-    ax = fig.add_subplot(gs[0, 1]); letter(ax, 'b'); title(ax, 'Share of the best tuned simple row')
+    ax = fig.add_subplot(gs[0, 1]); letter(ax, 'b'); title(ax, 'Against the CV-picked simple model')
     lab = {'late_equal': 'LE', 'mrna_only_lr': 'MRNA', 'enet_concat': 'ENET', 'xgboost': 'XGB', 'l2_concat': 'L2C'}; cl = {'late_equal': BLUE, 'mrna_only_lr': ORANGE, 'enet_concat': GREEN, 'xgboost': GOLD, 'l2_concat': GREY}
     for k, n in lab.items():
         s = b[b.method == k].groupby('size').ratio_to_best_simple.mean(); ax.plot(s.index * 100, s.values, '-o', ms=2.5, color=cl[k], label=n)
     ds = {'mmdynamics': 'MMDynamics', 'tabpfnwide': 'TabPFN-Wide', 'cmgl': 'CMGL'}
     for k, n in ds.items():
         s = dp[dp.method == k].groupby('size').ratio.mean(); ax.plot(s.index * 100, s.values, '--s', ms=2.5, color=PURPLE, alpha={'mmdynamics': 1, 'tabpfnwide': 0.65, 'cmgl': 0.4}[k], label=n)
-    ax.set_xscale('log'); ax.set_xticks([10, 25, 50, 75, 100]); ax.set_xticklabels(['10', '25', '50', '75', '100']); ax.set_xlabel('Training data kept (%)'); ax.set_ylabel('Ratio to best simple row'); ax.legend(frameon=False, ncol=2, fontsize=6.2, loc='lower right', handletextpad=0.3, columnspacing=0.6)
+    ax.set_xscale('log'); ax.set_xticks([10, 25, 50, 75, 100]); ax.set_xticklabels(['10', '25', '50', '75', '100']); ax.set_xlabel('Training data kept (%)'); ax.set_ylabel('Ratio to CV-picked model'); ax.legend(frameon=False, ncol=2, fontsize=6.2, loc='lower right', handletextpad=0.3, columnspacing=0.6)
     ax = fig.add_subplot(gs[1, 0]); letter(ax, 'c'); title(ax, 'One omic missing')
     mm = pd.read_csv(F / 'v222/missing_panelA_share_kept_mean.csv'); order = [('late_equal', 'drop', 'LE, head left out'), ('late_equal', 'mask', 'LE, median fill'), ('enet_concat', 'mask', 'ENET, median fill'), ('enet_concat', 'refit', 'ENET, refit'),
                                                                              ('l2_concat', 'mask', 'L2C, median fill'), ('l2_concat', 'refit', 'L2C, refit'), ('xgboost', 'mask', 'XGB, median fill'), ('xgboost', 'refit', 'XGB, refit')]
@@ -234,11 +234,11 @@ def fig6():
     ax.set_facecolor('#d9d9d9'); cb = fig.colorbar(im, ax=ax, fraction=0.025, pad=0.012); cb.set_label('Macro-F1 (grey: not run)', fontsize=6.3); cb.ax.tick_params(labelsize=6.3); cb.outline.set_linewidth(0.4)
     ax.text(1.0, 1.02, 'star: best on the task', transform=ax.transAxes, ha='right', va='bottom', fontsize=6.3)
     dv = pd.read_csv(R / 'paper/numbers/deep_vs_best_simple.csv'); dg = pd.read_csv(F / 'v222/diablo_panelA_per_task.csv')
-    ax = fig.add_subplot(gs[1, 0:3]); letter(ax, 'b'); title(ax, 'Share of the best tuned simple model')
-    groups = [('MMDynamics', dv[dv.deep == 'mmdynamics'].ratio), ('CMGL', dv[dv.deep == 'cmgl'].ratio), ('TabPFN-Wide', dv[dv.deep == 'tabpfnwide'].ratio), ('MOGONET', dv[dv.deep == 'mogonet'].ratio), ('DIABLO', dg.ratio_best_simple)]
+    ax = fig.add_subplot(gs[1, 0:3]); letter(ax, 'b'); title(ax, 'Share of the best simple model')
+    groups = [('MMDynamics', dv[dv.deep == 'mmdynamics'].ratio), ('CMGL', dv[dv.deep == 'cmgl'].ratio), ('TabPFN-Wide', dv[dv.deep == 'tabpfnwide'].ratio), ('MOGONET', dv[dv.deep == 'mogonet'].ratio), ('DIABLO, CV pick', dg.ratio_best_simple)]
     ax.axhline(1, color='#555', lw=0.6, ls='--')
     for i, (n, y) in enumerate(groups):
-        ax.scatter(np.full(len(y), i) + np.random.default_rng(3).uniform(-0.2, 0.2, len(y)), y, s=6, color=PURPLE if n != 'DIABLO' else ORANGE, alpha=0.7, lw=0); ax.plot([i - 0.3, i + 0.3], [y.median()] * 2, color='k', lw=1.3)
+        ax.scatter(np.full(len(y), i) + np.random.default_rng(3).uniform(-0.2, 0.2, len(y)), y, s=6, color=PURPLE if not n.startswith('DIABLO') else ORANGE, alpha=0.7, lw=0); ax.plot([i - 0.3, i + 0.3], [y.median()] * 2, color='k', lw=1.3)
     ax.set_xticks(range(5)); ax.set_xticklabels([f'{n}\n({len(y)})' for n, y in groups], fontsize=6.1, rotation=35, ha='right'); ax.set_ylabel('Ratio (bar: median)')
     nz = pd.read_csv(F / 'stats_v218/fig_noise_v218_panel_a.csv'); nb = pd.read_csv(F / 'stats_v218/fig_noise_v218_panel_b.csv'); gc = {'design': BLUE, 'heldout': ORANGE, 'panel': GREEN}
     ax = fig.add_subplot(gs[1, 3:6]); letter(ax, 'c'); title(ax, 'Gap against chance')

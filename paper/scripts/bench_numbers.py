@@ -337,6 +337,17 @@ for k, gname in dict(Hold='heldout', Des='design', Pan='panel').items(): M[f'Xr{
 for k, r_ in dict(Enet='enet_concat', Mrna='mrna_only_lr', Le='LE', Stack='late_stack', Ltwo='l2_concat', Xgb='xgboost', Svm='svm_rbf', Cmgl='cmgl', Mmd='mmdynamics', Tab='tabpfnwide', Mog='mogonet').items(): M[f'Reg{k}'] = g(rg.loc[r_, 'mean_regret'], 4)
 M.update(DrvLe=g(J['S2_driver']['mean_regret_LE'], 4), DrvEnet=g(J['S2_driver']['mean_regret_ENET'], 4), DrvGap=g(J['S2_driver']['mean_regret_LE'] - J['S2_driver']['mean_regret_ENET'], 4),
          VEpiMrna=g((ep.top - ep.MRNA).mean(), 4), VDrvLe=g((dr.top - dr.LE).mean(), 4))
+# post hoc: primary test with the plain (non-cluster) standard error over tasks; other counts used in Methods
+_y = np.array(list(J['y'].values())); _n = len(_y); _se = _y.std(ddof=1) / np.sqrt(_n); _d = -np.log(MARGIN)
+_plo = stats.t.sf((_y.mean() + _d) / _se, _n - 1); _phi = stats.t.cdf((_y.mean() - _d) / _se, _n - 1)
+M.update(PlainSE=g(_se, 4), ClusterSE=g(J['primary']['se'], 4), PlainP=p2(max(_plo, _phi)), PlainDf=_n - 1,
+         MaskBenchN=M['TaskTcga'] - 1, FrGonePairShare=g(G1['pair_B']['share'], 3))
+# post hoc AUROC reading of the outside test (scripts/posthoc_auroc_v222.py)
+_A = json.load(open(R / 'docs/transfer_v222/posthoc_auroc_v222.json')); _ap = _A['primary_auroc']
+M.update(AucRatio=g(_ap['ratio']), AucLo=g(_ap['ci90_ratio'][0]), AucHi=g(_ap['ci90_ratio'][1]), AucP=g(_ap['p_tost'], 3), AucUp=_A['n_up'], AucDown=_A['n_down'],
+         AucMrna=g(_A['mean_auroc_mrna']), AucLe=g(_A['mean_auroc_le']))
+assert M['MaskBenchN'] + M['VNew'] == M['MaskN'] and max(_plo, _phi) < 0.05
+print('plain SE one-sided p: low', _plo, 'high', _phi)
 json.dump({'inner_cv_pick': M['VInner'], 'outside_p': M['VOutP'], 'rho_mr': M['RhoMR'], 'rho_rp': M['RhoRP'], 'rho_mp': M['RhoMP'], 'well_n': M['WellN'],
            'cohort_counts': pd.Series([S['S10'][t]['cohort'] for t in tasks]).value_counts().to_dict(), 'ten_n': int(M['TenN']), 'tier_n': int(M['TierN']), 'tier_coh': int(M['TierCoh']),
            'wd_tasks': int(M['TaskDes'])}, open(OUT / 'figure_numbers.json', 'w'), indent=1)

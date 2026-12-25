@@ -90,25 +90,27 @@ def s4():
     d = pd.read_csv(F / 'v222/diablo_panelA_per_task.csv').sort_values('ratio_best_simple').reset_index(drop=True)
     fig, ax = plt.subplots(1, 2, figsize=(W, 3.4), gridspec_kw={'wspace': 0.32, 'width_ratios': [1.6, 1]})
     a = ax[0]; a.bar(range(len(d)), d.ratio_best_simple, color=[ORANGE if x else PURPLE for x in d.diablo_is_best], width=0.8); a.axhline(1, color='#555', lw=0.6, ls='--')
-    a.set_xticks(range(len(d))); a.set_xticklabels(d.task, rotation=90, fontsize=4.6); a.set_ylabel('DIABLO macro-F1 / best tuned simple row'); title(a, 'Per task'); letter(a, 'a')
+    a.set_xticks(range(len(d))); a.set_xticklabels(d.task, rotation=90, fontsize=4.6); a.set_ylabel('DIABLO / CV-picked simple model'); title(a, 'Per task'); letter(a, 'a')
     b = ax[1]; b.scatter(d.ratio_le, d.ratio_best_simple, s=10, color=PURPLE, lw=0, alpha=0.85); m = [0, max(1.05, d.ratio_le.max(), d.ratio_best_simple.max())]; b.plot(m, m, color='#555', lw=0.6, ls='--')
-    b.set_xlabel('DIABLO / late fusion'); b.set_ylabel('DIABLO / best tuned simple row'); title(b, 'Two reference rows'); letter(b, 'b')
+    b.set_xlabel('DIABLO / late fusion'); b.set_ylabel('DIABLO / CV-picked simple model'); title(b, 'Two reference rows'); letter(b, 'b')
     save(fig, 'figS4')
     return len(d)
 
 # ---------------------------------------------------------------- S5 outside check of the class rule and mRNA-only tier
+# same names as LAB in make_additional_files.py
+TIER_NAMES = {'y_coad_cit': 'genomic subtype (GSE39582)', 'y_coad_cptac2': 'microsatellite instability (CPTAC-2)', 'y_stad_acrg': 'molecular subtype (ACRG)', 'y_stad_lauren_acrg': 'Lauren type (ACRG)', 'y_stad_grade_acrg': 'grade (ACRG)', 'y_brca_lob_metabric': 'ductal against lobular (METABRIC)', 'y_lgg_cgga_grade': 'grade (CGGA)', 'y_lgg_idh_cgga': 'IDH mutation (CGGA)', 'y_lgg_codel_cgga': '1p/19q codeletion (CGGA)'}
 def s5():
     V = json.load(open(R / 'artifacts/transfer_v220_scored/scored_v220.json')); pa = pd.read_csv(F / 'v220/panel_a.csv'); nl = pd.read_csv(F / 'v220/panel_b.csv').iloc[:, 0]
-    fig = plt.figure(figsize=(W, 3.3)); gs = fig.add_gridspec(1, 3, wspace=0.75, width_ratios=[1, 1, 1.15])
+    fig = plt.figure(figsize=(W, 5.6)); gs = fig.add_gridspec(2, 2, wspace=0.35, hspace=0.75, height_ratios=[1, 0.75])
     names = {'LE': 'LE', 'ENET': 'ENET', 'XGB': 'XGB', 'MRNA': 'MRNA', 'L2C': 'L2C'}; cols = {'LE': ORANGE, 'ENET': BLUE, 'XGB': GOLD, 'MRNA': GREEN, 'L2C': PURPLE}
-    a = fig.add_subplot(gs[0])
+    a = fig.add_subplot(gs[0, 0])
     for r in names: x = pa[pa.row == r]; a.scatter(x.macro_f1_tcga, x.macro_f1_outside, s=9, color=cols[r], lw=0, alpha=0.85, label=r)
     a.plot([0.3, 1], [0.3, 1], color='#555', lw=0.6, ls='--'); a.set_xlabel('Macro-F1 in TCGA'); a.set_ylabel('Macro-F1 outside TCGA'); a.legend(frameon=False, ncol=3, loc='upper center', bbox_to_anchor=(0.45, -0.2), fontsize=6.2, handletextpad=0.1, columnspacing=0.5); title(a, 'Inside against outside'); letter(a, 'a')
-    b = fig.add_subplot(gs[1]); b.hist(nl, bins=40, color='#c9c9c9'); b.axvline(V['primary']['T'], color=RED, lw=1); top = b.get_ylim()[1]; b.set_ylim(0, top * 1.3); b.lines[-1].set_ydata([0, 1 / 1.3]); b.text(0.5, 0.98, f"observed (red): p = {V['primary']['p']:.2f}", transform=b.transAxes, color=RED, fontsize=6.2, ha='center', va='top')
+    b = fig.add_subplot(gs[0, 1]); b.hist(nl, bins=40, color='#c9c9c9'); b.axvline(V['primary']['T'], color=RED, lw=1); top = b.get_ylim()[1]; b.set_ylim(0, top * 1.3); b.lines[-1].set_ydata([0, 1 / 1.3]); b.text(0.5, 0.98, f"observed (red): p = {V['primary']['p']:.2f}", transform=b.transAxes, color=RED, fontsize=6.2, ha='center', va='top')
     b.set_xlabel('Mean regret under shuffled classes'); b.set_ylabel('Shuffles'); title(b, 'Class shuffles'); letter(b, 'b')
-    c = fig.add_subplot(gs[2]); t1 = pd.DataFrame([{'task': t, 'platform': V['S3'][t]['platform'], 'share': V['S3'][t]['outside'] / V['S3'][t]['tcga']} for t in V['T1']]).sort_values(['platform', 'share']).reset_index(drop=True)
-    c.barh(range(len(t1)), t1.share, color=[ORANGE if p == 'array' else BLUE for p in t1.platform], height=0.7); c.axvline(1, color='#555', lw=0.6, ls='--'); c.set_yticks(range(len(t1))); c.set_yticklabels(t1.task.str.replace('y_', ''), fontsize=5.6)
-    c.set_xlabel('Share of the TCGA score kept'); title(c, 'mRNA-only tier'); letter(c, 'c', dx=-0.5)
+    c = fig.add_subplot(gs[1, :]); t1 = pd.DataFrame([{'task': t, 'platform': V['S3'][t]['platform'], 'share': V['S3'][t]['outside'] / V['S3'][t]['tcga']} for t in V['T1']]).sort_values(['platform', 'share']).reset_index(drop=True)
+    c.barh(range(len(t1)), t1.share, color=[ORANGE if p == 'array' else BLUE for p in t1.platform], height=0.7); c.axvline(1, color='#555', lw=0.6, ls='--'); c.set_yticks(range(len(t1))); c.set_yticklabels(t1.task.map(TIER_NAMES), fontsize=5.6)
+    c.set_xlabel('Share of the TCGA score kept'); title(c, 'mRNA-only tier'); letter(c, 'c')
     from matplotlib.patches import Patch
     c.legend(handles=[Patch(color=BLUE, label='RNA-seq'), Patch(color=ORANGE, label='Array')], frameon=False, loc='upper center', bbox_to_anchor=(0.4, -0.2), ncol=2, fontsize=5.8)
     save(fig, 'figS5')

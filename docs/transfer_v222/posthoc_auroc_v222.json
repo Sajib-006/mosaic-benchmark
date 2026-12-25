@@ -1,0 +1,175 @@
+{
+ "note": "post hoc, descriptive; AUROC reading of the v222 primary test",
+ "primary_auroc": {
+  "mu": 0.0213709081776438,
+  "ratio": 1.0216009015025844,
+  "se": 0.01002333834053353,
+  "df": 6,
+  "p_low": 0.00017499031724799163,
+  "p_high": 0.01223464091672219,
+  "p_tost": 0.01223464091672219,
+  "ci90_ratio": [
+   1.0018955490554164,
+   1.0416938202139534
+  ],
+  "n": 30,
+  "cohorts": 7
+ },
+ "verdict_rule_of_plan": "EQUIVALENT",
+ "n_up": 19,
+ "n_down": 11,
+ "mean_auroc_mrna": 0.8278584190843765,
+ "mean_auroc_le": 0.8123433056467656,
+ "per_task": {
+  "z_luad_tp53": {
+   "mrna_only_lr": 0.8811226869849168,
+   "late_equal": 0.8716373814336806,
+   "n": 227
+  },
+  "z_luad_kras": {
+   "mrna_only_lr": 0.8798557158712542,
+   "late_equal": 0.8847576766555679,
+   "n": 227
+  },
+  "z_luad_egfr": {
+   "mrna_only_lr": 0.8897521272660007,
+   "late_equal": 0.873196448390677,
+   "n": 227
+  },
+  "z_luad_stk11": {
+   "mrna_only_lr": 0.9656357388316151,
+   "late_equal": 0.9765698219306467,
+   "n": 227
+  },
+  "z_luad_keap1": {
+   "mrna_only_lr": 0.9802955665024631,
+   "late_equal": 0.9554597701149427,
+   "n": 227
+  },
+  "z_luad_cdkn2adel": {
+   "mrna_only_lr": 0.9257046568627451,
+   "late_equal": 0.8665747549019608,
+   "n": 226
+  },
+  "z_lusc_cdkn2adel": {
+   "mrna_only_lr": 0.9125258799171843,
+   "late_equal": 0.855072463768116,
+   "n": 107
+  },
+  "z_lusc_sox2amp": {
+   "mrna_only_lr": 0.8419913419913421,
+   "late_equal": 0.8367965367965368,
+   "n": 107
+  },
+  "z_lusc_kmt2d": {
+   "mrna_only_lr": 0.644927536231884,
+   "late_equal": 0.682712215320911,
+   "n": 107
+  },
+  "z_lusc_pik3caamp": {
+   "mrna_only_lr": 0.8518518518518517,
+   "late_equal": 0.8627730294396961,
+   "n": 107
+  },
+  "z_kirc_pbrm1": {
+   "mrna_only_lr": 0.9118039664378337,
+   "late_equal": 0.9083714721586574,
+   "n": 221
+  },
+  "z_kirc_setd2": {
+   "mrna_only_lr": 0.9589193190229459,
+   "late_equal": 0.9587342709104367,
+   "n": 221
+  },
+  "z_kirc_bap1": {
+   "mrna_only_lr": 0.9621048850574713,
+   "late_equal": 0.9707255747126436,
+   "n": 221
+  },
+  "z_kirc_grade": {
+   "mrna_only_lr": 0.6666838049417101,
+   "late_equal": 0.678932412098109,
+   "n": 203
+  },
+  "z_ucec_pten": {
+   "mrna_only_lr": 0.8526674937965261,
+   "late_equal": 0.8485318444995863,
+   "n": 238
+  },
+  "z_ucec_tp53": {
+   "mrna_only_lr": 0.9132958801498128,
+   "late_equal": 0.9032771535580524,
+   "n": 238
+  },
+  "z_ucec_ctnnb1": {
+   "mrna_only_lr": 0.9253890618052467,
+   "late_equal": 0.9340151178301468,
+   "n": 238
+  },
+  "z_ucec_arid1a": {
+   "mrna_only_lr": 0.9155539772727272,
+   "late_equal": 0.8950994318181817,
+   "n": 238
+  },
+  "z_ucec_pik3ca": {
+   "mrna_only_lr": 0.5970224759702246,
+   "late_equal": 0.5759919057599191,
+   "n": 238
+  },
+  "z_ucec_kras": {
+   "mrna_only_lr": 0.8201329022988505,
+   "late_equal": 0.8093570402298851,
+   "n": 238
+  },
+  "z_stad_tp53": {
+   "mrna_only_lr": 0.8088180112570357,
+   "late_equal": 0.8125703564727955,
+   "n": 147
+  },
+  "z_stad_arid1a": {
+   "mrna_only_lr": 0.9246746746746747,
+   "late_equal": 0.9006506506506508,
+   "n": 147
+  },
+  "z_stad_pik3ca": {
+   "mrna_only_lr": 0.8305084745762712,
+   "late_equal": 0.8308007013442431,
+   "n": 147
+  },
+  "z_hnsc_fat1": {
+   "mrna_only_lr": 0.5967078189300412,
+   "late_equal": 0.5637860082304527,
+   "n": 105
+  },
+  "z_hnsc_notch1": {
+   "mrna_only_lr": 0.6258309591642924,
+   "late_equal": 0.6172839506172839,
+   "n": 105
+  },
+  "z_hnsc_cdkn2a": {
+   "mrna_only_lr": 0.6869522882181109,
+   "late_equal": 0.6285296981499514,
+   "n": 105
+  },
+  "z_paad_tp53": {
+   "mrna_only_lr": 0.783157894736842,
+   "late_equal": 0.7852631578947369,
+   "n": 140
+  },
+  "z_paad_smad4": {
+   "mrna_only_lr": 0.7422958397534669,
+   "late_equal": 0.6093990755007704,
+   "n": 140
+  },
+  "z_paad_kras": {
+   "mrna_only_lr": 0.8663793103448276,
+   "late_equal": 0.8688936781609196,
+   "n": 140
+  },
+  "z_paad_cdkn2a": {
+   "mrna_only_lr": 0.6731904318111215,
+   "late_equal": 0.6045355700528114,
+   "n": 140
+  }
+ }
+}
