@@ -1,0 +1,47 @@
+p_Dedifferentiated liposarcoma,p_Leiomyosarcoma (LMS),p_Myxofibrosarcoma,p_UPS,dataset,fold,method,idx,truth
+,,,,f_sarc_hist,7,mmdynamics,5,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,9,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,14,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,17,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,21,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,22,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,24,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,25,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,31,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,40,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,43,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,49,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,55,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,58,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,64,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,76,Myxofibrosarcoma
+,,,,f_sarc_hist,7,mmdynamics,83,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,86,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,90,UPS
+,,,,f_sarc_hist,7,mmdynamics,96,UPS
+,,,,f_sarc_hist,7,mmdynamics,108,UPS
+,,,,f_sarc_hist,7,mmdynamics,113,UPS
+,,,,f_sarc_hist,7,mmdynamics,116,UPS
+,,,,f_sarc_hist,7,mmdynamics,117,UPS
+,,,,f_sarc_hist,7,mmdynamics,120,Myxofibrosarcoma
+,,,,f_sarc_hist,7,mmdynamics,124,Myxofibrosarcoma
+,,,,f_sarc_hist,7,mmdynamics,125,Myxofibrosarcoma
+,,,,f_sarc_hist,7,mmdynamics,126,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,127,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,129,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,131,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,133,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,139,UPS
+,,,,f_sarc_hist,7,mmdynamics,140,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,145,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,159,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,163,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,167,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,192,UPS
+,,,,f_sarc_hist,7,mmdynamics,194,Dedifferentiated liposarcoma
+,,,,f_sarc_hist,7,mmdynamics,198,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,220,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,222,UPS
+,,,,f_sarc_hist,7,mmdynamics,225,Myxofibrosarcoma
+,,,,f_sarc_hist,7,mmdynamics,226,Leiomyosarcoma (LMS)
+,,,,f_sarc_hist,7,mmdynamics,227,UPS

@@ -1,0 +1,11 @@
+{
+  "host": "fal151",
+  "n_cpu": 32,
+  "python": "3.12.1",
+  "torch": "2.5.1+cu121",
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "gpu": "Tesla T4",
+  "cuda_visible": "0",
+  "note": "shared server; timings are bookkeeping only"
+}

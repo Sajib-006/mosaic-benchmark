@@ -1,0 +1,445 @@
+{
+ "summary": {
+  "tasks": 48,
+  "flagged": 5,
+  "share": 0.104,
+  "K6": false,
+  "patients_with_tumor_aliquots_in_two_plexes": 78,
+  "mean_bal_acc": 0.487,
+  "mean_bal_acc_permuted": 0.494
+ },
+ "tasks": [
+  {
+   "task": "z_luad_tp53",
+   "cohort": "luad",
+   "n": 104,
+   "plexes": 25,
+   "bal_acc_plex": 0.481,
+   "bal_acc_permuted": 0.534,
+   "flag": false
+  },
+  {
+   "task": "z_luad_kras",
+   "cohort": "luad",
+   "n": 104,
+   "plexes": 25,
+   "bal_acc_plex": 0.456,
+   "bal_acc_permuted": 0.487,
+   "flag": false
+  },
+  {
+   "task": "z_luad_egfr",
+   "cohort": "luad",
+   "n": 104,
+   "plexes": 25,
+   "bal_acc_plex": 0.555,
+   "bal_acc_permuted": 0.469,
+   "flag": false
+  },
+  {
+   "task": "z_luad_nkx21amp",
+   "cohort": "luad",
+   "n": 105,
+   "plexes": 25,
+   "bal_acc_plex": 0.531,
+   "bal_acc_permuted": 0.494,
+   "flag": false
+  },
+  {
+   "task": "z_luad_grade",
+   "cohort": "luad",
+   "n": 104,
+   "plexes": 25,
+   "bal_acc_plex": 0.375,
+   "bal_acc_permuted": 0.51,
+   "flag": false
+  },
+  {
+   "task": "z_luad_stage",
+   "cohort": "luad",
+   "n": 106,
+   "plexes": 25,
+   "bal_acc_plex": 0.426,
+   "bal_acc_permuted": 0.519,
+   "flag": false
+  },
+  {
+   "task": "z_lusc_sox2amp",
+   "cohort": "lusc",
+   "n": 108,
+   "plexes": 22,
+   "bal_acc_plex": 0.607,
+   "bal_acc_permuted": 0.466,
+   "flag": true
+  },
+  {
+   "task": "z_lusc_kmt2d",
+   "cohort": "lusc",
+   "n": 108,
+   "plexes": 22,
+   "bal_acc_plex": 0.496,
+   "bal_acc_permuted": 0.549,
+   "flag": false
+  },
+  {
+   "task": "z_lusc_pik3caamp",
+   "cohort": "lusc",
+   "n": 108,
+   "plexes": 22,
+   "bal_acc_plex": 0.612,
+   "bal_acc_permuted": 0.585,
+   "flag": true
+  },
+  {
+   "task": "z_lusc_grade",
+   "cohort": "lusc",
+   "n": 105,
+   "plexes": 22,
+   "bal_acc_plex": 0.486,
+   "bal_acc_permuted": 0.406,
+   "flag": false
+  },
+  {
+   "task": "z_lusc_stage",
+   "cohort": "lusc",
+   "n": 105,
+   "plexes": 22,
+   "bal_acc_plex": 0.092,
+   "bal_acc_permuted": 0.479,
+   "flag": false
+  },
+  {
+   "task": "z_kirc_vhl",
+   "cohort": "kirc",
+   "n": 103,
+   "plexes": 23,
+   "bal_acc_plex": 0.512,
+   "bal_acc_permuted": 0.392,
+   "flag": false
+  },
+  {
+   "task": "z_kirc_pbrm1",
+   "cohort": "kirc",
+   "n": 103,
+   "plexes": 23,
+   "bal_acc_plex": 0.671,
+   "bal_acc_permuted": 0.528,
+   "flag": true
+  },
+  {
+   "task": "z_kirc_grade",
+   "cohort": "kirc",
+   "n": 103,
+   "plexes": 23,
+   "bal_acc_plex": 0.496,
+   "bal_acc_permuted": 0.387,
+   "flag": false
+  },
+  {
+   "task": "z_kirc_stage",
+   "cohort": "kirc",
+   "n": 103,
+   "plexes": 23,
+   "bal_acc_plex": 0.516,
+   "bal_acc_permuted": 0.471,
+   "flag": false
+  },
+  {
+   "task": "z_gbm_egframp",
+   "cohort": "gbm",
+   "n": 99,
+   "plexes": 11,
+   "bal_acc_plex": 0.519,
+   "bal_acc_permuted": 0.453,
+   "flag": false
+  },
+  {
+   "task": "z_gbm_cdkn2adel",
+   "cohort": "gbm",
+   "n": 99,
+   "plexes": 11,
+   "bal_acc_plex": 0.493,
+   "bal_acc_permuted": 0.503,
+   "flag": false
+  },
+  {
+   "task": "z_gbm_pten",
+   "cohort": "gbm",
+   "n": 99,
+   "plexes": 11,
+   "bal_acc_plex": 0.542,
+   "bal_acc_permuted": 0.628,
+   "flag": false
+  },
+  {
+   "task": "z_gbm_tp53",
+   "cohort": "gbm",
+   "n": 99,
+   "plexes": 11,
+   "bal_acc_plex": 0.494,
+   "bal_acc_permuted": 0.533,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_pten",
+   "cohort": "ucec",
+   "n": 95,
+   "plexes": 16,
+   "bal_acc_plex": 0.425,
+   "bal_acc_permuted": 0.391,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_tp53",
+   "cohort": "ucec",
+   "n": 95,
+   "plexes": 16,
+   "bal_acc_plex": 0.572,
+   "bal_acc_permuted": 0.49,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_ctnnb1",
+   "cohort": "ucec",
+   "n": 95,
+   "plexes": 16,
+   "bal_acc_plex": 0.475,
+   "bal_acc_permuted": 0.453,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_arid1a",
+   "cohort": "ucec",
+   "n": 95,
+   "plexes": 16,
+   "bal_acc_plex": 0.396,
+   "bal_acc_permuted": 0.634,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_pik3ca",
+   "cohort": "ucec",
+   "n": 95,
+   "plexes": 16,
+   "bal_acc_plex": 0.486,
+   "bal_acc_permuted": 0.537,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_kras",
+   "cohort": "ucec",
+   "n": 95,
+   "plexes": 16,
+   "bal_acc_plex": 0.478,
+   "bal_acc_permuted": 0.472,
+   "flag": false
+  },
+  {
+   "task": "z_ucec_grade",
+   "cohort": "ucec",
+   "n": 94,
+   "plexes": 16,
+   "bal_acc_plex": 0.445,
+   "bal_acc_permuted": 0.448,
+   "flag": false
+  },
+  {
+   "task": "z_hnsc_fat1",
+   "cohort": "hnsc",
+   "n": 107,
+   "plexes": 19,
+   "bal_acc_plex": 0.564,
+   "bal_acc_permuted": 0.502,
+   "flag": false
+  },
+  {
+   "task": "z_hnsc_notch1",
+   "cohort": "hnsc",
+   "n": 107,
+   "plexes": 19,
+   "bal_acc_plex": 0.41,
+   "bal_acc_permuted": 0.502,
+   "flag": false
+  },
+  {
+   "task": "z_hnsc_cdkn2a",
+   "cohort": "hnsc",
+   "n": 107,
+   "plexes": 19,
+   "bal_acc_plex": 0.601,
+   "bal_acc_permuted": 0.527,
+   "flag": true
+  },
+  {
+   "task": "z_hnsc_ccnd1amp",
+   "cohort": "hnsc",
+   "n": 108,
+   "plexes": 19,
+   "bal_acc_plex": 0.504,
+   "bal_acc_permuted": 0.492,
+   "flag": false
+  },
+  {
+   "task": "z_hnsc_stage",
+   "cohort": "hnsc",
+   "n": 108,
+   "plexes": 19,
+   "bal_acc_plex": 0.523,
+   "bal_acc_permuted": 0.514,
+   "flag": false
+  },
+  {
+   "task": "z_hnsc_nodal",
+   "cohort": "hnsc",
+   "n": 83,
+   "plexes": 19,
+   "bal_acc_plex": 0.451,
+   "bal_acc_permuted": 0.395,
+   "flag": false
+  },
+  {
+   "task": "z_paad_smad4",
+   "cohort": "paad",
+   "n": 105,
+   "plexes": 24,
+   "bal_acc_plex": 0.464,
+   "bal_acc_permuted": 0.469,
+   "flag": false
+  },
+  {
+   "task": "z_paad_cdkn2a",
+   "cohort": "paad",
+   "n": 105,
+   "plexes": 24,
+   "bal_acc_plex": 0.427,
+   "bal_acc_permuted": 0.451,
+   "flag": false
+  },
+  {
+   "task": "z_paad_grade",
+   "cohort": "paad",
+   "n": 105,
+   "plexes": 24,
+   "bal_acc_plex": 0.621,
+   "bal_acc_permuted": 0.444,
+   "flag": true
+  },
+  {
+   "task": "z_paad_stage",
+   "cohort": "paad",
+   "n": 101,
+   "plexes": 24,
+   "bal_acc_plex": 0.536,
+   "bal_acc_permuted": 0.529,
+   "flag": false
+  },
+  {
+   "task": "z_brca_tp53",
+   "cohort": "brca",
+   "n": 121,
+   "plexes": 15,
+   "bal_acc_plex": 0.457,
+   "bal_acc_permuted": 0.499,
+   "flag": false
+  },
+  {
+   "task": "z_brca_pik3ca",
+   "cohort": "brca",
+   "n": 121,
+   "plexes": 15,
+   "bal_acc_plex": 0.582,
+   "bal_acc_permuted": 0.491,
+   "flag": false
+  },
+  {
+   "task": "z_brca_mycamp",
+   "cohort": "brca",
+   "n": 112,
+   "plexes": 15,
+   "bal_acc_plex": 0.487,
+   "bal_acc_permuted": 0.49,
+   "flag": false
+  },
+  {
+   "task": "z_brca_stage",
+   "cohort": "brca",
+   "n": 109,
+   "plexes": 14,
+   "bal_acc_plex": 0.441,
+   "bal_acc_permuted": 0.347,
+   "flag": false
+  },
+  {
+   "task": "z_brca_nodal",
+   "cohort": "brca",
+   "n": 107,
+   "plexes": 14,
+   "bal_acc_plex": 0.35,
+   "bal_acc_permuted": 0.601,
+   "flag": false
+  },
+  {
+   "task": "z_coad_apc",
+   "cohort": "coad",
+   "n": 96,
+   "plexes": 22,
+   "bal_acc_plex": 0.477,
+   "bal_acc_permuted": 0.48,
+   "flag": false
+  },
+  {
+   "task": "z_coad_tp53",
+   "cohort": "coad",
+   "n": 96,
+   "plexes": 22,
+   "bal_acc_plex": 0.516,
+   "bal_acc_permuted": 0.559,
+   "flag": false
+  },
+  {
+   "task": "z_coad_kras",
+   "cohort": "coad",
+   "n": 96,
+   "plexes": 22,
+   "bal_acc_plex": 0.427,
+   "bal_acc_permuted": 0.567,
+   "flag": false
+  },
+  {
+   "task": "z_coad_pik3ca",
+   "cohort": "coad",
+   "n": 96,
+   "plexes": 22,
+   "bal_acc_plex": 0.353,
+   "bal_acc_permuted": 0.384,
+   "flag": false
+  },
+  {
+   "task": "z_coad_stage",
+   "cohort": "coad",
+   "n": 96,
+   "plexes": 22,
+   "bal_acc_plex": 0.488,
+   "bal_acc_permuted": 0.597,
+   "flag": false
+  },
+  {
+   "task": "z_coad_nodal",
+   "cohort": "coad",
+   "n": 96,
+   "plexes": 22,
+   "bal_acc_plex": 0.553,
+   "bal_acc_permuted": 0.522,
+   "flag": false
+  },
+  {
+   "task": "z_ov_mycamp",
+   "cohort": "ov",
+   "n": 78,
+   "plexes": 23,
+   "bal_acc_plex": 0.496,
+   "bal_acc_permuted": 0.535,
+   "flag": false
+  }
+ ]
+}

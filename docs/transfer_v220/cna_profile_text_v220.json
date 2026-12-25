@@ -1,0 +1,10 @@
+{
+ "ohnca_cptac_gdc": {
+  "name": "Putative copy-number alterations from GISTIC",
+  "description": "Putative copy-number from GISTIC 2.0. Values: -2 = homozygous deletion; -1 = hemizygous deletion; 0 = neutral / no change; 1 = gain; 2 = high level amplification."
+ },
+ "pancreas_cptac_gdc": {
+  "name": "Putative copy-number alterations from GISTIC",
+  "description": "Putative copy-number from GISTIC 2.0. Values: -2 = homozygous deletion; -1 = hemizygous deletion; 0 = neutral / no change; 1 = gain; 2 = high level amplification."
+ }
+}

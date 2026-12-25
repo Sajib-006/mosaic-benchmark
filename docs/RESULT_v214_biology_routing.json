@@ -1,0 +1,121 @@
+{
+ "main": {
+  "mean_regret": {
+   "BRM": 0.017434681182833135,
+   "LE": 0.0244821239687936,
+   "ENET": 0.01679626333182095,
+   "XGB": 0.0216703594923955,
+   "MRNA": 0.04476291975429715,
+   "L2C": 0.016850345939408914
+  },
+  "B1": false,
+  "wins": 5,
+  "losses": 5,
+  "ties": 0,
+  "n_nonLE": 10,
+  "sign_p": 0.623046875,
+  "B2": false,
+  "wilcoxon_p": 0.2783203125,
+  "best_fixed": "ENET",
+  "wins_vs_best_fixed": [
+   3,
+   5
+  ],
+  "B4_violations": [
+   "m_lihc_meth",
+   "m_hnsc_meth"
+  ],
+  "B4": false,
+  "max_regret": 0.0768232780695286,
+  "min_vs_LE": -0.022385155317281136,
+  "n_regret_le_010": 8,
+  "class_near_best": {
+   "driver": true,
+   "epigenetic": false,
+   "expression": false
+  },
+  "works": false,
+  "K1": false,
+  "K2": true,
+  "K3": false,
+  "kill": true,
+  "verdict": "KILL",
+  "brm_regret_by_task": {
+   "m_hnsc_ccnd1": 0.0149,
+   "m_blca_cdkn2a": 0.005,
+   "m_prad_pten": 0.0032,
+   "m_lihc_myc": 0.028,
+   "m_lgg_tert": 0.0,
+   "m_lgg_idh": 0.0034,
+   "m_pcpg_meth": 0.019,
+   "m_thca_meth": 0.0008,
+   "m_lihc_meth": 0.053,
+   "m_hnsc_meth": 0.0768,
+   "m_blca_pap": 0.0022,
+   "m_prad_gleason": 0.0224,
+   "m_kirp_type": 0.0243,
+   "m_hnsc_grade": 0.0,
+   "m_thca_mrna": 0.0086
+  },
+  "B3_p": 0.0271
+ },
+ "brm_b": {
+  "mean_regret": {
+   "BRM": 0.01595733277059406,
+   "LE": 0.0244821239687936,
+   "ENET": 0.01679626333182095,
+   "XGB": 0.0216703594923955,
+   "MRNA": 0.04476291975429715,
+   "L2C": 0.016850345939408914
+  },
+  "B1": true,
+  "wins": 4,
+  "losses": 2,
+  "ties": 0,
+  "n_nonLE": 6,
+  "sign_p": 0.34375,
+  "B2": false,
+  "wilcoxon_p": 0.15625,
+  "best_fixed": "ENET",
+  "wins_vs_best_fixed": [
+   4,
+   5
+  ],
+  "B4_violations": [
+   "m_lihc_meth",
+   "m_hnsc_meth"
+  ],
+  "B4": false,
+  "max_regret": 0.0768232780695286,
+  "min_vs_LE": -0.009302700934877617,
+  "n_regret_le_010": 8,
+  "class_near_best": {
+   "driver": true,
+   "epigenetic": false,
+   "expression": false
+  },
+  "works": false,
+  "K1": false,
+  "K2": true,
+  "K3": false,
+  "kill": true,
+  "verdict": "KILL",
+  "brm_regret_by_task": {
+   "m_hnsc_ccnd1": 0.0149,
+   "m_blca_cdkn2a": 0.005,
+   "m_prad_pten": 0.0032,
+   "m_lihc_myc": 0.028,
+   "m_lgg_tert": 0.0,
+   "m_lgg_idh": 0.0034,
+   "m_pcpg_meth": 0.019,
+   "m_thca_meth": 0.0008,
+   "m_lihc_meth": 0.053,
+   "m_hnsc_meth": 0.0768,
+   "m_blca_pap": 0.0,
+   "m_prad_gleason": 0.0,
+   "m_kirp_type": 0.0165,
+   "m_hnsc_grade": 0.0101,
+   "m_thca_mrna": 0.0086
+  }
+ }
+}

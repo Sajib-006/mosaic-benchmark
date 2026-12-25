@@ -1,0 +1,50 @@
+{
+ "P1": {
+  "A": {
+   "mean_log_ratio": 0.1555431559815467,
+   "ratio": 1.1682923537825922,
+   "sd_task": 0.1100107160100449,
+   "sd_cohort": 0.07768028719021831,
+   "power_low_side_at_ratio_1": 0.47815,
+   "power_low_side_at_ratio_1_cohort_sd_x2": 0.2298
+  },
+  "B": {
+   "mean_log_ratio": 0.02804378311905863,
+   "ratio": 1.0284407117778274,
+   "sd_task": 0.09339351970366802,
+   "sd_cohort": 0.0,
+   "power_low_side_at_ratio_1": 0.96755,
+   "power_low_side_at_ratio_1_cohort_sd_x2": 0.96755
+  },
+  "K1": true
+ },
+ "P2": {
+  "G1_share_detected_at_u0": 0.1,
+  "G1_n": 30,
+  "G1_pass": true,
+  "G2_share_detected_at_u05_dense": 0.13333333333333333,
+  "G2_n": 30,
+  "G2_pass": false,
+  "pair_A_share_u0": 0.06666666666666667,
+  "pair_A_share_u05_dense": 0.13333333333333333,
+  "smallest_u_detected_dense": null,
+  "smallest_u_detected_sparse": null,
+  "K2": true
+ },
+ "NC2": {
+  "row_means": {
+   "MRNA": 0.4898581982952991,
+   "ENET_M": 0.4906036829228748,
+   "L2C_M": 0.487517590672822,
+   "XGB_M": 0.45204454189710963,
+   "LE3": 0.4651716953012758,
+   "late_stack": 0.4368442977544529,
+   "ENET": 0.5038775082743958,
+   "L2C": 0.47193588124394914,
+   "XGB": 0.47241652551403507,
+   "INT_M": 0.47900682663525007,
+   "INT": 0.4589683620810149
+  },
+  "K4": true
+ }
+}

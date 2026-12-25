@@ -1,0 +1,13 @@
+{
+  "host": "Deepmed2",
+  "cpu": "x86_64",
+  "n_cpu": 20,
+  "python": "3.10.20",
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "xgboost": "3.2.0",
+  "device": "cpu",
+  "gpu": "NVIDIA TITAN RTX\nNVIDIA TITAN RTX",
+  "cuda_visible": null,
+  "note": "shared server; these timings are for bookkeeping only, not for the paper"
+}

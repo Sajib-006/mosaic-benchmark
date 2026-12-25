@@ -1,0 +1,164 @@
+{
+ "seconds_per_fold_fit": {
+  "cptac_100": {
+   "cpu": 47.2,
+   "cpuM": 26.5,
+   "xgb": 36.2,
+   "rss": 1.5,
+   "xgb_cpu_upper": 17.4,
+   "gpu_mem_mib": 377
+  },
+  "cptac_300": {
+   "cpu": 53.4,
+   "cpuM": 21.1,
+   "xgb": 57.3,
+   "rss": 1.7,
+   "xgb_cpu_upper": 105.19999999999999,
+   "gpu_mem_mib": 829
+  },
+  "cptac_800": {
+   "cpu": 125.5,
+   "cpuM": 42.2,
+   "xgb": 97.0,
+   "rss": 2.2,
+   "xgb_cpu_upper": 409.4,
+   "gpu_mem_mib": 1605
+  },
+  "single_100": {
+   "cpu": 41.7,
+   "cpuM": 25.6,
+   "xgb": 33.3,
+   "rss": 2.2,
+   "xgb_cpu_upper": 12.9,
+   "gpu_mem_mib": 375
+  },
+  "single_240": {
+   "cpu": 49.7,
+   "cpuM": 27.2,
+   "xgb": 48.5,
+   "rss": 2.2,
+   "xgb_cpu_upper": 64.3,
+   "gpu_mem_mib": 459
+  },
+  "tcga_1000": {
+   "cpu": 148.6,
+   "cpuM": 54.8,
+   "xgb": 119.30000000000001,
+   "rss": 11.7,
+   "xgb_cpu_upper": 388.4,
+   "gpu_mem_mib": 1391
+  },
+  "tcga_2000": {
+   "cpu": 311.5,
+   "cpuM": 99.2,
+   "xgb": 190.1,
+   "rss": 12.4,
+   "xgb_cpu_upper": 510.7,
+   "gpu_mem_mib": 1459
+  },
+  "tcga_250": {
+   "cpu": 56.2,
+   "cpuM": 24.2,
+   "xgb": 61.3,
+   "rss": 11.5,
+   "xgb_cpu_upper": 67.5,
+   "gpu_mem_mib": 613
+  },
+  "tcga_4000": {
+   "cpu": 520.9,
+   "cpuM": 176.1,
+   "xgb": 443.79999999999995,
+   "rss": 15.0,
+   "xgb_cpu_upper": 1020.8,
+   "gpu_mem_mib": 1479
+  },
+  "tcga_500": {
+   "cpu": 104.4,
+   "cpuM": 52.8,
+   "xgb": 82.8,
+   "rss": 11.5,
+   "xgb_cpu_upper": 325.8,
+   "gpu_mem_mib": 837
+  }
+ },
+ "pilot_blocks_h": {
+  "P1 (8 labels, 5 folds, sizes 250x2, 1000x2, 4000x1)": {
+   "cpu": 10.3,
+   "xgb": 8.9
+  },
+  "P2 single-cancer planted gate (56 labels, 5 folds, 100 and 240)": {
+   "cpu": 7.1,
+   "xgb": 6.4
+  },
+  "P2 pooled planted gate (14 labels, 2 folds, 250 and 4000)": {
+   "cpu": 4.5,
+   "xgb": 3.9
+  },
+  "P3 shuffled labels (35 single at 240 x 5 folds, 3 pooled at 1000 x 2 folds)": {
+   "cpu": 2.7,
+   "xgb": 2.6
+  }
+ },
+ "pilot_total_h": {
+  "cpu": 24.6,
+  "xgb": 21.8
+ },
+ "main_blocks_h": {
+  "real labels pooled TCGA (17 labels, 5 folds, draws 3,3,2,1,1), less P1 mRNA-only rows": {
+   "cpu": 34.3,
+   "xgb": 30.8
+  },
+  "planted pooled TCGA (26 labels, 3 folds, 5 sizes), less P2 pooled": {
+   "cpu": 20.2,
+   "xgb": 15.5
+  },
+  "planted extra kind (6 labels, 3 folds, 5 sizes)": {
+   "cpu": 5.7,
+   "xgb": 4.5
+  },
+  "planted single-cancer (182 labels, 5 folds, 100 and 240), less P2 single": {
+   "cpu": 16.0,
+   "xgb": 14.3
+  },
+  "pooled CPTAC (6 real events draws 2,1,1 + 18 planted 1 draw, 5 folds, 100, 300, 800)": {
+   "cpu": 7.9,
+   "xgb": 6.7
+  },
+  "M4 shuffled labels, oracle rows, bootstrap, scoring (about one P3)": {
+   "cpu": 3.1,
+   "xgb": 3.0
+  }
+ },
+ "main_total_h": {
+  "cpu": 87.3,
+  "xgb": 74.8
+ },
+ "full_total_h": {
+  "cpu": 111.9,
+  "xgb": 96.6
+ },
+ "topup_k1_h": {
+  "cpu": 18.4,
+  "xgb": 15.8
+ },
+ "peak_rss_gb_pooled_tcga": 15.0,
+ "tabpfn_S10": {
+  "seconds": 159.4,
+  "torch_peak_alloc_gb": 11.8,
+  "nvidia_smi_peak_mib": 16889,
+  "labels": 91,
+  "folds": 3,
+  "gpu_hours": 12.1
+ },
+ "gpu_missing": [],
+ "gpu_full_with_tabpfn_h": 108.7,
+ "gpu_topup_total_h": 124.5,
+ "plan_caps": {
+  "cpu_node_hours": 460,
+  "gpu_hours": 340,
+  "pilot_cpu_cap": 110,
+  "pilot_gpu_cap": 80
+ },
+ "K5_cpu_fires": false,
+ "K5_gpu_fires": false
+}

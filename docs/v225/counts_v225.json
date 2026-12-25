@@ -1,0 +1,1295 @@
+{
+ "summary": {
+  "tasks_A": 48,
+  "cohorts_A": 10,
+  "tasks_B": 43,
+  "cohorts_B": 10,
+  "driver_A": 33,
+  "clinical_A": 15,
+  "K0": false,
+  "K0_reading_B": false
+ },
+ "cohorts": {
+  "luad": {
+   "rna_file": "LUAD_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "LUAD_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "LUAD_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 106,
+   "n_prot": 106,
+   "n_phos": 106,
+   "n_all3": 106,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 12433,
+   "proteins_ge70pct": 9727,
+   "phosphosites_total": 61705,
+   "phosphosites_ge50pct": 19224,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_luad_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 104,
+     "pos": 60,
+     "neg": 44,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_luad_kras",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KRAS",
+     "n": 104,
+     "pos": 34,
+     "neg": 70,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_luad_egfr",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "EGFR",
+     "n": 104,
+     "pos": 37,
+     "neg": 67,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_luad_stk11",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "STK11",
+     "n": 104,
+     "pos": 18,
+     "neg": 86,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_luad_keap1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KEAP1",
+     "n": 104,
+     "pos": 11,
+     "neg": 93,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_luad_cdkn2adel",
+     "label_kind": "driver",
+     "kind": "del",
+     "gene": "CDKN2A",
+     "n": 105,
+     "pos": 11,
+     "neg": 94,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_luad_nkx21amp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "NKX2-1",
+     "n": 105,
+     "pos": 20,
+     "neg": 85,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_luad_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 104,
+     "pos": 39,
+     "neg": 65,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_luad_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 106,
+     "pos": 20,
+     "neg": 86,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_luad_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 106,
+     "pos": 33,
+     "neg": 73,
+     "pass_rule3": true
+    }
+   ],
+   "selected_A": [
+    "z_luad_tp53",
+    "z_luad_kras",
+    "z_luad_egfr",
+    "z_luad_nkx21amp",
+    "z_luad_grade",
+    "z_luad_stage"
+   ],
+   "selected_B": [
+    "z_luad_tp53",
+    "z_luad_kras",
+    "z_luad_egfr",
+    "z_luad_grade",
+    "z_luad_stage"
+   ]
+  },
+  "lusc": {
+   "rna_file": "LSCC_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "LSCC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "LSCC_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 108,
+   "n_prot": 108,
+   "n_phos": 108,
+   "n_all3": 108,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 12760,
+   "proteins_ge70pct": 10233,
+   "phosphosites_total": 65481,
+   "phosphosites_ge50pct": 21839,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_lusc_cdkn2adel",
+     "label_kind": "driver",
+     "kind": "del",
+     "gene": "CDKN2A",
+     "n": 108,
+     "pos": 10,
+     "neg": 98,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_lusc_sox2amp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "SOX2",
+     "n": 108,
+     "pos": 40,
+     "neg": 68,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_lusc_nfe2l2",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "NFE2L2",
+     "n": 108,
+     "pos": 12,
+     "neg": 96,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_lusc_kmt2d",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KMT2D",
+     "n": 108,
+     "pos": 25,
+     "neg": 83,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_lusc_pik3caamp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "PIK3CA",
+     "n": 108,
+     "pos": 35,
+     "neg": 73,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_lusc_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 108,
+     "pos": 101,
+     "neg": 7,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_lusc_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 105,
+     "pos": 46,
+     "neg": 59,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_lusc_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 105,
+     "pos": 22,
+     "neg": 83,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_lusc_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 102,
+     "pos": 34,
+     "neg": 68,
+     "pass_rule3": true
+    }
+   ],
+   "selected_A": [
+    "z_lusc_sox2amp",
+    "z_lusc_kmt2d",
+    "z_lusc_pik3caamp",
+    "z_lusc_grade",
+    "z_lusc_stage"
+   ],
+   "selected_B": [
+    "z_lusc_sox2amp",
+    "z_lusc_kmt2d",
+    "z_lusc_pik3caamp",
+    "z_lusc_grade",
+    "z_lusc_stage"
+   ]
+  },
+  "kirc": {
+   "rna_file": "ccRCC_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "CCRCC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "CCRCC_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 103,
+   "n_prot": 103,
+   "n_phos": 103,
+   "n_all3": 103,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 11260,
+   "proteins_ge70pct": 8353,
+   "phosphosites_total": 54238,
+   "phosphosites_ge50pct": 15194,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_kirc_vhl",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "VHL",
+     "n": 103,
+     "pos": 81,
+     "neg": 22,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_kirc_pbrm1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PBRM1",
+     "n": 103,
+     "pos": 47,
+     "neg": 56,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_kirc_setd2",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "SETD2",
+     "n": 103,
+     "pos": 13,
+     "neg": 90,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_kirc_bap1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "BAP1",
+     "n": 103,
+     "pos": 17,
+     "neg": 86,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_kirc_kdm5c",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KDM5C",
+     "n": 103,
+     "pos": 17,
+     "neg": 86,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_kirc_cdkn2adel",
+     "label_kind": "driver",
+     "kind": "del",
+     "gene": "CDKN2A",
+     "n": 103,
+     "pos": 2,
+     "neg": 101,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_kirc_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 103,
+     "pos": 48,
+     "neg": 55,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_kirc_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 103,
+     "pos": 43,
+     "neg": 60,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_kirc_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 20,
+     "pos": 3,
+     "neg": 17,
+     "pass_rule3": false
+    }
+   ],
+   "selected_A": [
+    "z_kirc_vhl",
+    "z_kirc_pbrm1",
+    "z_kirc_grade",
+    "z_kirc_stage"
+   ],
+   "selected_B": [
+    "z_kirc_vhl",
+    "z_kirc_pbrm1",
+    "z_kirc_grade",
+    "z_kirc_stage"
+   ]
+  },
+  "gbm": {
+   "rna_file": "GBM_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "GBM_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "GBM_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 99,
+   "n_prot": 99,
+   "n_phos": 99,
+   "n_all3": 99,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 12100,
+   "proteins_ge70pct": 9806,
+   "phosphosites_total": 63410,
+   "phosphosites_ge50pct": 28367,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_gbm_egframp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "EGFR",
+     "n": 99,
+     "pos": 47,
+     "neg": 52,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_gbm_cdkn2adel",
+     "label_kind": "driver",
+     "kind": "del",
+     "gene": "CDKN2A",
+     "n": 99,
+     "pos": 47,
+     "neg": 52,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_gbm_pten",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PTEN",
+     "n": 99,
+     "pos": 32,
+     "neg": 67,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_gbm_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 99,
+     "pos": 32,
+     "neg": 67,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_gbm_nf1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "NF1",
+     "n": 99,
+     "pos": 16,
+     "neg": 83,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_gbm_pdgfraamp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "PDGFRA",
+     "n": 99,
+     "pos": 13,
+     "neg": 86,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_gbm_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 0,
+     "pos": 0,
+     "neg": 0,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_gbm_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 0,
+     "pos": 0,
+     "neg": 0,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_gbm_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 0,
+     "pos": 0,
+     "neg": 0,
+     "pass_rule3": false
+    }
+   ],
+   "selected_A": [
+    "z_gbm_egframp",
+    "z_gbm_cdkn2adel",
+    "z_gbm_pten",
+    "z_gbm_tp53"
+   ],
+   "selected_B": [
+    "z_gbm_egframp",
+    "z_gbm_cdkn2adel",
+    "z_gbm_pten",
+    "z_gbm_tp53"
+   ]
+  },
+  "ucec": {
+   "rna_file": "UCEC_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "UCEC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "UCEC_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 95,
+   "n_prot": 95,
+   "n_phos": 95,
+   "n_all3": 95,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 11894,
+   "proteins_ge70pct": 9114,
+   "phosphosites_total": 64977,
+   "phosphosites_ge50pct": 23227,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_ucec_pten",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PTEN",
+     "n": 95,
+     "pos": 75,
+     "neg": 20,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 95,
+     "pos": 22,
+     "neg": 73,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_ctnnb1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "CTNNB1",
+     "n": 95,
+     "pos": 32,
+     "neg": 63,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_arid1a",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "ARID1A",
+     "n": 95,
+     "pos": 47,
+     "neg": 48,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_pik3ca",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PIK3CA",
+     "n": 95,
+     "pos": 48,
+     "neg": 47,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_kras",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KRAS",
+     "n": 95,
+     "pos": 32,
+     "neg": 63,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 94,
+     "pos": 23,
+     "neg": 71,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ucec_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 95,
+     "pos": 16,
+     "neg": 79,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ucec_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 52,
+     "pos": 7,
+     "neg": 45,
+     "pass_rule3": false
+    }
+   ],
+   "selected_A": [
+    "z_ucec_pten",
+    "z_ucec_tp53",
+    "z_ucec_ctnnb1",
+    "z_ucec_arid1a",
+    "z_ucec_pik3ca",
+    "z_ucec_kras",
+    "z_ucec_grade"
+   ],
+   "selected_B": [
+    "z_ucec_pten",
+    "z_ucec_tp53",
+    "z_ucec_ctnnb1",
+    "z_ucec_arid1a",
+    "z_ucec_pik3ca",
+    "z_ucec_kras",
+    "z_ucec_grade"
+   ]
+  },
+  "hnsc": {
+   "rna_file": "HNSCC_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "HNSCC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "HNSCC_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 108,
+   "n_prot": 108,
+   "n_phos": 108,
+   "n_all3": 108,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 11561,
+   "proteins_ge70pct": 8798,
+   "phosphosites_total": 55270,
+   "phosphosites_ge50pct": 20031,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_hnsc_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 107,
+     "pos": 93,
+     "neg": 14,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_hnsc_fat1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "FAT1",
+     "n": 107,
+     "pos": 27,
+     "neg": 80,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_hnsc_pik3ca",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PIK3CA",
+     "n": 107,
+     "pos": 10,
+     "neg": 97,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_hnsc_notch1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "NOTCH1",
+     "n": 107,
+     "pos": 28,
+     "neg": 79,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_hnsc_cdkn2a",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "CDKN2A",
+     "n": 107,
+     "pos": 28,
+     "neg": 79,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_hnsc_ccnd1amp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "CCND1",
+     "n": 108,
+     "pos": 36,
+     "neg": 72,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_hnsc_cdkn2adel",
+     "label_kind": "driver",
+     "kind": "del",
+     "gene": "CDKN2A",
+     "n": 108,
+     "pos": 10,
+     "neg": 98,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_hnsc_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 108,
+     "pos": 11,
+     "neg": 97,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_hnsc_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 108,
+     "pos": 76,
+     "neg": 32,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_hnsc_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 83,
+     "pos": 48,
+     "neg": 35,
+     "pass_rule3": true
+    }
+   ],
+   "selected_A": [
+    "z_hnsc_fat1",
+    "z_hnsc_notch1",
+    "z_hnsc_cdkn2a",
+    "z_hnsc_ccnd1amp",
+    "z_hnsc_stage",
+    "z_hnsc_nodal"
+   ],
+   "selected_B": [
+    "z_hnsc_fat1",
+    "z_hnsc_notch1",
+    "z_hnsc_cdkn2a",
+    "z_hnsc_ccnd1amp",
+    "z_hnsc_stage"
+   ]
+  },
+  "paad": {
+   "rna_file": "PDAC_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "PDAC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "PDAC_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 105,
+   "n_prot": 105,
+   "n_phos": 105,
+   "n_all3": 105,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 11404,
+   "proteins_ge70pct": 8143,
+   "phosphosites_total": 50220,
+   "phosphosites_ge50pct": 18542,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_paad_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 105,
+     "pos": 87,
+     "neg": 18,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_paad_smad4",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "SMAD4",
+     "n": 105,
+     "pos": 20,
+     "neg": 85,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_paad_kras",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KRAS",
+     "n": 105,
+     "pos": 101,
+     "neg": 4,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_paad_cdkn2a",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "CDKN2A",
+     "n": 105,
+     "pos": 24,
+     "neg": 81,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_paad_cdkn2adel",
+     "label_kind": "driver",
+     "kind": "del",
+     "gene": "CDKN2A",
+     "n": 105,
+     "pos": 16,
+     "neg": 89,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_paad_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 105,
+     "pos": 27,
+     "neg": 78,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_paad_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 101,
+     "pos": 33,
+     "neg": 68,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_paad_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 100,
+     "pos": 76,
+     "neg": 24,
+     "pass_rule3": true
+    }
+   ],
+   "selected_A": [
+    "z_paad_smad4",
+    "z_paad_cdkn2a",
+    "z_paad_grade",
+    "z_paad_stage"
+   ],
+   "selected_B": [
+    "z_paad_smad4",
+    "z_paad_cdkn2a",
+    "z_paad_grade",
+    "z_paad_stage"
+   ]
+  },
+  "brca": {
+   "rna_file": "BRCA_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "BRCA_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "BRCA_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 121,
+   "n_prot": 122,
+   "n_phos": 122,
+   "n_all3": 121,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 12022,
+   "proteins_ge70pct": 9249,
+   "phosphosites_total": 49871,
+   "phosphosites_ge50pct": 14193,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_brca_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 121,
+     "pos": 53,
+     "neg": 68,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_brca_pik3ca",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PIK3CA",
+     "n": 121,
+     "pos": 41,
+     "neg": 80,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_brca_gata3",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "GATA3",
+     "n": 121,
+     "pos": 10,
+     "neg": 111,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_brca_cdh1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "CDH1",
+     "n": 121,
+     "pos": 8,
+     "neg": 113,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_brca_erbb2amp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "ERBB2",
+     "n": 112,
+     "pos": 16,
+     "neg": 96,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_brca_ccnd1amp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "CCND1",
+     "n": 112,
+     "pos": 12,
+     "neg": 100,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_brca_mycamp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "MYC",
+     "n": 112,
+     "pos": 21,
+     "neg": 91,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_brca_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 0,
+     "pos": 0,
+     "neg": 0,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_brca_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 109,
+     "pos": 33,
+     "neg": 76,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_brca_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 107,
+     "pos": 55,
+     "neg": 52,
+     "pass_rule3": true
+    }
+   ],
+   "selected_A": [
+    "z_brca_tp53",
+    "z_brca_pik3ca",
+    "z_brca_mycamp",
+    "z_brca_stage",
+    "z_brca_nodal"
+   ],
+   "selected_B": [
+    "z_brca_tp53",
+    "z_brca_pik3ca",
+    "z_brca_stage"
+   ]
+  },
+  "coad": {
+   "rna_file": "COAD_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "COAD_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "COAD_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 106,
+   "n_prot": 97,
+   "n_phos": 97,
+   "n_all3": 96,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 9151,
+   "proteins_ge70pct": 6338,
+   "phosphosites_total": 35487,
+   "phosphosites_ge50pct": 12029,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_coad_apc",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "APC",
+     "n": 96,
+     "pos": 73,
+     "neg": 23,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_coad_tp53",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "TP53",
+     "n": 96,
+     "pos": 64,
+     "neg": 32,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_coad_kras",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "KRAS",
+     "n": 96,
+     "pos": 37,
+     "neg": 59,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_coad_pik3ca",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "PIK3CA",
+     "n": 96,
+     "pos": 26,
+     "neg": 70,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_coad_braf",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "BRAF",
+     "n": 96,
+     "pos": 18,
+     "neg": 78,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_coad_fbxw7",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "FBXW7",
+     "n": 96,
+     "pos": 14,
+     "neg": 82,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_coad_smad4",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "SMAD4",
+     "n": 96,
+     "pos": 12,
+     "neg": 84,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_coad_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 0,
+     "pos": 0,
+     "neg": 0,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_coad_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 96,
+     "pos": 47,
+     "neg": 49,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_coad_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 96,
+     "pos": 45,
+     "neg": 51,
+     "pass_rule3": true
+    }
+   ],
+   "selected_A": [
+    "z_coad_apc",
+    "z_coad_tp53",
+    "z_coad_kras",
+    "z_coad_pik3ca",
+    "z_coad_stage",
+    "z_coad_nodal"
+   ],
+   "selected_B": [
+    "z_coad_apc",
+    "z_coad_tp53",
+    "z_coad_kras",
+    "z_coad_pik3ca",
+    "z_coad_stage"
+   ]
+  },
+  "ov": {
+   "rna_file": "HGSC_RNAseq_gene_RSEM_coding_UQ_1500_log2_Tumor.txt",
+   "prot_file": "OV_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "phos_file": "OV_phospho_site_abundance_log2_reference_intensity_normalized_Tumor.txt",
+   "n_rna": 82,
+   "n_prot": 83,
+   "n_phos": 83,
+   "n_all3": 82,
+   "dup": {
+    "rna": 0,
+    "prot": 0,
+    "phos": 0
+   },
+   "proteins_total": 10589,
+   "proteins_ge70pct": 7625,
+   "phosphosites_total": 37334,
+   "phosphosites_ge50pct": 13391,
+   "cohort_ok_rule2": true,
+   "K3_drop": false,
+   "cand": [
+    {
+     "task": "z_ov_ccne1amp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "CCNE1",
+     "n": 78,
+     "pos": 16,
+     "neg": 62,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_mycamp",
+     "label_kind": "driver",
+     "kind": "amp",
+     "gene": "MYC",
+     "n": 78,
+     "pos": 26,
+     "neg": 52,
+     "pass_rule3": true
+    },
+    {
+     "task": "z_ov_nf1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "NF1",
+     "n": 82,
+     "pos": 5,
+     "neg": 77,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_rb1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "RB1",
+     "n": 82,
+     "pos": 4,
+     "neg": 78,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_cdk12",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "CDK12",
+     "n": 82,
+     "pos": 4,
+     "neg": 78,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_brca1",
+     "label_kind": "driver",
+     "kind": "mut",
+     "gene": "BRCA1",
+     "n": 82,
+     "pos": 6,
+     "neg": 76,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_grade",
+     "label_kind": "clinical",
+     "kind": "grade",
+     "gene": "grade",
+     "n": 70,
+     "pos": 65,
+     "neg": 5,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_stage",
+     "label_kind": "clinical",
+     "kind": "stage",
+     "gene": "stage",
+     "n": 76,
+     "pos": 75,
+     "neg": 1,
+     "pass_rule3": false
+    },
+    {
+     "task": "z_ov_nodal",
+     "label_kind": "clinical",
+     "kind": "nodal",
+     "gene": "nodal",
+     "n": 0,
+     "pos": 0,
+     "neg": 0,
+     "pass_rule3": false
+    }
+   ],
+   "selected_A": [
+    "z_ov_mycamp"
+   ],
+   "selected_B": [
+    "z_ov_mycamp"
+   ]
+  }
+ }
+}

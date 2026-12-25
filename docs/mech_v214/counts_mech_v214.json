@@ -1,0 +1,241 @@
+{
+  "m_hnsc_ccnd1": {
+    "n": 506,
+    "k": 2,
+    "classes": {
+      "not": 386,
+      "amp": 120
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.979,
+    "features": {
+      "mrna": 20531,
+      "meth": 395466,
+      "mirna": 743
+    }
+  },
+  "m_blca_cdkn2a": {
+    "n": 401,
+    "k": 2,
+    "classes": {
+      "not": 274,
+      "del": 127
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.983,
+    "features": {
+      "mrna": 20531,
+      "meth": 395350,
+      "mirna": 743
+    }
+  },
+  "m_prad_pten": {
+    "n": 484,
+    "k": 2,
+    "classes": {
+      "not": 399,
+      "del": 85
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.99,
+    "features": {
+      "mrna": 20531,
+      "meth": 395744,
+      "mirna": 743
+    }
+  },
+  "m_lihc_myc": {
+    "n": 357,
+    "k": 2,
+    "classes": {
+      "not": 316,
+      "amp": 41
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.973,
+    "features": {
+      "mrna": 20531,
+      "meth": 394958,
+      "mirna": 743
+    }
+  },
+  "m_lgg_tert": {
+    "n": 291,
+    "k": 2,
+    "classes": {
+      "WT": 162,
+      "Mutant": 129
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.997,
+    "features": {
+      "mrna": 20531,
+      "meth": 395568,
+      "mirna": 743
+    }
+  },
+  "m_lgg_idh": {
+    "n": 506,
+    "k": 2,
+    "classes": {
+      "Mutant": 412,
+      "WT": 94
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.988,
+    "features": {
+      "mrna": 20531,
+      "meth": 395454,
+      "mirna": 743
+    }
+  },
+  "m_pcpg_meth": {
+    "n": 173,
+    "k": 3,
+    "classes": {
+      "low-methylated": 103,
+      "intermediate": 41,
+      "hyper-methylated": 29
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 1.0,
+    "features": {
+      "mrna": 20531,
+      "meth": 395430,
+      "mirna": 743
+    }
+  },
+  "m_thca_meth": {
+    "n": 489,
+    "k": 4,
+    "classes": {
+      "classical 2": 305,
+      "follicular": 113,
+      "classical 1": 39,
+      "CpG island methylated": 32
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.986,
+    "features": {
+      "mrna": 20531,
+      "meth": 395544,
+      "mirna": 743
+    }
+  },
+  "m_lihc_meth": {
+    "n": 189,
+    "k": 4,
+    "classes": {
+      "2": 77,
+      "4": 55,
+      "3": 30,
+      "1": 27
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.964,
+    "features": {
+      "mrna": 20531,
+      "meth": 395463,
+      "mirna": 743
+    }
+  },
+  "m_hnsc_meth": {
+    "n": 276,
+    "k": 4,
+    "classes": {
+      "hyper-methylated": 112,
+      "normal-like": 81,
+      "CpG island hyper-methylated": 47,
+      "hypo-methylated": 36
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.989,
+    "features": {
+      "mrna": 20531,
+      "meth": 395420,
+      "mirna": 743
+    }
+  },
+  "m_blca_pap": {
+    "n": 399,
+    "k": 2,
+    "classes": {
+      "Non-Papillary": 269,
+      "Papillary": 130
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.98,
+    "features": {
+      "mrna": 20531,
+      "meth": 395333,
+      "mirna": 743
+    }
+  },
+  "m_prad_gleason": {
+    "n": 489,
+    "k": 3,
+    "classes": {
+      "GS7": 243,
+      "GS8+": 201,
+      "GS6": 45
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.982,
+    "features": {
+      "mrna": 20531,
+      "meth": 395732,
+      "mirna": 743
+    }
+  },
+  "m_kirp_type": {
+    "n": 152,
+    "k": 2,
+    "classes": {
+      "Type 2": 81,
+      "Type 1": 71
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.938,
+    "features": {
+      "mrna": 20531,
+      "meth": 395297,
+      "mirna": 743
+    }
+  },
+  "m_hnsc_grade": {
+    "n": 483,
+    "k": 3,
+    "classes": {
+      "G2": 298,
+      "G3": 123,
+      "G1": 62
+    },
+    "dropped_classes_lt25": {
+      "G4": 7
+    },
+    "coverage_all3": 0.968,
+    "features": {
+      "mrna": 20531,
+      "meth": 395450,
+      "mirna": 743
+    }
+  },
+  "m_thca_mrna": {
+    "n": 477,
+    "k": 5,
+    "classes": {
+      "1": 133,
+      "4": 105,
+      "5": 90,
+      "3": 82,
+      "2": 67
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.99,
+    "features": {
+      "mrna": 20531,
+      "meth": 395549,
+      "mirna": 743
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "n_signatures": 9,
+ "n_hyper": {
+  "MSI_UCEC": 123,
+  "MSI_STAD": 118,
+  "MSI_COADREAD": 252,
+  "EBV_STAD": 1919,
+  "IDH_LGG": 1240,
+  "CIMP_HNSC": 84,
+  "CIMP_LIHC": 2005,
+  "CIMP_PCPG": 624,
+  "CIMP_THCA": 124
+ },
+ "n_pairs": 35,
+ "n_pairs_above_p95": 15,
+ "frac": 0.42857142857142855,
+ "PASS_overlap": false,
+ "n_named_enriched": 4,
+ "PASS_polycomb": true,
+ "n_core": 538
+}

@@ -1,0 +1,118 @@
+hnsc: parent r_hnsc_cdkn2a n=506 mrna=(506, 20531) meth=(506, 395466) load 6s
+  s_hnsc_driver_070_0 target_auc=0.7000 delta=0.7166 oracle_auc=0.7001 oracle_auc_rebuilt=0.7001
+  s_hnsc_driver_080_0 target_auc=0.8000 delta=1.1824 oracle_auc=0.8004 oracle_auc_rebuilt=0.8004
+  s_hnsc_driver_090_0 target_auc=0.9000 delta=1.8274 oracle_auc=0.9003 oracle_auc_rebuilt=0.9003
+  s_hnsc_driver_097_0 target_auc=0.9700 delta=2.7656 oracle_auc=0.9699 oracle_auc_rebuilt=0.9699
+  s_hnsc_driver_070_1 target_auc=0.7000 delta=0.6994 oracle_auc=0.6995 oracle_auc_rebuilt=0.6995
+  s_hnsc_driver_080_1 target_auc=0.8000 delta=1.1566 oracle_auc=0.8003 oracle_auc_rebuilt=0.8003
+  s_hnsc_driver_090_1 target_auc=0.9000 delta=1.7969 oracle_auc=0.9000 oracle_auc_rebuilt=0.9000
+  s_hnsc_driver_097_1 target_auc=0.9700 delta=2.7500 oracle_auc=0.9697 oracle_auc_rebuilt=0.9697
+  s_hnsc_driver_070_2 target_auc=0.7000 delta=0.7891 oracle_auc=0.7002 oracle_auc_rebuilt=0.7002
+  s_hnsc_driver_080_2 target_auc=0.8000 delta=1.2086 oracle_auc=0.7999 oracle_auc_rebuilt=0.7999
+  s_hnsc_driver_090_2 target_auc=0.9000 delta=1.8203 oracle_auc=0.9000 oracle_auc_rebuilt=0.9000
+  s_hnsc_driver_097_2 target_auc=0.9700 delta=2.6875 oracle_auc=0.9695 oracle_auc_rebuilt=0.9695
+<cluster-root>/scripts/spike_v219.py:146: RuntimeWarning: Mean of empty slice
+  out[e] = float(np.nanmedian(np.nanmean(self.meth[:, j], 1)))
+  s_hnsc_epigenetic_070_0 target_auc=0.7000 g=0.0130 m=0.0641 oracle_auc=0.7000 echo_target_auc=0.5500 echo_oracle_auc=0.5500 oracle_auc_rebuilt=0.7000
+  s_hnsc_epigenetic_080_0 target_auc=0.8000 g=0.0195 m=0.0805 oracle_auc=0.8003 echo_target_auc=0.5750 echo_oracle_auc=0.5751 oracle_auc_rebuilt=0.8003
+  s_hnsc_epigenetic_090_0 target_auc=0.9000 g=0.0289 m=0.0957 oracle_auc=0.9000 echo_target_auc=0.6000 echo_oracle_auc=0.6001 oracle_auc_rebuilt=0.9000
+  s_hnsc_epigenetic_097_0 target_auc=0.9700 g=0.0434 m=0.1070 oracle_auc=0.9700 echo_target_auc=0.6175 echo_oracle_auc=0.6174 oracle_auc_rebuilt=0.9700
+  s_hnsc_epigenetic_070_1 target_auc=0.7000 g=0.0081 m=0.0234 oracle_auc=0.7001 echo_target_auc=0.5500 echo_oracle_auc=0.5500 oracle_auc_rebuilt=0.7001
+  s_hnsc_epigenetic_080_1 target_auc=0.8000 g=0.0132 m=0.0398 oracle_auc=0.8000 echo_target_auc=0.5750 echo_oracle_auc=0.5754 oracle_auc_rebuilt=0.8000
+  s_hnsc_epigenetic_090_1 target_auc=0.9000 g=0.0208 m=0.0570 oracle_auc=0.8999 echo_target_auc=0.6000 echo_oracle_auc=0.5998 oracle_auc_rebuilt=0.8999
+  s_hnsc_epigenetic_097_1 target_auc=0.9700 g=0.0332 m=0.0695 oracle_auc=0.9705 echo_target_auc=0.6175 echo_oracle_auc=0.6179 oracle_auc_rebuilt=0.9705
+  s_hnsc_epigenetic_070_2 target_auc=0.7000 g=0.0099 m=0.0586 oracle_auc=0.7000 echo_target_auc=0.5500 echo_oracle_auc=0.5496 oracle_auc_rebuilt=0.7000
+  s_hnsc_epigenetic_080_2 target_auc=0.8000 g=0.0153 m=0.0750 oracle_auc=0.8005 echo_target_auc=0.5750 echo_oracle_auc=0.5753 oracle_auc_rebuilt=0.8005
+  s_hnsc_epigenetic_090_2 target_auc=0.9000 g=0.0233 m=0.0922 oracle_auc=0.9004 echo_target_auc=0.6000 echo_oracle_auc=0.6005 oracle_auc_rebuilt=0.9004
+  s_hnsc_epigenetic_097_2 target_auc=0.9700 g=0.0354 m=0.1039 oracle_auc=0.9699 echo_target_auc=0.6175 echo_oracle_auc=0.6177 oracle_auc_rebuilt=0.9699
+  s_hnsc_program_070_0 target_auc=0.7000 e=0.0719 oracle_auc=0.7000 oracle_auc_rebuilt=0.7000
+  s_hnsc_program_080_0 target_auc=0.8000 e=0.1086 oracle_auc=0.8000 oracle_auc_rebuilt=0.8000
+  s_hnsc_program_090_0 target_auc=0.9000 e=0.1605 oracle_auc=0.8999 oracle_auc_rebuilt=0.8999
+  s_hnsc_program_097_0 target_auc=0.9700 e=0.2344 oracle_auc=0.9696 oracle_auc_rebuilt=0.9696
+  s_hnsc_program_070_1 target_auc=0.7000 e=0.0531 oracle_auc=0.6997 oracle_auc_rebuilt=0.6997
+  s_hnsc_program_080_1 target_auc=0.8000 e=0.0828 oracle_auc=0.7997 oracle_auc_rebuilt=0.7997
+  s_hnsc_program_090_1 target_auc=0.9000 e=0.1242 oracle_auc=0.8996 oracle_auc_rebuilt=0.8996
+  s_hnsc_program_097_1 target_auc=0.9700 e=0.1813 oracle_auc=0.9695 oracle_auc_rebuilt=0.9695
+  s_hnsc_program_070_2 target_auc=0.7000 e=0.0473 oracle_auc=0.7003 oracle_auc_rebuilt=0.7003
+  s_hnsc_program_080_2 target_auc=0.8000 e=0.0766 oracle_auc=0.8005 oracle_auc_rebuilt=0.8005
+  s_hnsc_program_090_2 target_auc=0.9000 e=0.1164 oracle_auc=0.8997 oracle_auc_rebuilt=0.8997
+  s_hnsc_program_097_2 target_auc=0.9700 e=0.1766 oracle_auc=0.9700 oracle_auc_rebuilt=0.9700
+blca: parent r_blca_ccnd1 n=401 mrna=(401, 20531) meth=(401, 395350) load 5s
+  s_blca_driver_070_0 target_auc=0.7000 delta=0.6875 oracle_auc=0.6997 oracle_auc_rebuilt=0.6997
+  s_blca_driver_080_0 target_auc=0.8000 delta=1.1367 oracle_auc=0.7997 oracle_auc_rebuilt=0.7997
+  s_blca_driver_090_0 target_auc=0.9000 delta=1.7578 oracle_auc=0.9000 oracle_auc_rebuilt=0.9000
+  s_blca_driver_097_0 target_auc=0.9700 delta=2.5938 oracle_auc=0.9702 oracle_auc_rebuilt=0.9702
+  s_blca_driver_070_1 target_auc=0.7000 delta=0.5703 oracle_auc=0.7001 oracle_auc_rebuilt=0.7001
+  s_blca_driver_080_1 target_auc=0.8000 delta=0.9698 oracle_auc=0.8005 oracle_auc_rebuilt=0.8005
+  s_blca_driver_090_1 target_auc=0.9000 delta=1.5383 oracle_auc=0.9002 oracle_auc_rebuilt=0.9002
+  s_blca_driver_097_1 target_auc=0.9700 delta=2.3750 oracle_auc=0.9701 oracle_auc_rebuilt=0.9701
+  s_blca_driver_070_2 target_auc=0.7000 delta=0.6574 oracle_auc=0.7004 oracle_auc_rebuilt=0.7004
+  s_blca_driver_080_2 target_auc=0.8000 delta=1.0625 oracle_auc=0.7997 oracle_auc_rebuilt=0.7997
+  s_blca_driver_090_2 target_auc=0.9000 delta=1.6799 oracle_auc=0.9004 oracle_auc_rebuilt=0.9004
+  s_blca_driver_097_2 target_auc=0.9700 delta=3.5000 oracle_auc=0.9698 oracle_auc_rebuilt=0.9698
+<cluster-root>/scripts/spike_v219.py:146: RuntimeWarning: Mean of empty slice
+  out[e] = float(np.nanmedian(np.nanmean(self.meth[:, j], 1)))
+  s_blca_epigenetic_070_0 target_auc=0.7000 g=0.0121 m=0.0355 oracle_auc=0.7000 echo_target_auc=0.5500 echo_oracle_auc=0.5501 oracle_auc_rebuilt=0.7000
+  s_blca_epigenetic_080_0 target_auc=0.8000 g=0.0189 m=0.0480 oracle_auc=0.7999 echo_target_auc=0.5750 echo_oracle_auc=0.5746 oracle_auc_rebuilt=0.7999
+  s_blca_epigenetic_090_0 target_auc=0.9000 g=0.0283 m=0.0613 oracle_auc=0.9004 echo_target_auc=0.6000 echo_oracle_auc=0.6001 oracle_auc_rebuilt=0.9004
+  s_blca_epigenetic_097_0 target_auc=0.9700 g=0.0406 m=0.0707 oracle_auc=0.9695 echo_target_auc=0.6175 echo_oracle_auc=0.6175 oracle_auc_rebuilt=0.9695
+  s_blca_epigenetic_070_1 target_auc=0.7000 g=0.0093 m=0.0074 oracle_auc=0.6997 echo_target_auc=0.5500 echo_oracle_auc=0.5502 oracle_auc_rebuilt=0.6997
+  s_blca_epigenetic_080_1 target_auc=0.8000 g=0.0158 m=0.0211 oracle_auc=0.8004 echo_target_auc=0.5750 echo_oracle_auc=0.5754 oracle_auc_rebuilt=0.8004
+  s_blca_epigenetic_090_1 target_auc=0.9000 g=0.0248 m=0.0344 oracle_auc=0.9004 echo_target_auc=0.6000 echo_oracle_auc=0.6004 oracle_auc_rebuilt=0.9004
+  s_blca_epigenetic_097_1 target_auc=0.9700 g=0.0375 m=0.0438 oracle_auc=0.9705 echo_target_auc=0.6175 echo_oracle_auc=0.6175 oracle_auc_rebuilt=0.9705
+  s_blca_epigenetic_070_2 target_auc=0.7000 g=0.0093 m=0.0336 oracle_auc=0.7003 echo_target_auc=0.5500 echo_oracle_auc=0.5504 oracle_auc_rebuilt=0.7003
+  s_blca_epigenetic_080_2 target_auc=0.8000 g=0.0149 m=0.0461 oracle_auc=0.7996 echo_target_auc=0.5750 echo_oracle_auc=0.5749 oracle_auc_rebuilt=0.7996
+  s_blca_epigenetic_090_2 target_auc=0.9000 g=0.0230 m=0.0590 oracle_auc=0.8998 echo_target_auc=0.6000 echo_oracle_auc=0.5997 oracle_auc_rebuilt=0.8998
+  s_blca_epigenetic_097_2 target_auc=0.9700 g=0.0340 m=0.0680 oracle_auc=0.9703 echo_target_auc=0.6175 echo_oracle_auc=0.6179 oracle_auc_rebuilt=0.9703
+  s_blca_program_070_0 target_auc=0.7000 e=0.0475 oracle_auc=0.7001 oracle_auc_rebuilt=0.7001
+  s_blca_program_080_0 target_auc=0.8000 e=0.0777 oracle_auc=0.8000 oracle_auc_rebuilt=0.8000
+  s_blca_program_090_0 target_auc=0.9000 e=0.1187 oracle_auc=0.9005 oracle_auc_rebuilt=0.9005
+  s_blca_program_097_0 target_auc=0.9700 e=0.1766 oracle_auc=0.9698 oracle_auc_rebuilt=0.9698
+  s_blca_program_070_1 target_auc=0.7000 e=0.0539 oracle_auc=0.6998 oracle_auc_rebuilt=0.6998
+  s_blca_program_080_1 target_auc=0.8000 e=0.0883 oracle_auc=0.8003 oracle_auc_rebuilt=0.8003
+  s_blca_program_090_1 target_auc=0.9000 e=0.1387 oracle_auc=0.9001 oracle_auc_rebuilt=0.9001
+  s_blca_program_097_1 target_auc=0.9700 e=0.2078 oracle_auc=0.9696 oracle_auc_rebuilt=0.9696
+  s_blca_program_070_2 target_auc=0.7000 e=0.0623 oracle_auc=0.7000 oracle_auc_rebuilt=0.7000
+  s_blca_program_080_2 target_auc=0.8000 e=0.0953 oracle_auc=0.8000 oracle_auc_rebuilt=0.8000
+  s_blca_program_090_2 target_auc=0.9000 e=0.1430 oracle_auc=0.8996 oracle_auc_rebuilt=0.8996
+  s_blca_program_097_2 target_auc=0.9700 e=0.2109 oracle_auc=0.9697 oracle_auc_rebuilt=0.9697
+prad: parent r_prad_myc n=484 mrna=(484, 20531) meth=(484, 395744) load 6s
+  s_prad_driver_070_0 target_auc=0.7000 delta=0.7624 oracle_auc=0.7001 oracle_auc_rebuilt=0.7001
+  s_prad_driver_080_0 target_auc=0.8000 delta=1.1875 oracle_auc=0.7999 oracle_auc_rebuilt=0.7999
+  s_prad_driver_090_0 target_auc=0.9000 delta=1.8425 oracle_auc=0.8999 oracle_auc_rebuilt=0.8999
+  s_prad_driver_097_0 target_auc=0.9700 delta=2.9688 oracle_auc=0.9698 oracle_auc_rebuilt=0.9698
+  s_prad_driver_070_1 target_auc=0.7000 delta=0.5934 oracle_auc=0.7008 oracle_auc_rebuilt=0.7008
+  s_prad_driver_080_1 target_auc=0.8000 delta=0.9969 oracle_auc=0.7999 oracle_auc_rebuilt=0.7999
+  s_prad_driver_090_1 target_auc=0.9000 delta=1.6250 oracle_auc=0.8996 oracle_auc_rebuilt=0.8996
+  s_prad_driver_097_1 target_auc=0.9700 delta=2.5312 oracle_auc=0.9697 oracle_auc_rebuilt=0.9697
+  s_prad_driver_070_2 target_auc=0.7000 delta=0.8268 oracle_auc=0.6999 oracle_auc_rebuilt=0.6999
+  s_prad_driver_080_2 target_auc=0.8000 delta=1.2631 oracle_auc=0.8002 oracle_auc_rebuilt=0.8002
+  s_prad_driver_090_2 target_auc=0.9000 delta=1.8832 oracle_auc=0.8998 oracle_auc_rebuilt=0.8998
+  s_prad_driver_097_2 target_auc=0.9700 delta=2.6875 oracle_auc=0.9701 oracle_auc_rebuilt=0.9701
+<cluster-root>/scripts/spike_v219.py:146: RuntimeWarning: Mean of empty slice
+  out[e] = float(np.nanmedian(np.nanmean(self.meth[:, j], 1)))
+  s_prad_epigenetic_070_0 target_auc=0.7000 g=0.0042 m=0.0391 oracle_auc=0.7005 echo_target_auc=0.5500 echo_oracle_auc=0.5502 oracle_auc_rebuilt=0.7005
+  s_prad_epigenetic_080_0 target_auc=0.8000 g=0.0075 m=0.0504 oracle_auc=0.7997 echo_target_auc=0.5750 echo_oracle_auc=0.5752 oracle_auc_rebuilt=0.7997
+  s_prad_epigenetic_090_0 target_auc=0.9000 g=0.0124 m=0.0617 oracle_auc=0.8999 echo_target_auc=0.6000 echo_oracle_auc=0.5999 oracle_auc_rebuilt=0.8999
+  s_prad_epigenetic_097_0 target_auc=0.9700 g=0.0189 m=0.0703 oracle_auc=0.9700 echo_target_auc=0.6175 echo_oracle_auc=0.6180 oracle_auc_rebuilt=0.9700
+  s_prad_epigenetic_070_1 target_auc=0.7000 g=0.0046 m=0.0230 oracle_auc=0.6997 echo_target_auc=0.5500 echo_oracle_auc=0.5503 oracle_auc_rebuilt=0.6997
+  s_prad_epigenetic_080_1 target_auc=0.8000 g=0.0081 m=0.0340 oracle_auc=0.7995 echo_target_auc=0.5750 echo_oracle_auc=0.5755 oracle_auc_rebuilt=0.7995
+  s_prad_epigenetic_090_1 target_auc=0.9000 g=0.0131 m=0.0445 oracle_auc=0.9001 echo_target_auc=0.6000 echo_oracle_auc=0.5995 oracle_auc_rebuilt=0.9001
+  s_prad_epigenetic_097_1 target_auc=0.9700 g=0.0205 m=0.0523 oracle_auc=0.9696 echo_target_auc=0.6175 echo_oracle_auc=0.6175 oracle_auc_rebuilt=0.9696
+  s_prad_epigenetic_070_2 target_auc=0.7000 g=0.0061 m=0.0324 oracle_auc=0.7001 echo_target_auc=0.5500 echo_oracle_auc=0.5503 oracle_auc_rebuilt=0.7001
+  s_prad_epigenetic_080_2 target_auc=0.8000 g=0.0100 m=0.0441 oracle_auc=0.7999 echo_target_auc=0.5750 echo_oracle_auc=0.5749 oracle_auc_rebuilt=0.7999
+  s_prad_epigenetic_090_2 target_auc=0.9000 g=0.0156 m=0.0555 oracle_auc=0.8999 echo_target_auc=0.6000 echo_oracle_auc=0.6000 oracle_auc_rebuilt=0.8999
+  s_prad_epigenetic_097_2 target_auc=0.9700 g=0.0248 m=0.0637 oracle_auc=0.9703 echo_target_auc=0.6175 echo_oracle_auc=0.6175 oracle_auc_rebuilt=0.9703
+  s_prad_program_070_0 target_auc=0.7000 e=0.0566 oracle_auc=0.7003 oracle_auc_rebuilt=0.7003
+  s_prad_program_080_0 target_auc=0.8000 e=0.0857 oracle_auc=0.8001 oracle_auc_rebuilt=0.8001
+  s_prad_program_090_0 target_auc=0.9000 e=0.1273 oracle_auc=0.9004 oracle_auc_rebuilt=0.9004
+  s_prad_program_097_0 target_auc=0.9700 e=0.1844 oracle_auc=0.9700 oracle_auc_rebuilt=0.9700
+  s_prad_program_070_1 target_auc=0.7000 e=0.0648 oracle_auc=0.6998 oracle_auc_rebuilt=0.6998
+  s_prad_program_080_1 target_auc=0.8000 e=0.0984 oracle_auc=0.8005 oracle_auc_rebuilt=0.8005
+  s_prad_program_090_1 target_auc=0.9000 e=0.1441 oracle_auc=0.9001 oracle_auc_rebuilt=0.9001
+  s_prad_program_097_1 target_auc=0.9700 e=0.2094 oracle_auc=0.9697 oracle_auc_rebuilt=0.9697
+  s_prad_program_070_2 target_auc=0.7000 e=0.0363 oracle_auc=0.6998 oracle_auc_rebuilt=0.6998
+  s_prad_program_080_2 target_auc=0.8000 e=0.0693 oracle_auc=0.8001 oracle_auc_rebuilt=0.8001
+  s_prad_program_090_2 target_auc=0.9000 e=0.1148 oracle_auc=0.8998 oracle_auc_rebuilt=0.8998
+  s_prad_program_097_2 target_auc=0.9700 e=0.1797 oracle_auc=0.9698 oracle_auc_rebuilt=0.9698
+wrote <cluster-root>/artifacts/spike_v219/plant_spec.json sha256 667ce7719aedf3782d42ac3f5375a9d6d7d246c704df7b3638863de04f44c848 unit tests pass: True

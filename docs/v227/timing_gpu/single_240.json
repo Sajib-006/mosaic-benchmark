@@ -1,0 +1,16 @@
+{
+ "arm": "single",
+ "size": 240,
+ "label": "single__BRCA__meth_u000_dense_d0",
+ "train": 240,
+ "test": 122,
+ "rows": {
+  "prefilter": 1.4,
+  "XGB_M": 17.3,
+  "total_M_xgb": 18.7,
+  "XGB": 28.4,
+  "total_F_xgb": 29.8
+ },
+ "nvidia_smi_peak_mib": 459,
+ "wall_s": 48.7
+}

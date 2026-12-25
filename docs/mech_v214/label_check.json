@@ -1,0 +1,8508 @@
+[
+ {
+  "task": "BRCA:histological_type",
+  "labelled": 1096,
+  "n_all3": 765,
+  "coverage": 0.698,
+  "classes": {
+   "Infiltrating Ductal Carcinoma": 502,
+   "Infiltrating Lobular Carcinoma": 176,
+   "Other, specify": 33,
+   "Mixed Histology (please specify)": 24,
+   "Mucinous Carcinoma": 15,
+   "Metaplastic Carcinoma": 8,
+   "Medullary Carcinoma": 6,
+   "Infiltrating Carcinoma NOS": 1
+  }
+ },
+ {
+  "task": "BRCA:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "UCEC:histological_type",
+  "labelled": 534,
+  "n_all3": 415,
+  "coverage": 0.777,
+  "classes": {
+   "Endometrioid endometrial adenocarcinoma": 302,
+   "Serous endometrial adenocarcinoma": 93,
+   "Mixed serous and endometrioid": 20
+  }
+ },
+ {
+  "task": "UCEC:histological_grade",
+  "labelled": 534,
+  "n_all3": 415,
+  "coverage": 0.777,
+  "classes": {
+   "G3": 255,
+   "G2": 88,
+   "G1": 61,
+   "High Grade": 11
+  }
+ },
+ {
+  "task": "KIRC:histological_type",
+  "labelled": 535,
+  "n_all3": 308,
+  "coverage": 0.576,
+  "classes": {
+   "Kidney Clear Cell Renal Carcinoma": 308
+  }
+ },
+ {
+  "task": "KIRC:histological_grade",
+  "labelled": 532,
+  "n_all3": 306,
+  "coverage": 0.575,
+  "classes": {
+   "G2": 126,
+   "G3": 122,
+   "G4": 48,
+   "G1": 8,
+   "GX": 2
+  }
+ },
+ {
+  "task": "KIRP:histological_type",
+  "labelled": 291,
+  "n_all3": 268,
+  "coverage": 0.921,
+  "classes": {
+   "Kidney Papillary Renal Cell Carcinoma": 268
+  }
+ },
+ {
+  "task": "KIRP:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:histological_type",
+  "labelled": 440,
+  "n_all3": 366,
+  "coverage": 0.832,
+  "classes": {
+   "Stomach, Adenocarcinoma, Not Otherwise Specified (NOS)": 128,
+   "Stomach, Intestinal Adenocarcinoma, Tubular Type": 74,
+   "Stomach, Adenocarcinoma, Diffuse Type": 64,
+   "Stomach, Intestinal Adenocarcinoma, Not Otherwise Specified (NOS)": 63,
+   "Stomach, Intestinal Adenocarcinoma, Mucinous Type": 19,
+   "Stomach Adenocarcinoma, Signet Ring Type": 11,
+   "Stomach, Intestinal Adenocarcinoma, Papillary Type": 7
+  }
+ },
+ {
+  "task": "STAD:histological_grade",
+  "labelled": 443,
+  "n_all3": 367,
+  "coverage": 0.828,
+  "classes": {
+   "G3": 220,
+   "G2": 131,
+   "GX": 9,
+   "G1": 7
+  }
+ },
+ {
+  "task": "HNSC:histological_type",
+  "labelled": 528,
+  "n_all3": 511,
+  "coverage": 0.968,
+  "classes": {
+   "Head & Neck Squamous Cell Carcinoma": 500,
+   "Head & Neck Squamous Cell Carcinoma Basaloid Type": 10,
+   "Head & Neck Squamous Cell Carcinoma, Spindle Cell Variant": 1
+  }
+ },
+ {
+  "task": "HNSC:histological_grade",
+  "labelled": 524,
+  "n_all3": 507,
+  "coverage": 0.968,
+  "classes": {
+   "G2": 298,
+   "G3": 123,
+   "G1": 62,
+   "GX": 17,
+   "G4": 7
+  }
+ },
+ {
+  "task": "BLCA:histological_type",
+  "labelled": 409,
+  "n_all3": 401,
+  "coverage": 0.98,
+  "classes": {
+   "Muscle invasive urothelial carcinoma (pT2 or above)": 401
+  }
+ },
+ {
+  "task": "BLCA:histological_grade",
+  "labelled": 409,
+  "n_all3": 401,
+  "coverage": 0.98,
+  "classes": {
+   "High Grade": 380,
+   "Low Grade": 21
+  }
+ },
+ {
+  "task": "COAD:histological_type",
+  "labelled": 445,
+  "n_all3": 282,
+  "coverage": 0.634,
+  "classes": {
+   "Colon Adenocarcinoma": 243,
+   "Colon Mucinous Adenocarcinoma": 39
+  }
+ },
+ {
+  "task": "COAD:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:histological_type",
+  "labelled": 154,
+  "n_all3": 89,
+  "coverage": 0.578,
+  "classes": {
+   "Rectal Adenocarcinoma": 83,
+   "Rectal Mucinous Adenocarcinoma": 6
+  }
+ },
+ {
+  "task": "READ:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "LGG:histological_type",
+  "labelled": 515,
+  "n_all3": 509,
+  "coverage": 0.988,
+  "classes": {
+   "Astrocytoma": 193,
+   "Oligodendroglioma": 189,
+   "Oligoastrocytoma": 127
+  }
+ },
+ {
+  "task": "LGG:histological_grade",
+  "labelled": 514,
+  "n_all3": 508,
+  "coverage": 0.988,
+  "classes": {
+   "G3": 263,
+   "G2": 245
+  }
+ },
+ {
+  "task": "PRAD:histological_type",
+  "labelled": 498,
+  "n_all3": 489,
+  "coverage": 0.982,
+  "classes": {
+   "Prostate Adenocarcinoma Acinar Type": 474,
+   "Prostate Adenocarcinoma, Other Subtype": 15
+  }
+ },
+ {
+  "task": "PRAD:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:histological_type",
+  "labelled": 185,
+  "n_all3": 180,
+  "coverage": 0.973,
+  "classes": {
+   "Esophagus Squamous Cell Carcinoma": 93,
+   "Esophagus Adenocarcinoma, NOS": 87
+  }
+ },
+ {
+  "task": "ESCA:histological_grade",
+  "labelled": 185,
+  "n_all3": 180,
+  "coverage": 0.973,
+  "classes": {
+   "G2": 75,
+   "G3": 48,
+   "GX": 38,
+   "G1": 19
+  }
+ },
+ {
+  "task": "CESC:histological_type",
+  "labelled": 307,
+  "n_all3": 294,
+  "coverage": 0.958,
+  "classes": {
+   "Cervical Squamous Cell Carcinoma": 243,
+   "Endocervical Type of Adenocarcinoma": 20,
+   "Mucinous Adenocarcinoma of Endocervical Type": 17,
+   "Endocervical Adenocarcinoma of the Usual Type": 6,
+   "Adenosquamous": 5,
+   "Endometrioid Adenocarcinoma of Endocervix": 3
+  }
+ },
+ {
+  "task": "CESC:histological_grade",
+  "labelled": 299,
+  "n_all3": 286,
+  "coverage": 0.957,
+  "classes": {
+   "G2": 130,
+   "G3": 114,
+   "GX": 24,
+   "G1": 17,
+   "G4": 1
+  }
+ },
+ {
+  "task": "LUAD:histological_type",
+  "labelled": 519,
+  "n_all3": 451,
+  "coverage": 0.869,
+  "classes": {
+   "Lung Adenocarcinoma": 451
+  }
+ },
+ {
+  "task": "LUAD:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "TGCT:histological_type",
+  "labelled": 131,
+  "n_all3": 130,
+  "coverage": 0.992,
+  "classes": {
+   "Seminoma; NOS": 63,
+   "Non-Seminoma; Embryonal Carcinoma": 15,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor": 6,
+   "Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor": 4,
+   "Non-Seminoma; Yolk Sac Tumor": 3,
+   "Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Yolk Sac Tumor": 2,
+   "Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma": 2,
+   "Non-Seminoma; Teratoma (Mature)|Seminoma; NOS|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor": 2,
+   "Non-Seminoma; Embryonal Carcinoma|Seminoma; NOS": 2,
+   "Non-Seminoma; Teratoma (Mature)": 2,
+   "Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma|Seminoma; NOS": 2,
+   "Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Mature)": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Teratoma (Mature)": 1,
+   "Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor": 1,
+   "Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Teratoma (Mature)": 1,
+   "Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Embryonal Carcinoma": 1,
+   "Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Choriocarcinoma|Non-Seminoma; Yolk Sac Tumor|Seminoma; NOS": 1,
+   "Seminoma; NOS|Non-Seminoma; Embryonal Carcinoma": 1,
+   "Seminoma; NOS|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor": 1,
+   "Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Mature)|Seminoma; NOS": 1,
+   "Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)": 1,
+   "Seminoma; NOS|Non-Seminoma; Teratoma (Mature)": 1,
+   "Seminoma; NOS|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Seminoma; NOS": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Mature)": 1,
+   "Seminoma; NOS|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Embryonal Carcinoma": 1,
+   "Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Choriocarcinoma": 1,
+   "Seminoma; NOS|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Teratoma (Immature)": 1,
+   "Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Embryonal Carcinoma": 1,
+   "Non-Seminoma; Choriocarcinoma|Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)": 1,
+   "Non-Seminoma; Teratoma (Immature)|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Yolk Sac Tumor": 1,
+   "Seminoma; NOS|Non-Seminoma; Choriocarcinoma": 1,
+   "Seminoma; NOS|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Teratoma (Mature)|Non-Seminoma; Teratoma (Immature)": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Choriocarcinoma": 1,
+   "Non-Seminoma; Teratoma (Immature)": 1,
+   "Non-Seminoma; Embryonal Carcinoma|Non-Seminoma; Yolk Sac Tumor|Non-Seminoma; Teratoma (Immature)": 1
+  }
+ },
+ {
+  "task": "TGCT:histological_grade",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_mRNA",
+  "labelled": 1095,
+  "n_all3": 766,
+  "coverage": 0.7,
+  "classes": {
+   "LumA": 415,
+   "LumB": 144,
+   "Basal": 127,
+   "Her2": 46,
+   "Normal": 34
+  }
+ },
+ {
+  "task": "BRCA:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_other",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BRCA:Subtype_Selected",
+  "labelled": 1095,
+  "n_all3": 766,
+  "coverage": 0.7,
+  "classes": {
+   "BRCA.LumA": 415,
+   "BRCA.LumB": 144,
+   "BRCA.Basal": 127,
+   "BRCA.Her2": 46,
+   "BRCA.Normal": 34
+  }
+ },
+ {
+  "task": "UCEC:Subtype_mRNA",
+  "labelled": 321,
+  "n_all3": 211,
+  "coverage": 0.657,
+  "classes": {
+   "1": 87,
+   "2": 72,
+   "3": 52
+  }
+ },
+ {
+  "task": "UCEC:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "UCEC:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "UCEC:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "UCEC:Subtype_CNA",
+  "labelled": 350,
+  "n_all3": 239,
+  "coverage": 0.683,
+  "classes": {
+   "2": 83,
+   "4": 62,
+   "1": 61,
+   "3": 33
+  }
+ },
+ {
+  "task": "UCEC:Subtype_Integrative",
+  "labelled": 360,
+  "n_all3": 244,
+  "coverage": 0.678,
+  "classes": {
+   "Notassigned": 119,
+   "CN low": 51,
+   "CN high": 36,
+   "MSI": 29,
+   "POLE": 9
+  }
+ },
+ {
+  "task": "UCEC:Subtype_other",
+  "labelled": 360,
+  "n_all3": 244,
+  "coverage": 0.678,
+  "classes": {
+   "MSS": 144,
+   "MSI-H": 84,
+   "MSI-L": 13,
+   "Indeterminant": 3
+  }
+ },
+ {
+  "task": "UCEC:Subtype_Selected",
+  "labelled": 525,
+  "n_all3": 409,
+  "coverage": 0.779,
+  "classes": {
+   "UCEC.CN_HIGH": 140,
+   "UCEC.CN_LOW": 102,
+   "UCEC.MSI": 92,
+   "UCEC.POLE": 64,
+   "UCEC.NA": 11
+  }
+ },
+ {
+  "task": "KIRC:Subtype_mRNA",
+  "labelled": 417,
+  "n_all3": 229,
+  "coverage": 0.549,
+  "classes": {
+   "1": 90,
+   "4": 53,
+   "3": 50,
+   "2": 36
+  }
+ },
+ {
+  "task": "KIRC:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "KIRC:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "KIRC:Subtype_miRNA",
+  "labelled": 414,
+  "n_all3": 245,
+  "coverage": 0.592,
+  "classes": {
+   "3": 83,
+   "2": 66,
+   "4": 54,
+   "1": 42
+  }
+ },
+ {
+  "task": "KIRC:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "KIRC:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "KIRC:Subtype_other",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "KIRC:Subtype_Selected",
+  "labelled": 442,
+  "n_all3": 246,
+  "coverage": 0.557,
+  "classes": {
+   "KIRC.1": 90,
+   "KIRC.4": 53,
+   "KIRC.3": 50,
+   "KIRC.2": 36,
+   "KIRC.NA": 17
+  }
+ },
+ {
+  "task": "KIRP:Subtype_mRNA",
+  "labelled": 161,
+  "n_all3": 148,
+  "coverage": 0.919,
+  "classes": {
+   "mRNA.Cluster 1": 67,
+   "mRNA.Cluster 2": 59,
+   "mRNA.Cluster 3": 22
+  }
+ },
+ {
+  "task": "KIRP:Subtype_DNAmeth",
+  "labelled": 161,
+  "n_all3": 148,
+  "coverage": 0.919,
+  "classes": {
+   "DNA_meth_cluster:2": 112,
+   "DNA_meth_cluster:1": 27,
+   "CIMP": 9
+  }
+ },
+ {
+  "task": "KIRP:Subtype_protein",
+  "labelled": 125,
+  "n_all3": 123,
+  "coverage": 0.984,
+  "classes": {
+   "RPPA cluster 3": 63,
+   "RPPA cluster 2": 40,
+   "RPPA cluster 1": 20
+  }
+ },
+ {
+  "task": "KIRP:Subtype_miRNA",
+  "labelled": 161,
+  "n_all3": 148,
+  "coverage": 0.919,
+  "classes": {
+   "miRNA cluster:1": 75,
+   "miRNA cluster:4": 29,
+   "miRNA cluster:3": 28,
+   "miRNA cluster:2": 16
+  }
+ },
+ {
+  "task": "KIRP:Subtype_CNA",
+  "labelled": 161,
+  "n_all3": 148,
+  "coverage": 0.919,
+  "classes": {
+   "CN_2:Arm level Alterations,chr7 gain": 88,
+   "CN_3:Genome Stable, sporadic SCNAs, few p16 deletions": 38,
+   "CN_1:Genome Unstable, p16 deleted": 22
+  }
+ },
+ {
+  "task": "KIRP:Subtype_Integrative",
+  "labelled": 161,
+  "n_all3": 148,
+  "coverage": 0.919,
+  "classes": {
+   "C1": 84,
+   "C2a": 34,
+   "C2b": 21,
+   "C2c - CIMP": 9
+  }
+ },
+ {
+  "task": "KIRP:Subtype_other",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "KIRP:Subtype_Selected",
+  "labelled": 161,
+  "n_all3": 148,
+  "coverage": 0.919,
+  "classes": {
+   "KIRP.C1": 84,
+   "KIRP.C2a": 34,
+   "KIRP.C2b": 21,
+   "KIRP.C2c - CIMP": 9
+  }
+ },
+ {
+  "task": "STAD:Subtype_mRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "STAD:Subtype_other",
+  "labelled": 383,
+  "n_all3": 343,
+  "coverage": 0.896,
+  "classes": {
+   "CIN": 202,
+   "HM-indel": 59,
+   "GS": 46,
+   "EBV": 29,
+   "HM-SNV": 7
+  }
+ },
+ {
+  "task": "STAD:Subtype_Selected",
+  "labelled": 383,
+  "n_all3": 343,
+  "coverage": 0.896,
+  "classes": {
+   "GI.CIN": 202,
+   "GI.HM-indel": 59,
+   "GI.GS": 46,
+   "GI.EBV": 29,
+   "GI.HM-SNV": 7
+  }
+ },
+ {
+  "task": "HNSC:Subtype_mRNA",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "Basal": 87,
+   "Mesenchymal": 74,
+   "Atypical": 67,
+   "Classical": 48
+  }
+ },
+ {
+  "task": "HNSC:Subtype_DNAmeth",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "hyper-methylated": 112,
+   "normal-like": 81,
+   "CpG island hyper-methylated": 47,
+   "hypo-methylated": 36
+  }
+ },
+ {
+  "task": "HNSC:Subtype_protein",
+  "labelled": 200,
+  "n_all3": 199,
+  "coverage": 0.995,
+  "classes": {
+   "2": 52,
+   "1": 49,
+   "3": 49,
+   "4": 49
+  }
+ },
+ {
+  "task": "HNSC:Subtype_miRNA",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "4": 105,
+   "2": 61,
+   "1": 48,
+   "5": 36,
+   "3": 26
+  }
+ },
+ {
+  "task": "HNSC:Subtype_CNA",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "1": 106,
+   "2": 98,
+   "3": 72
+  }
+ },
+ {
+  "task": "HNSC:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "HNSC:Subtype_other",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "Paradigma.4": 79,
+   "Paradigma.2": 74,
+   "Paradigma.1": 61,
+   "Paradigma.5": 54,
+   "Paradigma.NA": 8
+  }
+ },
+ {
+  "task": "HNSC:Subtype_Selected",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "HNSC.Basal": 87,
+   "HNSC.Mesenchymal": 74,
+   "HNSC.Atypical": 67,
+   "HNSC.Classical": 48
+  }
+ },
+ {
+  "task": "BLCA:Subtype_mRNA",
+  "labelled": 129,
+  "n_all3": 129,
+  "coverage": 1.0,
+  "classes": {
+   "2": 42,
+   "1": 41,
+   "3": 31,
+   "4": 15
+  }
+ },
+ {
+  "task": "BLCA:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BLCA:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BLCA:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BLCA:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BLCA:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BLCA:Subtype_other",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "BLCA:Subtype_Selected",
+  "labelled": 129,
+  "n_all3": 129,
+  "coverage": 1.0,
+  "classes": {
+   "BLCA.2": 42,
+   "BLCA.1": 41,
+   "BLCA.3": 31,
+   "BLCA.4": 15
+  }
+ },
+ {
+  "task": "COAD:Subtype_mRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "COAD:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "COAD:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "COAD:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "COAD:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "COAD:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "COAD:Subtype_other",
+  "labelled": 339,
+  "n_all3": 262,
+  "coverage": 0.773,
+  "classes": {
+   "CIN": 176,
+   "HM-indel": 48,
+   "GS": 34,
+   "HM-SNV": 4
+  }
+ },
+ {
+  "task": "COAD:Subtype_Selected",
+  "labelled": 339,
+  "n_all3": 262,
+  "coverage": 0.773,
+  "classes": {
+   "GI.CIN": 176,
+   "GI.HM-indel": 48,
+   "GI.GS": 34,
+   "GI.HM-SNV": 4
+  }
+ },
+ {
+  "task": "READ:Subtype_mRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "READ:Subtype_other",
+  "labelled": 117,
+  "n_all3": 88,
+  "coverage": 0.752,
+  "classes": {
+   "CIN": 77,
+   "GS": 6,
+   "HM-indel": 3,
+   "HM-SNV": 2
+  }
+ },
+ {
+  "task": "READ:Subtype_Selected",
+  "labelled": 117,
+  "n_all3": 88,
+  "coverage": 0.752,
+  "classes": {
+   "GI.CIN": 77,
+   "GI.GS": 6,
+   "GI.HM-indel": 3,
+   "GI.HM-SNV": 2
+  }
+ },
+ {
+  "task": "LGG:Subtype_mRNA",
+  "labelled": 512,
+  "n_all3": 506,
+  "coverage": 0.988,
+  "classes": {
+   "LGr3": 223,
+   "LGr1": 120,
+   "LGr2": 86,
+   "LGr4": 77
+  }
+ },
+ {
+  "task": "LGG:Subtype_DNAmeth",
+  "labelled": 515,
+  "n_all3": 509,
+  "coverage": 0.988,
+  "classes": {
+   "LGm2": 248,
+   "LGm3": 121,
+   "LGm5": 45,
+   "LGm1": 45,
+   "LGm6": 27,
+   "LGm4": 23
+  }
+ },
+ {
+  "task": "LGG:Subtype_protein",
+  "labelled": 258,
+  "n_all3": 257,
+  "coverage": 0.996,
+  "classes": {
+   "K2": 231,
+   "K1": 26
+  }
+ },
+ {
+  "task": "LGG:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "LGG:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "LGG:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "LGG:Subtype_other",
+  "labelled": 512,
+  "n_all3": 506,
+  "coverage": 0.988,
+  "classes": {
+   "G-CIMP-high": 229,
+   "Codel": 171,
+   "Mesenchymal-like": 45,
+   "PA-like": 26,
+   "Classic-like": 23,
+   "G-CIMP-low": 12
+  }
+ },
+ {
+  "task": "LGG:Subtype_Selected",
+  "labelled": 515,
+  "n_all3": 509,
+  "coverage": 0.988,
+  "classes": {
+   "GBM_LGG.G-CIMP-high": 229,
+   "GBM_LGG.Codel": 171,
+   "GBM_LGG.Mesenchymal-like": 45,
+   "GBM_LGG.PA-like": 26,
+   "GBM_LGG.Classic-like": 23,
+   "GBM_LGG.G-CIMP-low": 12,
+   "GBM_LGG.NA": 3
+  }
+ },
+ {
+  "task": "PRAD:Subtype_mRNA",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "3": 115,
+   "1": 112,
+   "2": 103
+  }
+ },
+ {
+  "task": "PRAD:Subtype_DNAmeth",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "2": 109,
+   "3": 101,
+   "4": 80,
+   "1": 40
+  }
+ },
+ {
+  "task": "PRAD:Subtype_protein",
+  "labelled": 146,
+  "n_all3": 145,
+  "coverage": 0.993,
+  "classes": {
+   "3": 55,
+   "1": 51,
+   "2": 39
+  }
+ },
+ {
+  "task": "PRAD:Subtype_miRNA",
+  "labelled": 330,
+  "n_all3": 330,
+  "coverage": 1.0,
+  "classes": {
+   "1": 139,
+   "6": 69,
+   "2": 39,
+   "4": 35,
+   "3": 24,
+   "5": 24
+  }
+ },
+ {
+  "task": "PRAD:Subtype_CNA",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "Some_SCNA": 166,
+   "More_SCNA": 106,
+   "Quiet": 58
+  }
+ },
+ {
+  "task": "PRAD:Subtype_Integrative",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "3": 138,
+   "2": 108,
+   "1": 84
+  }
+ },
+ {
+  "task": "PRAD:Subtype_other",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "1-ERG": 151,
+   "8-other": 85,
+   "5-SPOP": 37,
+   "2-ETV1": 27,
+   "3-ETV4": 14,
+   "6-FOXA1": 9,
+   "4-FLI1": 4,
+   "7-IDH1": 3
+  }
+ },
+ {
+  "task": "PRAD:Subtype_Selected",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "PRAD.1-ERG": 151,
+   "PRAD.8-other": 85,
+   "PRAD.5-SPOP": 37,
+   "PRAD.2-ETV1": 27,
+   "PRAD.3-ETV4": 14,
+   "PRAD.6-FOXA1": 9,
+   "PRAD.4-FLI1": 4,
+   "PRAD.7-IDH1": 3
+  }
+ },
+ {
+  "task": "ESCA:Subtype_mRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:Subtype_DNAmeth",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:Subtype_protein",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:Subtype_miRNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:Subtype_CNA",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:Subtype_Integrative",
+  "labelled": 0,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "ESCA:Subtype_other",
+  "labelled": 169,
+  "n_all3": 169,
+  "coverage": 1.0,
+  "classes": {
+   "ESCC": 90,
+   "CIN": 74,
+   "HM-SNV": 2,
+   "HM-indel": 2,
+   "GS": 1
+  }
+ },
+ {
+  "task": "ESCA:Subtype_Selected",
+  "labelled": 169,
+  "n_all3": 169,
+  "coverage": 1.0,
+  "classes": {
+   "GI.ESCC": 90,
+   "GI.CIN": 74,
+   "GI.HM-SNV": 2,
+   "GI.HM-indel": 2,
+   "GI.GS": 1
+  }
+ },
+ {
+  "task": "BRCA:amp_CCND1",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 651,
+   "amp": 106
+  }
+ },
+ {
+  "task": "BRCA:deepdel_CCND1",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_CDK4",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 749,
+   "amp": 8
+  }
+ },
+ {
+  "task": "BRCA:deepdel_CDK4",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_CDKN2A",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 753,
+   "amp": 4
+  }
+ },
+ {
+  "task": "BRCA:deepdel_CDKN2A",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 731,
+   "deepdel": 26
+  }
+ },
+ {
+  "task": "BRCA:amp_E2F3",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 741,
+   "amp": 16
+  }
+ },
+ {
+  "task": "BRCA:deepdel_E2F3",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_EGFR",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 747,
+   "amp": 10
+  }
+ },
+ {
+  "task": "BRCA:deepdel_EGFR",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_ERBB2",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 681,
+   "amp": 76
+  }
+ },
+ {
+  "task": "BRCA:deepdel_ERBB2",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_FGFR1",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 679,
+   "amp": 78
+  }
+ },
+ {
+  "task": "BRCA:deepdel_FGFR1",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 751,
+   "deepdel": 6
+  }
+ },
+ {
+  "task": "BRCA:amp_KRAS",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 746,
+   "amp": 11
+  }
+ },
+ {
+  "task": "BRCA:deepdel_KRAS",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 755,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "BRCA:amp_MDM2",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 738,
+   "amp": 19
+  }
+ },
+ {
+  "task": "BRCA:deepdel_MDM2",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_MET",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 755,
+   "amp": 2
+  }
+ },
+ {
+  "task": "BRCA:deepdel_MET",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_MYC",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 661,
+   "amp": 96
+  }
+ },
+ {
+  "task": "BRCA:deepdel_MYC",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "BRCA:amp_PTEN",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 755,
+   "amp": 2
+  }
+ },
+ {
+  "task": "BRCA:deepdel_PTEN",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 720,
+   "deepdel": 37
+  }
+ },
+ {
+  "task": "BRCA:amp_RB1",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 756,
+   "amp": 1
+  }
+ },
+ {
+  "task": "BRCA:deepdel_RB1",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 735,
+   "deepdel": 22
+  }
+ },
+ {
+  "task": "BRCA:amp_SOX2",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 742,
+   "amp": 15
+  }
+ },
+ {
+  "task": "BRCA:deepdel_SOX2",
+  "labelled": 1069,
+  "n_all3": 757,
+  "coverage": 0.708,
+  "classes": {
+   "not": 757
+  }
+ },
+ {
+  "task": "STAD:amp_CCND1",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 337,
+   "amp": 28
+  }
+ },
+ {
+  "task": "STAD:deepdel_CCND1",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:amp_CDK4",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 357,
+   "amp": 8
+  }
+ },
+ {
+  "task": "STAD:deepdel_CDK4",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:amp_CDKN2A",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 364,
+   "amp": 1
+  }
+ },
+ {
+  "task": "STAD:deepdel_CDKN2A",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 320,
+   "deepdel": 45
+  }
+ },
+ {
+  "task": "STAD:amp_E2F3",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 362,
+   "amp": 3
+  }
+ },
+ {
+  "task": "STAD:deepdel_E2F3",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 362,
+   "deepdel": 3
+  }
+ },
+ {
+  "task": "STAD:amp_EGFR",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 345,
+   "amp": 20
+  }
+ },
+ {
+  "task": "STAD:deepdel_EGFR",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 364,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "STAD:amp_ERBB2",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 317,
+   "amp": 48
+  }
+ },
+ {
+  "task": "STAD:deepdel_ERBB2",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:amp_FGFR1",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 361,
+   "amp": 4
+  }
+ },
+ {
+  "task": "STAD:deepdel_FGFR1",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 364,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "STAD:amp_KRAS",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 337,
+   "amp": 28
+  }
+ },
+ {
+  "task": "STAD:deepdel_KRAS",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:amp_MDM2",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 350,
+   "amp": 15
+  }
+ },
+ {
+  "task": "STAD:deepdel_MDM2",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:amp_MET",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 355,
+   "amp": 10
+  }
+ },
+ {
+  "task": "STAD:deepdel_MET",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 364,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "STAD:amp_MYC",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 320,
+   "amp": 45
+  }
+ },
+ {
+  "task": "STAD:deepdel_MYC",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:amp_PTEN",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "STAD:deepdel_PTEN",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 348,
+   "deepdel": 17
+  }
+ },
+ {
+  "task": "STAD:amp_RB1",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 357,
+   "amp": 8
+  }
+ },
+ {
+  "task": "STAD:deepdel_RB1",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 361,
+   "deepdel": 4
+  }
+ },
+ {
+  "task": "STAD:amp_SOX2",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 345,
+   "amp": 20
+  }
+ },
+ {
+  "task": "STAD:deepdel_SOX2",
+  "labelled": 438,
+  "n_all3": 365,
+  "coverage": 0.833,
+  "classes": {
+   "not": 365
+  }
+ },
+ {
+  "task": "HNSC:amp_CCND1",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 386,
+   "amp": 120
+  }
+ },
+ {
+  "task": "HNSC:deepdel_CCND1",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:amp_CDK4",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 503,
+   "amp": 3
+  }
+ },
+ {
+  "task": "HNSC:deepdel_CDK4",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:amp_CDKN2A",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:deepdel_CDKN2A",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 348,
+   "deepdel": 158
+  }
+ },
+ {
+  "task": "HNSC:amp_E2F3",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 504,
+   "amp": 2
+  }
+ },
+ {
+  "task": "HNSC:deepdel_E2F3",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 505,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "HNSC:amp_EGFR",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 453,
+   "amp": 53
+  }
+ },
+ {
+  "task": "HNSC:deepdel_EGFR",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:amp_ERBB2",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 495,
+   "amp": 11
+  }
+ },
+ {
+  "task": "HNSC:deepdel_ERBB2",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:amp_FGFR1",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 473,
+   "amp": 33
+  }
+ },
+ {
+  "task": "HNSC:deepdel_FGFR1",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 498,
+   "deepdel": 8
+  }
+ },
+ {
+  "task": "HNSC:amp_KRAS",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 500,
+   "amp": 6
+  }
+ },
+ {
+  "task": "HNSC:deepdel_KRAS",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 505,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "HNSC:amp_MDM2",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 487,
+   "amp": 19
+  }
+ },
+ {
+  "task": "HNSC:deepdel_MDM2",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 505,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "HNSC:amp_MET",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 503,
+   "amp": 3
+  }
+ },
+ {
+  "task": "HNSC:deepdel_MET",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 505,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "HNSC:amp_MYC",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 458,
+   "amp": 48
+  }
+ },
+ {
+  "task": "HNSC:deepdel_MYC",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:amp_PTEN",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:deepdel_PTEN",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 491,
+   "deepdel": 15
+  }
+ },
+ {
+  "task": "HNSC:amp_RB1",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "HNSC:deepdel_RB1",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 500,
+   "deepdel": 6
+  }
+ },
+ {
+  "task": "HNSC:amp_SOX2",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 427,
+   "amp": 79
+  }
+ },
+ {
+  "task": "HNSC:deepdel_SOX2",
+  "labelled": 517,
+  "n_all3": 506,
+  "coverage": 0.979,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "BLCA:amp_CCND1",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 356,
+   "amp": 45
+  }
+ },
+ {
+  "task": "BLCA:deepdel_CCND1",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:amp_CDK4",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 396,
+   "amp": 5
+  }
+ },
+ {
+  "task": "BLCA:deepdel_CDK4",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:amp_CDKN2A",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 400,
+   "amp": 1
+  }
+ },
+ {
+  "task": "BLCA:deepdel_CDKN2A",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 274,
+   "deepdel": 127
+  }
+ },
+ {
+  "task": "BLCA:amp_E2F3",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 338,
+   "amp": 63
+  }
+ },
+ {
+  "task": "BLCA:deepdel_E2F3",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 400,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "BLCA:amp_EGFR",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 382,
+   "amp": 19
+  }
+ },
+ {
+  "task": "BLCA:deepdel_EGFR",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:amp_ERBB2",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 379,
+   "amp": 22
+  }
+ },
+ {
+  "task": "BLCA:deepdel_ERBB2",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:amp_FGFR1",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 368,
+   "amp": 33
+  }
+ },
+ {
+  "task": "BLCA:deepdel_FGFR1",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 392,
+   "deepdel": 9
+  }
+ },
+ {
+  "task": "BLCA:amp_KRAS",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 386,
+   "amp": 15
+  }
+ },
+ {
+  "task": "BLCA:deepdel_KRAS",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 400,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "BLCA:amp_MDM2",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 365,
+   "amp": 36
+  }
+ },
+ {
+  "task": "BLCA:deepdel_MDM2",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:amp_MET",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 393,
+   "amp": 8
+  }
+ },
+ {
+  "task": "BLCA:deepdel_MET",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 400,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "BLCA:amp_MYC",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 375,
+   "amp": 26
+  }
+ },
+ {
+  "task": "BLCA:deepdel_MYC",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:amp_PTEN",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 399,
+   "amp": 2
+  }
+ },
+ {
+  "task": "BLCA:deepdel_PTEN",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 388,
+   "deepdel": 13
+  }
+ },
+ {
+  "task": "BLCA:amp_RB1",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "BLCA:deepdel_RB1",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 365,
+   "deepdel": 36
+  }
+ },
+ {
+  "task": "BLCA:amp_SOX2",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 388,
+   "amp": 13
+  }
+ },
+ {
+  "task": "BLCA:deepdel_SOX2",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "not": 401
+  }
+ },
+ {
+  "task": "PRAD:amp_CCND1",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 475,
+   "amp": 9
+  }
+ },
+ {
+  "task": "PRAD:deepdel_CCND1",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:amp_CDK4",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:deepdel_CDK4",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:amp_CDKN2A",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:deepdel_CDKN2A",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 478,
+   "deepdel": 6
+  }
+ },
+ {
+  "task": "PRAD:amp_E2F3",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:deepdel_E2F3",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 482,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "PRAD:amp_EGFR",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 483,
+   "amp": 1
+  }
+ },
+ {
+  "task": "PRAD:deepdel_EGFR",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 483,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "PRAD:amp_ERBB2",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 482,
+   "amp": 2
+  }
+ },
+ {
+  "task": "PRAD:deepdel_ERBB2",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 481,
+   "deepdel": 3
+  }
+ },
+ {
+  "task": "PRAD:amp_FGFR1",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 469,
+   "amp": 15
+  }
+ },
+ {
+  "task": "PRAD:deepdel_FGFR1",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 463,
+   "deepdel": 21
+  }
+ },
+ {
+  "task": "PRAD:amp_KRAS",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 481,
+   "amp": 3
+  }
+ },
+ {
+  "task": "PRAD:deepdel_KRAS",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 483,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "PRAD:amp_MDM2",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 479,
+   "amp": 5
+  }
+ },
+ {
+  "task": "PRAD:deepdel_MDM2",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:amp_MET",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 480,
+   "amp": 4
+  }
+ },
+ {
+  "task": "PRAD:deepdel_MET",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 483,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "PRAD:amp_MYC",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 445,
+   "amp": 39
+  }
+ },
+ {
+  "task": "PRAD:deepdel_MYC",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 482,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "PRAD:amp_PTEN",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 483,
+   "amp": 1
+  }
+ },
+ {
+  "task": "PRAD:deepdel_PTEN",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 399,
+   "deepdel": 85
+  }
+ },
+ {
+  "task": "PRAD:amp_RB1",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 484
+  }
+ },
+ {
+  "task": "PRAD:deepdel_RB1",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 438,
+   "deepdel": 46
+  }
+ },
+ {
+  "task": "PRAD:amp_SOX2",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 477,
+   "amp": 7
+  }
+ },
+ {
+  "task": "PRAD:deepdel_SOX2",
+  "labelled": 489,
+  "n_all3": 484,
+  "coverage": 0.99,
+  "classes": {
+   "not": 477,
+   "deepdel": 7
+  }
+ },
+ {
+  "task": "UCEC:amp_CCND1",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 402,
+   "amp": 9
+  }
+ },
+ {
+  "task": "UCEC:deepdel_CCND1",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 409,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "UCEC:amp_CDK4",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 410,
+   "amp": 1
+  }
+ },
+ {
+  "task": "UCEC:deepdel_CDK4",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_CDKN2A",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 408,
+   "amp": 3
+  }
+ },
+ {
+  "task": "UCEC:deepdel_CDKN2A",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_E2F3",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 407,
+   "amp": 4
+  }
+ },
+ {
+  "task": "UCEC:deepdel_E2F3",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_EGFR",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 406,
+   "amp": 5
+  }
+ },
+ {
+  "task": "UCEC:deepdel_EGFR",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_ERBB2",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 390,
+   "amp": 21
+  }
+ },
+ {
+  "task": "UCEC:deepdel_ERBB2",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 410,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "UCEC:amp_FGFR1",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 399,
+   "amp": 12
+  }
+ },
+ {
+  "task": "UCEC:deepdel_FGFR1",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 405,
+   "deepdel": 6
+  }
+ },
+ {
+  "task": "UCEC:amp_KRAS",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 402,
+   "amp": 9
+  }
+ },
+ {
+  "task": "UCEC:deepdel_KRAS",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_MDM2",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 409,
+   "amp": 2
+  }
+ },
+ {
+  "task": "UCEC:deepdel_MDM2",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_MET",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 409,
+   "amp": 2
+  }
+ },
+ {
+  "task": "UCEC:deepdel_MET",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_MYC",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 370,
+   "amp": 41
+  }
+ },
+ {
+  "task": "UCEC:deepdel_MYC",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:amp_PTEN",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 409,
+   "amp": 2
+  }
+ },
+ {
+  "task": "UCEC:deepdel_PTEN",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 397,
+   "deepdel": 14
+  }
+ },
+ {
+  "task": "UCEC:amp_RB1",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 411
+  }
+ },
+ {
+  "task": "UCEC:deepdel_RB1",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 406,
+   "deepdel": 5
+  }
+ },
+ {
+  "task": "UCEC:amp_SOX2",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 382,
+   "amp": 29
+  }
+ },
+ {
+  "task": "UCEC:deepdel_SOX2",
+  "labelled": 523,
+  "n_all3": 411,
+  "coverage": 0.786,
+  "classes": {
+   "not": 410,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "LGG:amp_CCND1",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 505,
+   "amp": 1
+  }
+ },
+ {
+  "task": "LGG:deepdel_CCND1",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_CDK4",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 485,
+   "amp": 21
+  }
+ },
+ {
+  "task": "LGG:deepdel_CDK4",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 505,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "LGG:amp_CDKN2A",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:deepdel_CDKN2A",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 451,
+   "deepdel": 55
+  }
+ },
+ {
+  "task": "LGG:amp_E2F3",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 504,
+   "amp": 2
+  }
+ },
+ {
+  "task": "LGG:deepdel_E2F3",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_EGFR",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 467,
+   "amp": 39
+  }
+ },
+ {
+  "task": "LGG:deepdel_EGFR",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_ERBB2",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:deepdel_ERBB2",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_FGFR1",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 504,
+   "amp": 2
+  }
+ },
+ {
+  "task": "LGG:deepdel_FGFR1",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_KRAS",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 495,
+   "amp": 11
+  }
+ },
+ {
+  "task": "LGG:deepdel_KRAS",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_MDM2",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 503,
+   "amp": 3
+  }
+ },
+ {
+  "task": "LGG:deepdel_MDM2",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 505,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "LGG:amp_MET",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 499,
+   "amp": 7
+  }
+ },
+ {
+  "task": "LGG:deepdel_MET",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_MYC",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 484,
+   "amp": 22
+  }
+ },
+ {
+  "task": "LGG:deepdel_MYC",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:amp_PTEN",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "LGG:deepdel_PTEN",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 501,
+   "deepdel": 5
+  }
+ },
+ {
+  "task": "LGG:amp_RB1",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 505,
+   "amp": 1
+  }
+ },
+ {
+  "task": "LGG:deepdel_RB1",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 498,
+   "deepdel": 8
+  }
+ },
+ {
+  "task": "LGG:amp_SOX2",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 500,
+   "amp": 6
+  }
+ },
+ {
+  "task": "LGG:deepdel_SOX2",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "not": 506
+  }
+ },
+ {
+  "task": "COAD:amp_CCND1",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_CCND1",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 284,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "COAD:amp_CDK4",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_CDK4",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_CDKN2A",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 283,
+   "amp": 2
+  }
+ },
+ {
+  "task": "COAD:deepdel_CDKN2A",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 282,
+   "deepdel": 3
+  }
+ },
+ {
+  "task": "COAD:amp_E2F3",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_E2F3",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 284,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "COAD:amp_EGFR",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 282,
+   "amp": 3
+  }
+ },
+ {
+  "task": "COAD:deepdel_EGFR",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_ERBB2",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 278,
+   "amp": 7
+  }
+ },
+ {
+  "task": "COAD:deepdel_ERBB2",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_FGFR1",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 271,
+   "amp": 14
+  }
+ },
+ {
+  "task": "COAD:deepdel_FGFR1",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 279,
+   "deepdel": 6
+  }
+ },
+ {
+  "task": "COAD:amp_KRAS",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 283,
+   "amp": 2
+  }
+ },
+ {
+  "task": "COAD:deepdel_KRAS",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_MDM2",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_MDM2",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_MET",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_MET",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_MYC",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 271,
+   "amp": 14
+  }
+ },
+ {
+  "task": "COAD:deepdel_MYC",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:amp_PTEN",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_PTEN",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 275,
+   "deepdel": 10
+  }
+ },
+ {
+  "task": "COAD:amp_RB1",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 282,
+   "amp": 3
+  }
+ },
+ {
+  "task": "COAD:deepdel_RB1",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 283,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "COAD:amp_SOX2",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "COAD:deepdel_SOX2",
+  "labelled": 434,
+  "n_all3": 285,
+  "coverage": 0.657,
+  "classes": {
+   "not": 285
+  }
+ },
+ {
+  "task": "READ:amp_CCND1",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 90,
+   "amp": 1
+  }
+ },
+ {
+  "task": "READ:deepdel_CCND1",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_CDK4",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_CDK4",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_CDKN2A",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_CDKN2A",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 90,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "READ:amp_E2F3",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_E2F3",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_EGFR",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_EGFR",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_ERBB2",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 86,
+   "amp": 5
+  }
+ },
+ {
+  "task": "READ:deepdel_ERBB2",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_FGFR1",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 86,
+   "amp": 5
+  }
+ },
+ {
+  "task": "READ:deepdel_FGFR1",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_KRAS",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 88,
+   "amp": 3
+  }
+ },
+ {
+  "task": "READ:deepdel_KRAS",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_MDM2",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 90,
+   "amp": 1
+  }
+ },
+ {
+  "task": "READ:deepdel_MDM2",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_MET",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_MET",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_MYC",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 87,
+   "amp": 4
+  }
+ },
+ {
+  "task": "READ:deepdel_MYC",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_PTEN",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_PTEN",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_RB1",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 89,
+   "amp": 2
+  }
+ },
+ {
+  "task": "READ:deepdel_RB1",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:amp_SOX2",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "READ:deepdel_SOX2",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "not": 91
+  }
+ },
+ {
+  "task": "ESCA:amp_CCND1",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 118,
+   "amp": 62
+  }
+ },
+ {
+  "task": "ESCA:deepdel_CCND1",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:amp_CDK4",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 179,
+   "amp": 1
+  }
+ },
+ {
+  "task": "ESCA:deepdel_CDK4",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:amp_CDKN2A",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:deepdel_CDKN2A",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 109,
+   "deepdel": 71
+  }
+ },
+ {
+  "task": "ESCA:amp_E2F3",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 177,
+   "amp": 3
+  }
+ },
+ {
+  "task": "ESCA:deepdel_E2F3",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 178,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "ESCA:amp_EGFR",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 159,
+   "amp": 21
+  }
+ },
+ {
+  "task": "ESCA:deepdel_EGFR",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 179,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "ESCA:amp_ERBB2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 152,
+   "amp": 28
+  }
+ },
+ {
+  "task": "ESCA:deepdel_ERBB2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:amp_FGFR1",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 169,
+   "amp": 11
+  }
+ },
+ {
+  "task": "ESCA:deepdel_FGFR1",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 178,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "ESCA:amp_KRAS",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 167,
+   "amp": 13
+  }
+ },
+ {
+  "task": "ESCA:deepdel_KRAS",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 179,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "ESCA:amp_MDM2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 171,
+   "amp": 9
+  }
+ },
+ {
+  "task": "ESCA:deepdel_MDM2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:amp_MET",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 174,
+   "amp": 6
+  }
+ },
+ {
+  "task": "ESCA:deepdel_MET",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 178,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "ESCA:amp_MYC",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 141,
+   "amp": 39
+  }
+ },
+ {
+  "task": "ESCA:deepdel_MYC",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:amp_PTEN",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "ESCA:deepdel_PTEN",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 173,
+   "deepdel": 7
+  }
+ },
+ {
+  "task": "ESCA:amp_RB1",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 179,
+   "amp": 1
+  }
+ },
+ {
+  "task": "ESCA:deepdel_RB1",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 174,
+   "deepdel": 6
+  }
+ },
+ {
+  "task": "ESCA:amp_SOX2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 150,
+   "amp": 30
+  }
+ },
+ {
+  "task": "ESCA:deepdel_SOX2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "not": 180
+  }
+ },
+ {
+  "task": "LIHC:amp_CCND1",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 332,
+   "amp": 25
+  }
+ },
+ {
+  "task": "LIHC:deepdel_CCND1",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_CDK4",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 353,
+   "amp": 4
+  }
+ },
+ {
+  "task": "LIHC:deepdel_CDK4",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_CDKN2A",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 356,
+   "amp": 1
+  }
+ },
+ {
+  "task": "LIHC:deepdel_CDKN2A",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 338,
+   "deepdel": 19
+  }
+ },
+ {
+  "task": "LIHC:amp_E2F3",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 348,
+   "amp": 9
+  }
+ },
+ {
+  "task": "LIHC:deepdel_E2F3",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_EGFR",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 353,
+   "amp": 4
+  }
+ },
+ {
+  "task": "LIHC:deepdel_EGFR",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_ERBB2",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 354,
+   "amp": 3
+  }
+ },
+ {
+  "task": "LIHC:deepdel_ERBB2",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 356,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "LIHC:amp_FGFR1",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 353,
+   "amp": 4
+  }
+ },
+ {
+  "task": "LIHC:deepdel_FGFR1",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 340,
+   "deepdel": 17
+  }
+ },
+ {
+  "task": "LIHC:amp_KRAS",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 354,
+   "amp": 3
+  }
+ },
+ {
+  "task": "LIHC:deepdel_KRAS",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_MDM2",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 353,
+   "amp": 4
+  }
+ },
+ {
+  "task": "LIHC:deepdel_MDM2",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_MET",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 348,
+   "amp": 9
+  }
+ },
+ {
+  "task": "LIHC:deepdel_MET",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:amp_MYC",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 316,
+   "amp": 41
+  }
+ },
+ {
+  "task": "LIHC:deepdel_MYC",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 356,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "LIHC:amp_PTEN",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:deepdel_PTEN",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 344,
+   "deepdel": 13
+  }
+ },
+ {
+  "task": "LIHC:amp_RB1",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "LIHC:deepdel_RB1",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 338,
+   "deepdel": 19
+  }
+ },
+ {
+  "task": "LIHC:amp_SOX2",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 353,
+   "amp": 4
+  }
+ },
+ {
+  "task": "LIHC:deepdel_SOX2",
+  "labelled": 367,
+  "n_all3": 357,
+  "coverage": 0.973,
+  "classes": {
+   "not": 357
+  }
+ },
+ {
+  "task": "KIRC:amp_CCND1",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_CCND1",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_CDK4",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 305,
+   "amp": 1
+  }
+ },
+ {
+  "task": "KIRC:deepdel_CDK4",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_CDKN2A",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_CDKN2A",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 297,
+   "deepdel": 9
+  }
+ },
+ {
+  "task": "KIRC:amp_E2F3",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_E2F3",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_EGFR",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_EGFR",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_ERBB2",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 305,
+   "amp": 1
+  }
+ },
+ {
+  "task": "KIRC:deepdel_ERBB2",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_FGFR1",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 305,
+   "amp": 1
+  }
+ },
+ {
+  "task": "KIRC:deepdel_FGFR1",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 303,
+   "deepdel": 3
+  }
+ },
+ {
+  "task": "KIRC:amp_KRAS",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_KRAS",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_MDM2",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 305,
+   "amp": 1
+  }
+ },
+ {
+  "task": "KIRC:deepdel_MDM2",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_MET",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_MET",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_MYC",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 304,
+   "amp": 2
+  }
+ },
+ {
+  "task": "KIRC:deepdel_MYC",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_PTEN",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_PTEN",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 302,
+   "deepdel": 4
+  }
+ },
+ {
+  "task": "KIRC:amp_RB1",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:deepdel_RB1",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRC:amp_SOX2",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 302,
+   "amp": 4
+  }
+ },
+ {
+  "task": "KIRC:deepdel_SOX2",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "not": 306
+  }
+ },
+ {
+  "task": "KIRP:amp_CCND1",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 267,
+   "amp": 1
+  }
+ },
+ {
+  "task": "KIRP:deepdel_CCND1",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_CDK4",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_CDK4",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_CDKN2A",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_CDKN2A",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 259,
+   "deepdel": 9
+  }
+ },
+ {
+  "task": "KIRP:amp_E2F3",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_E2F3",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_EGFR",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 266,
+   "amp": 2
+  }
+ },
+ {
+  "task": "KIRP:deepdel_EGFR",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_ERBB2",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_ERBB2",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_FGFR1",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 267,
+   "amp": 1
+  }
+ },
+ {
+  "task": "KIRP:deepdel_FGFR1",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 267,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "KIRP:amp_KRAS",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_KRAS",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_MDM2",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_MDM2",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_MET",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 264,
+   "amp": 4
+  }
+ },
+ {
+  "task": "KIRP:deepdel_MET",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_MYC",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_MYC",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_PTEN",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_PTEN",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 267,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "KIRP:amp_RB1",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:deepdel_RB1",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "KIRP:amp_SOX2",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 266,
+   "amp": 2
+  }
+ },
+ {
+  "task": "KIRP:deepdel_SOX2",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "not": 268
+  }
+ },
+ {
+  "task": "CESC:amp_CCND1",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 284,
+   "amp": 6
+  }
+ },
+ {
+  "task": "CESC:deepdel_CCND1",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 289,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "CESC:amp_CDK4",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:deepdel_CDK4",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_CDKN2A",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:deepdel_CDKN2A",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 289,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "CESC:amp_E2F3",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 288,
+   "amp": 2
+  }
+ },
+ {
+  "task": "CESC:deepdel_E2F3",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_EGFR",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 283,
+   "amp": 7
+  }
+ },
+ {
+  "task": "CESC:deepdel_EGFR",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_ERBB2",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 274,
+   "amp": 16
+  }
+ },
+ {
+  "task": "CESC:deepdel_ERBB2",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 289,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "CESC:amp_FGFR1",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 287,
+   "amp": 3
+  }
+ },
+ {
+  "task": "CESC:deepdel_FGFR1",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 288,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "CESC:amp_KRAS",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 288,
+   "amp": 2
+  }
+ },
+ {
+  "task": "CESC:deepdel_KRAS",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_MDM2",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 287,
+   "amp": 3
+  }
+ },
+ {
+  "task": "CESC:deepdel_MDM2",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_MET",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 289,
+   "amp": 1
+  }
+ },
+ {
+  "task": "CESC:deepdel_MET",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_MYC",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 279,
+   "amp": 11
+  }
+ },
+ {
+  "task": "CESC:deepdel_MYC",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:amp_PTEN",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 289,
+   "amp": 1
+  }
+ },
+ {
+  "task": "CESC:deepdel_PTEN",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 276,
+   "deepdel": 14
+  }
+ },
+ {
+  "task": "CESC:amp_RB1",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "CESC:deepdel_RB1",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 281,
+   "deepdel": 9
+  }
+ },
+ {
+  "task": "CESC:amp_SOX2",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 248,
+   "amp": 42
+  }
+ },
+ {
+  "task": "CESC:deepdel_SOX2",
+  "labelled": 293,
+  "n_all3": 290,
+  "coverage": 0.99,
+  "classes": {
+   "not": 290
+  }
+ },
+ {
+  "task": "THCA:amp_CCND1",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_CCND1",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_CDK4",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_CDK4",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_CDKN2A",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_CDKN2A",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_E2F3",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_E2F3",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_EGFR",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_EGFR",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_ERBB2",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 493,
+   "amp": 1
+  }
+ },
+ {
+  "task": "THCA:deepdel_ERBB2",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_FGFR1",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_FGFR1",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_KRAS",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_KRAS",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_MDM2",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_MDM2",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_MET",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_MET",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:amp_MYC",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_MYC",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 493,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "THCA:amp_PTEN",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_PTEN",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 489,
+   "deepdel": 5
+  }
+ },
+ {
+  "task": "THCA:amp_RB1",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_RB1",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 493,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "THCA:amp_SOX2",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "THCA:deepdel_SOX2",
+  "labelled": 497,
+  "n_all3": 494,
+  "coverage": 0.994,
+  "classes": {
+   "not": 494
+  }
+ },
+ {
+  "task": "SARC:amp_CCND1",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 245,
+   "amp": 5
+  }
+ },
+ {
+  "task": "SARC:deepdel_CCND1",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 248,
+   "deepdel": 2
+  }
+ },
+ {
+  "task": "SARC:amp_CDK4",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 206,
+   "amp": 44
+  }
+ },
+ {
+  "task": "SARC:deepdel_CDK4",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:amp_CDKN2A",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 249,
+   "amp": 1
+  }
+ },
+ {
+  "task": "SARC:deepdel_CDKN2A",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 213,
+   "deepdel": 37
+  }
+ },
+ {
+  "task": "SARC:amp_E2F3",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 248,
+   "amp": 2
+  }
+ },
+ {
+  "task": "SARC:deepdel_E2F3",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:amp_EGFR",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 245,
+   "amp": 5
+  }
+ },
+ {
+  "task": "SARC:deepdel_EGFR",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:amp_ERBB2",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:deepdel_ERBB2",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:amp_FGFR1",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 238,
+   "amp": 12
+  }
+ },
+ {
+  "task": "SARC:deepdel_FGFR1",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 249,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "SARC:amp_KRAS",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 245,
+   "amp": 5
+  }
+ },
+ {
+  "task": "SARC:deepdel_KRAS",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 247,
+   "deepdel": 3
+  }
+ },
+ {
+  "task": "SARC:amp_MDM2",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 203,
+   "amp": 47
+  }
+ },
+ {
+  "task": "SARC:deepdel_MDM2",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:amp_MET",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 246,
+   "amp": 4
+  }
+ },
+ {
+  "task": "SARC:deepdel_MET",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:amp_MYC",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 241,
+   "amp": 9
+  }
+ },
+ {
+  "task": "SARC:deepdel_MYC",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 249,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "SARC:amp_PTEN",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:deepdel_PTEN",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 235,
+   "deepdel": 15
+  }
+ },
+ {
+  "task": "SARC:amp_RB1",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "SARC:deepdel_RB1",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 213,
+   "deepdel": 37
+  }
+ },
+ {
+  "task": "SARC:amp_SOX2",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 248,
+   "amp": 2
+  }
+ },
+ {
+  "task": "SARC:deepdel_SOX2",
+  "labelled": 253,
+  "n_all3": 250,
+  "coverage": 0.988,
+  "classes": {
+   "not": 250
+  }
+ },
+ {
+  "task": "PAAD:amp_CCND1",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 174,
+   "amp": 2
+  }
+ },
+ {
+  "task": "PAAD:deepdel_CCND1",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_CDK4",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 173,
+   "amp": 3
+  }
+ },
+ {
+  "task": "PAAD:deepdel_CDK4",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_CDKN2A",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:deepdel_CDKN2A",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 127,
+   "deepdel": 49
+  }
+ },
+ {
+  "task": "PAAD:amp_E2F3",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 174,
+   "amp": 2
+  }
+ },
+ {
+  "task": "PAAD:deepdel_E2F3",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_EGFR",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 175,
+   "amp": 1
+  }
+ },
+ {
+  "task": "PAAD:deepdel_EGFR",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_ERBB2",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 167,
+   "amp": 9
+  }
+ },
+ {
+  "task": "PAAD:deepdel_ERBB2",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_FGFR1",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 170,
+   "amp": 6
+  }
+ },
+ {
+  "task": "PAAD:deepdel_FGFR1",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_KRAS",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 169,
+   "amp": 7
+  }
+ },
+ {
+  "task": "PAAD:deepdel_KRAS",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_MDM2",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 172,
+   "amp": 4
+  }
+ },
+ {
+  "task": "PAAD:deepdel_MDM2",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_MET",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:deepdel_MET",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_MYC",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 153,
+   "amp": 23
+  }
+ },
+ {
+  "task": "PAAD:deepdel_MYC",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:amp_PTEN",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 175,
+   "amp": 1
+  }
+ },
+ {
+  "task": "PAAD:deepdel_PTEN",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 175,
+   "deepdel": 1
+  }
+ },
+ {
+  "task": "PAAD:amp_RB1",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "PAAD:deepdel_RB1",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 172,
+   "deepdel": 4
+  }
+ },
+ {
+  "task": "PAAD:amp_SOX2",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 172,
+   "amp": 4
+  }
+ },
+ {
+  "task": "PAAD:deepdel_SOX2",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "not": 176
+  }
+ },
+ {
+  "task": "BRCA:brca_pancan:SUBTYPE",
+  "labelled": 981,
+  "n_all3": 680,
+  "coverage": 0.693,
+  "classes": {
+   "BRCA_LumA": 359,
+   "BRCA_LumB": 134,
+   "BRCA_Basal": 114,
+   "BRCA_Her2": 42,
+   "BRCA_Normal": 31
+  }
+ },
+ {
+  "task": "BRCA:brca_pancan:MSI_SCORE_MANTIS",
+  "labelled": 1034,
+  "n_all3": 731,
+  "coverage": 0.707,
+  "classes": {
+   "MSS": 718,
+   "MSI-H": 13
+  }
+ },
+ {
+  "task": "BRCA:brca_pancan:MSI_SENSOR_SCORE",
+  "labelled": 1075,
+  "n_all3": 757,
+  "coverage": 0.704,
+  "classes": {
+   "MSS": 755,
+   "MSI-H": 2
+  }
+ },
+ {
+  "task": "BRCA:brca_pancan:TUMOR_TYPE",
+  "labelled": 1083,
+  "n_all3": 763,
+  "coverage": 0.705,
+  "classes": {
+   "Infiltrating Ductal Carcinoma": 499,
+   "Infiltrating Lobular Carcinoma": 176,
+   "Other": 33,
+   "Mixed Histology (NOS)": 24,
+   "Mucinous Carcinoma": 15,
+   "Metaplastic Carcinoma": 8,
+   "Medullary Carcinoma": 6,
+   "Infiltrating Carcinoma (NOS)": 1,
+   "Breast Invasive Carcinoma": 1
+  }
+ },
+ {
+  "task": "BRCA:brca_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 1040,
+  "n_all3": 733,
+  "coverage": 0.705,
+  "classes": {
+   "4": 57,
+   "6": 48,
+   "5": 47,
+   "7": 40,
+   "3": 33,
+   "2": 32,
+   "8": 32,
+   "9": 29,
+   "18": 28,
+   "13": 27,
+   "16": 26,
+   "19": 25,
+   "21": 23,
+   "20": 22,
+   "0": 22,
+   "11": 22,
+   "17": 22,
+   "23": 21,
+   "10": 21,
+   "22": 20,
+   "12": 20,
+   "15": 19,
+   "25": 19,
+   "14": 18,
+   "1": 16,
+   "24": 12,
+   "27": 8,
+   "26": 8,
+   "29": 5,
+   "28": 4,
+   "34": 3,
+   "33": 1,
+   "30": 1,
+   "35": 1,
+   "32": 1
+  }
+ },
+ {
+  "task": "STAD:stad_pancan:SUBTYPE",
+  "labelled": 383,
+  "n_all3": 343,
+  "coverage": 0.896,
+  "classes": {
+   "STAD_CIN": 202,
+   "STAD_MSI": 59,
+   "STAD_GS": 46,
+   "STAD_EBV": 29,
+   "STAD_POLE": 7
+  }
+ },
+ {
+  "task": "STAD:stad_pancan:MSI_SCORE_MANTIS",
+  "labelled": 437,
+  "n_all3": 367,
+  "coverage": 0.84,
+  "classes": {
+   "MSS": 303,
+   "MSI-H": 64
+  }
+ },
+ {
+  "task": "STAD:stad_pancan:MSI_SENSOR_SCORE",
+  "labelled": 438,
+  "n_all3": 367,
+  "coverage": 0.838,
+  "classes": {
+   "MSS": 317,
+   "MSI-H": 50
+  }
+ },
+ {
+  "task": "STAD:stad_pancan:GRADE",
+  "labelled": 440,
+  "n_all3": 367,
+  "coverage": 0.834,
+  "classes": {
+   "G3": 220,
+   "G2": 131,
+   "GX": 9,
+   "G1": 7
+  }
+ },
+ {
+  "task": "STAD:stad_pancan:TUMOR_TYPE",
+  "labelled": 440,
+  "n_all3": 367,
+  "coverage": 0.834,
+  "classes": {
+   "Stomach Adenocarcinoma (NOS)": 128,
+   "Stomach Intestinal Adenocarcinoma, Tubular Type": 74,
+   "Stomach Adenocarcinoma, Diffuse Type": 64,
+   "Stomach Intestinal Adenocarcinoma (NOS)": 63,
+   "Stomach Intestinal Adenocarcinoma, Mucinous Type": 19,
+   "Stomach Adenocarcinoma, Signet Ring Type": 11,
+   "Stomach Intestinal Adenocarcinoma, Papillary Type": 7,
+   "Stomach Adenocarcinoma": 1
+  }
+ },
+ {
+  "task": "STAD:stad_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 427,
+  "n_all3": 356,
+  "coverage": 0.834,
+  "classes": {
+   "0": 28,
+   "4": 27,
+   "2": 20,
+   "6": 17,
+   "5": 17,
+   "8": 16,
+   "3": 15,
+   "11": 14,
+   "21": 14,
+   "15": 14,
+   "10": 13,
+   "9": 13,
+   "22": 13,
+   "19": 12,
+   "13": 11,
+   "17": 11,
+   "14": 11,
+   "7": 10,
+   "23": 10,
+   "20": 10,
+   "18": 9,
+   "16": 8,
+   "1": 8,
+   "24": 7,
+   "12": 7,
+   "25": 6,
+   "27": 5,
+   "29": 3,
+   "28": 2,
+   "31": 2,
+   "26": 2,
+   "30": 1
+  }
+ },
+ {
+  "task": "HNSC:hnsc_pancan:SUBTYPE",
+  "labelled": 487,
+  "n_all3": 484,
+  "coverage": 0.994,
+  "classes": {
+   "HNSC_HPV-": 413,
+   "HNSC_HPV+": 71
+  }
+ },
+ {
+  "task": "HNSC:hnsc_pancan:MSI_SCORE_MANTIS",
+  "labelled": 505,
+  "n_all3": 493,
+  "coverage": 0.976,
+  "classes": {
+   "MSS": 489,
+   "MSI-H": 4
+  }
+ },
+ {
+  "task": "HNSC:hnsc_pancan:MSI_SENSOR_SCORE",
+  "labelled": 505,
+  "n_all3": 493,
+  "coverage": 0.976,
+  "classes": {
+   "MSS": 492,
+   "MSI-H": 1
+  }
+ },
+ {
+  "task": "HNSC:hnsc_pancan:GRADE",
+  "labelled": 519,
+  "n_all3": 507,
+  "coverage": 0.977,
+  "classes": {
+   "G2": 298,
+   "G3": 123,
+   "G1": 62,
+   "GX": 17,
+   "G4": 7
+  }
+ },
+ {
+  "task": "HNSC:hnsc_pancan:TUMOR_TYPE",
+  "labelled": 523,
+  "n_all3": 511,
+  "coverage": 0.977,
+  "classes": {
+   "Head and Neck Squamous Cell Carcinoma": 500,
+   "Head and Neck Squamous Cell Carcinoma, Basaloid Type": 10,
+   "Head and Neck Squamous Cell Carcinoma, Spindle Cell Variant": 1
+  }
+ },
+ {
+  "task": "HNSC:hnsc_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 510,
+  "n_all3": 499,
+  "coverage": 0.978,
+  "classes": {
+   "8": 35,
+   "4": 32,
+   "9": 32,
+   "7": 26,
+   "11": 25,
+   "3": 25,
+   "19": 24,
+   "10": 22,
+   "5": 21,
+   "14": 20,
+   "2": 19,
+   "12": 18,
+   "17": 18,
+   "6": 17,
+   "20": 17,
+   "0": 17,
+   "18": 16,
+   "21": 15,
+   "13": 14,
+   "15": 14,
+   "1": 12,
+   "16": 12,
+   "24": 12,
+   "22": 8,
+   "25": 7,
+   "23": 6,
+   "26": 6,
+   "27": 4,
+   "28": 3,
+   "32": 1,
+   "30": 1
+  }
+ },
+ {
+  "task": "LGG:lgg_pancan:SUBTYPE",
+  "labelled": 506,
+  "n_all3": 502,
+  "coverage": 0.992,
+  "classes": {
+   "LGG_IDHmut-non-codel": 243,
+   "LGG_IDHmut-codel": 167,
+   "LGG_IDHwt": 92
+  }
+ },
+ {
+  "task": "LGG:lgg_pancan:MSI_SCORE_MANTIS",
+  "labelled": 510,
+  "n_all3": 506,
+  "coverage": 0.992,
+  "classes": {
+   "MSS": 504,
+   "MSI-H": 2
+  }
+ },
+ {
+  "task": "LGG:lgg_pancan:MSI_SENSOR_SCORE",
+  "labelled": 513,
+  "n_all3": 509,
+  "coverage": 0.992,
+  "classes": {
+   "MSS": 509
+  }
+ },
+ {
+  "task": "LGG:lgg_pancan:GRADE",
+  "labelled": 512,
+  "n_all3": 508,
+  "coverage": 0.992,
+  "classes": {
+   "G3": 263,
+   "G2": 245
+  }
+ },
+ {
+  "task": "LGG:lgg_pancan:TUMOR_TYPE",
+  "labelled": 513,
+  "n_all3": 509,
+  "coverage": 0.992,
+  "classes": {
+   "Astrocytoma": 193,
+   "Oligodendroglioma": 189,
+   "Oligoastrocytoma": 127
+  }
+ },
+ {
+  "task": "LGG:lgg_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 506,
+  "n_all3": 502,
+  "coverage": 0.992,
+  "classes": {
+   "2": 139,
+   "0": 66,
+   "1": 54,
+   "4": 52,
+   "3": 51,
+   "5": 30,
+   "7": 27,
+   "6": 22,
+   "8": 18,
+   "10": 10,
+   "9": 8,
+   "11": 5,
+   "13": 4,
+   "19": 3,
+   "26": 2,
+   "15": 2,
+   "18": 2,
+   "30": 1,
+   "22": 1,
+   "28": 1,
+   "24": 1,
+   "25": 1,
+   "14": 1,
+   "33": 1
+  }
+ },
+ {
+  "task": "UCEC:ucec_pancan:SUBTYPE",
+  "labelled": 507,
+  "n_all3": 398,
+  "coverage": 0.785,
+  "classes": {
+   "UCEC_CN_HIGH": 143,
+   "UCEC_MSI": 111,
+   "UCEC_CN_LOW": 105,
+   "UCEC_POLE": 39
+  }
+ },
+ {
+  "task": "UCEC:ucec_pancan:MSI_SCORE_MANTIS",
+  "labelled": 526,
+  "n_all3": 413,
+  "coverage": 0.785,
+  "classes": {
+   "MSS": 283,
+   "MSI-H": 130
+  }
+ },
+ {
+  "task": "UCEC:ucec_pancan:MSI_SENSOR_SCORE",
+  "labelled": 528,
+  "n_all3": 414,
+  "coverage": 0.784,
+  "classes": {
+   "MSS": 317,
+   "MSI-H": 97
+  }
+ },
+ {
+  "task": "UCEC:ucec_pancan:GRADE",
+  "labelled": 529,
+  "n_all3": 415,
+  "coverage": 0.784,
+  "classes": {
+   "G3": 255,
+   "G2": 88,
+   "G1": 61,
+   "High Grade": 11
+  }
+ },
+ {
+  "task": "UCEC:ucec_pancan:TUMOR_TYPE",
+  "labelled": 529,
+  "n_all3": 415,
+  "coverage": 0.784,
+  "classes": {
+   "Endometrioid Endometrial Adenocarcinoma": 302,
+   "Serous Endometrial Adenocarcinoma": 93,
+   "Mixed Serous and Endometrioid Carcinoma": 20
+  }
+ },
+ {
+  "task": "UCEC:ucec_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 516,
+  "n_all3": 405,
+  "coverage": 0.785,
+  "classes": {
+   "0": 115,
+   "1": 44,
+   "2": 33,
+   "4": 20,
+   "5": 19,
+   "3": 17,
+   "18": 17,
+   "6": 16,
+   "9": 11,
+   "16": 11,
+   "7": 10,
+   "19": 10,
+   "11": 10,
+   "15": 8,
+   "10": 8,
+   "13": 7,
+   "24": 5,
+   "8": 5,
+   "20": 5,
+   "25": 5,
+   "14": 5,
+   "17": 5,
+   "12": 5,
+   "21": 4,
+   "26": 2,
+   "27": 2,
+   "23": 2,
+   "22": 2,
+   "30": 1,
+   "31": 1
+  }
+ },
+ {
+  "task": "COAD:coadread_pancan:SUBTYPE",
+  "labelled": 339,
+  "n_all3": 262,
+  "coverage": 0.773,
+  "classes": {
+   "COAD_CIN": 176,
+   "COAD_MSI": 48,
+   "COAD_GS": 34,
+   "COAD_POLE": 4
+  }
+ },
+ {
+  "task": "READ:coadread_pancan:SUBTYPE",
+  "labelled": 117,
+  "n_all3": 88,
+  "coverage": 0.752,
+  "classes": {
+   "READ_CIN": 77,
+   "READ_GS": 6,
+   "READ_MSI": 3,
+   "READ_POLE": 2
+  }
+ },
+ {
+  "task": "COAD:coadread_pancan:MSI_SCORE_MANTIS",
+  "labelled": 411,
+  "n_all3": 282,
+  "coverage": 0.686,
+  "classes": {
+   "MSS": 222,
+   "MSI-H": 60
+  }
+ },
+ {
+  "task": "READ:coadread_pancan:MSI_SCORE_MANTIS",
+  "labelled": 142,
+  "n_all3": 88,
+  "coverage": 0.62,
+  "classes": {
+   "MSS": 85,
+   "MSI-H": 3
+  }
+ },
+ {
+  "task": "COAD:coadread_pancan:MSI_SENSOR_SCORE",
+  "labelled": 428,
+  "n_all3": 277,
+  "coverage": 0.647,
+  "classes": {
+   "MSS": 228,
+   "MSI-H": 49
+  }
+ },
+ {
+  "task": "READ:coadread_pancan:MSI_SENSOR_SCORE",
+  "labelled": 152,
+  "n_all3": 89,
+  "coverage": 0.586,
+  "classes": {
+   "MSS": 86,
+   "MSI-H": 3
+  }
+ },
+ {
+  "task": "COAD:coadread_pancan:TUMOR_TYPE",
+  "labelled": 436,
+  "n_all3": 285,
+  "coverage": 0.654,
+  "classes": {
+   "Colon Adenocarcinoma": 246,
+   "Colon Adenocarcinoma, Mucinous Type": 39
+  }
+ },
+ {
+  "task": "READ:coadread_pancan:TUMOR_TYPE",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "Rectal Adenocarcinoma": 83,
+   "Rectal Adenocarcinoma, Mucinous Type": 6,
+   "Rectum Adenocarcinoma": 2
+  }
+ },
+ {
+  "task": "COAD:coadread_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 428,
+  "n_all3": 281,
+  "coverage": 0.657,
+  "classes": {
+   "0": 31,
+   "21": 17,
+   "2": 17,
+   "9": 16,
+   "19": 14,
+   "4": 13,
+   "11": 13,
+   "17": 11,
+   "16": 11,
+   "7": 11,
+   "8": 11,
+   "18": 10,
+   "10": 9,
+   "20": 9,
+   "13": 9,
+   "1": 9,
+   "5": 9,
+   "12": 8,
+   "22": 7,
+   "26": 7,
+   "25": 6,
+   "27": 6,
+   "14": 5,
+   "6": 5,
+   "23": 4,
+   "3": 4,
+   "15": 3,
+   "28": 2,
+   "30": 1,
+   "24": 1,
+   "31": 1,
+   "29": 1
+  }
+ },
+ {
+  "task": "READ:coadread_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 154,
+  "n_all3": 91,
+  "coverage": 0.591,
+  "classes": {
+   "25": 7,
+   "11": 6,
+   "13": 5,
+   "21": 5,
+   "10": 5,
+   "20": 5,
+   "16": 5,
+   "2": 4,
+   "8": 4,
+   "19": 4,
+   "15": 3,
+   "7": 3,
+   "18": 3,
+   "4": 3,
+   "12": 3,
+   "17": 3,
+   "28": 3,
+   "31": 3,
+   "14": 2,
+   "22": 2,
+   "6": 2,
+   "9": 2,
+   "0": 2,
+   "24": 1,
+   "23": 1,
+   "27": 1,
+   "26": 1,
+   "29": 1,
+   "1": 1,
+   "5": 1
+  }
+ },
+ {
+  "task": "ESCA:esca_pancan:SUBTYPE",
+  "labelled": 169,
+  "n_all3": 169,
+  "coverage": 1.0,
+  "classes": {
+   "ESCA_ESCC": 90,
+   "ESCA_CIN": 74,
+   "ESCA_POLE": 2,
+   "ESCA_MSI": 2,
+   "ESCA_GS": 1
+  }
+ },
+ {
+  "task": "ESCA:esca_pancan:MSI_SCORE_MANTIS",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "MSS": 177,
+   "MSI-H": 3
+  }
+ },
+ {
+  "task": "ESCA:esca_pancan:MSI_SENSOR_SCORE",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "MSS": 177,
+   "MSI-H": 3
+  }
+ },
+ {
+  "task": "ESCA:esca_pancan:GRADE",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "G2": 75,
+   "G3": 48,
+   "GX": 38,
+   "G1": 19
+  }
+ },
+ {
+  "task": "ESCA:esca_pancan:TUMOR_TYPE",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "classes": {
+   "Esophagus Squamous Cell Carcinoma": 93,
+   "Esophagus Adenocarcinoma (NOS)": 87
+  }
+ },
+ {
+  "task": "ESCA:esca_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 162,
+  "n_all3": 160,
+  "coverage": 0.988,
+  "classes": {
+   "18": 10,
+   "10": 10,
+   "9": 10,
+   "21": 9,
+   "17": 9,
+   "11": 9,
+   "12": 8,
+   "16": 8,
+   "8": 7,
+   "14": 7,
+   "7": 7,
+   "22": 7,
+   "23": 7,
+   "20": 6,
+   "19": 6,
+   "25": 5,
+   "6": 5,
+   "0": 5,
+   "13": 4,
+   "4": 4,
+   "24": 3,
+   "27": 3,
+   "15": 3,
+   "26": 2,
+   "2": 2,
+   "31": 1,
+   "3": 1,
+   "5": 1,
+   "30": 1
+  }
+ },
+ {
+  "task": "KIRC:kirc_pancan:SUBTYPE",
+  "labelled": 352,
+  "n_all3": 255,
+  "coverage": 0.724,
+  "classes": {
+   "KIRC": 255
+  }
+ },
+ {
+  "task": "KIRC:kirc_pancan:MSI_SCORE_MANTIS",
+  "labelled": 325,
+  "n_all3": 254,
+  "coverage": 0.782,
+  "classes": {
+   "MSS": 250,
+   "MSI-H": 4
+  }
+ },
+ {
+  "task": "KIRC:kirc_pancan:MSI_SENSOR_SCORE",
+  "labelled": 497,
+  "n_all3": 304,
+  "coverage": 0.612,
+  "classes": {
+   "MSS": 300,
+   "MSI-H": 4
+  }
+ },
+ {
+  "task": "KIRC:kirc_pancan:GRADE",
+  "labelled": 509,
+  "n_all3": 306,
+  "coverage": 0.601,
+  "classes": {
+   "G2": 126,
+   "G3": 122,
+   "G4": 48,
+   "G1": 8,
+   "GX": 2
+  }
+ },
+ {
+  "task": "KIRC:kirc_pancan:TUMOR_TYPE",
+  "labelled": 512,
+  "n_all3": 308,
+  "coverage": 0.602,
+  "classes": {
+   "Kidney Clear Cell Renal Carcinoma": 308
+  }
+ },
+ {
+  "task": "KIRC:kirc_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 483,
+  "n_all3": 298,
+  "coverage": 0.617,
+  "classes": {
+   "3": 39,
+   "1": 37,
+   "2": 35,
+   "0": 26,
+   "4": 24,
+   "5": 22,
+   "6": 19,
+   "7": 19,
+   "9": 6,
+   "11": 5,
+   "8": 5,
+   "14": 5,
+   "23": 5,
+   "10": 4,
+   "29": 4,
+   "15": 4,
+   "26": 4,
+   "12": 3,
+   "13": 3,
+   "31": 3,
+   "25": 3,
+   "17": 3,
+   "16": 2,
+   "20": 2,
+   "30": 2,
+   "27": 2,
+   "21": 2,
+   "24": 2,
+   "19": 1,
+   "32": 1,
+   "34": 1,
+   "33": 1,
+   "36": 1,
+   "28": 1,
+   "22": 1,
+   "18": 1
+  }
+ },
+ {
+  "task": "KIRP:kirp_pancan:SUBTYPE",
+  "labelled": 271,
+  "n_all3": 258,
+  "coverage": 0.952,
+  "classes": {
+   "KIRP": 258
+  }
+ },
+ {
+  "task": "KIRP:kirp_pancan:MSI_SCORE_MANTIS",
+  "labelled": 281,
+  "n_all3": 267,
+  "coverage": 0.95,
+  "classes": {
+   "MSS": 267
+  }
+ },
+ {
+  "task": "KIRP:kirp_pancan:MSI_SENSOR_SCORE",
+  "labelled": 281,
+  "n_all3": 267,
+  "coverage": 0.95,
+  "classes": {
+   "MSS": 267
+  }
+ },
+ {
+  "task": "KIRP:kirp_pancan:TUMOR_TYPE",
+  "labelled": 283,
+  "n_all3": 268,
+  "coverage": 0.947,
+  "classes": {
+   "Kidney Papillary Renal Cell Carcinoma": 268
+  }
+ },
+ {
+  "task": "KIRP:kirp_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 280,
+  "n_all3": 266,
+  "coverage": 0.95,
+  "classes": {
+   "6": 36,
+   "10": 31,
+   "8": 27,
+   "0": 18,
+   "4": 17,
+   "7": 17,
+   "2": 17,
+   "12": 14,
+   "3": 12,
+   "9": 11,
+   "13": 10,
+   "11": 10,
+   "14": 10,
+   "16": 7,
+   "15": 6,
+   "5": 6,
+   "1": 4,
+   "17": 3,
+   "22": 2,
+   "21": 1,
+   "24": 1,
+   "23": 1,
+   "19": 1,
+   "20": 1,
+   "18": 1,
+   "28": 1,
+   "25": 1
+  }
+ },
+ {
+  "task": "BLCA:blca_pancan:SUBTYPE",
+  "labelled": 399,
+  "n_all3": 396,
+  "coverage": 0.992,
+  "classes": {
+   "BLCA": 396
+  }
+ },
+ {
+  "task": "BLCA:blca_pancan:MSI_SCORE_MANTIS",
+  "labelled": 411,
+  "n_all3": 404,
+  "coverage": 0.983,
+  "classes": {
+   "MSS": 402,
+   "MSI-H": 2
+  }
+ },
+ {
+  "task": "BLCA:blca_pancan:MSI_SENSOR_SCORE",
+  "labelled": 411,
+  "n_all3": 404,
+  "coverage": 0.983,
+  "classes": {
+   "MSS": 404
+  }
+ },
+ {
+  "task": "BLCA:blca_pancan:GRADE",
+  "labelled": 408,
+  "n_all3": 401,
+  "coverage": 0.983,
+  "classes": {
+   "High Grade": 380,
+   "Low Grade": 21
+  }
+ },
+ {
+  "task": "BLCA:blca_pancan:TUMOR_TYPE",
+  "labelled": 411,
+  "n_all3": 404,
+  "coverage": 0.983,
+  "classes": {
+   "Muscle Invasive Urothelial Carcinoma (PT2 or Above)": 401,
+   "Bladder Urothelial Carcinoma": 3
+  }
+ },
+ {
+  "task": "BLCA:blca_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 401,
+  "n_all3": 394,
+  "coverage": 0.983,
+  "classes": {
+   "18": 29,
+   "16": 23,
+   "0": 22,
+   "15": 20,
+   "6": 19,
+   "14": 18,
+   "21": 17,
+   "23": 16,
+   "17": 16,
+   "8": 15,
+   "20": 15,
+   "5": 14,
+   "9": 14,
+   "12": 14,
+   "13": 14,
+   "19": 13,
+   "10": 13,
+   "25": 11,
+   "3": 11,
+   "2": 10,
+   "1": 10,
+   "24": 9,
+   "22": 9,
+   "11": 8,
+   "4": 8,
+   "7": 7,
+   "27": 6,
+   "26": 5,
+   "28": 2,
+   "29": 2,
+   "30": 1,
+   "34": 1,
+   "32": 1,
+   "31": 1
+  }
+ },
+ {
+  "task": "PRAD:prad_pancan:SUBTYPE",
+  "labelled": 479,
+  "n_all3": 475,
+  "coverage": 0.992,
+  "classes": {
+   "PRAD": 475
+  }
+ },
+ {
+  "task": "PRAD:prad_pancan:MSI_SCORE_MANTIS",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "classes": {
+   "MSS": 486,
+   "MSI-H": 3
+  }
+ },
+ {
+  "task": "PRAD:prad_pancan:MSI_SENSOR_SCORE",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "classes": {
+   "MSS": 489
+  }
+ },
+ {
+  "task": "PRAD:prad_pancan:TUMOR_TYPE",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "classes": {
+   "Prostate Adenocarcinoma, Acinar Type": 474,
+   "Prostate Adenocarcinoma, Other Subtype": 15
+  }
+ },
+ {
+  "task": "PRAD:prad_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 471,
+  "n_all3": 467,
+  "coverage": 0.992,
+  "classes": {
+   "0": 171,
+   "1": 94,
+   "2": 73,
+   "3": 29,
+   "4": 26,
+   "5": 18,
+   "7": 12,
+   "6": 8,
+   "11": 6,
+   "14": 5,
+   "16": 4,
+   "20": 4,
+   "8": 3,
+   "13": 3,
+   "12": 3,
+   "18": 2,
+   "19": 2,
+   "9": 2,
+   "26": 1,
+   "21": 1
+  }
+ },
+ {
+  "task": "LIHC:lihc_pancan:SUBTYPE",
+  "labelled": 348,
+  "n_all3": 344,
+  "coverage": 0.989,
+  "classes": {
+   "LIHC": 344
+  }
+ },
+ {
+  "task": "LIHC:lihc_pancan:MSI_SCORE_MANTIS",
+  "labelled": 370,
+  "n_all3": 360,
+  "coverage": 0.973,
+  "classes": {
+   "MSS": 357,
+   "MSI-H": 3
+  }
+ },
+ {
+  "task": "LIHC:lihc_pancan:MSI_SENSOR_SCORE",
+  "labelled": 370,
+  "n_all3": 360,
+  "coverage": 0.973,
+  "classes": {
+   "MSS": 359,
+   "MSI-H": 1
+  }
+ },
+ {
+  "task": "LIHC:lihc_pancan:GRADE",
+  "labelled": 367,
+  "n_all3": 358,
+  "coverage": 0.975,
+  "classes": {
+   "G2": 170,
+   "G3": 122,
+   "G1": 54,
+   "G4": 12
+  }
+ },
+ {
+  "task": "LIHC:lihc_pancan:TUMOR_TYPE",
+  "labelled": 372,
+  "n_all3": 362,
+  "coverage": 0.973,
+  "classes": {
+   "Hepatocellular Carcinoma": 352,
+   "Hepatocholangiocarcinoma (Mixed)": 7,
+   "Fibrolamellar Carcinoma": 3
+  }
+ },
+ {
+  "task": "LIHC:lihc_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 361,
+  "n_all3": 352,
+  "coverage": 0.975,
+  "classes": {
+   "5": 42,
+   "6": 29,
+   "8": 26,
+   "7": 23,
+   "4": 20,
+   "9": 19,
+   "2": 15,
+   "3": 14,
+   "0": 14,
+   "17": 12,
+   "11": 12,
+   "21": 11,
+   "1": 11,
+   "18": 11,
+   "14": 9,
+   "10": 8,
+   "25": 8,
+   "12": 8,
+   "23": 8,
+   "16": 7,
+   "19": 6,
+   "15": 6,
+   "20": 6,
+   "27": 5,
+   "22": 4,
+   "24": 4,
+   "31": 3,
+   "13": 2,
+   "29": 2,
+   "26": 2,
+   "34": 1,
+   "28": 1,
+   "33": 1,
+   "38": 1,
+   "36": 1
+  }
+ },
+ {
+  "task": "CESC:cesc_pancan:SUBTYPE",
+  "labelled": 272,
+  "n_all3": 272,
+  "coverage": 1.0,
+  "classes": {
+   "CESC_SquamousCarcinoma": 229,
+   "CESC_AdenoCarcinoma": 43
+  }
+ },
+ {
+  "task": "CESC:cesc_pancan:MSI_SCORE_MANTIS",
+  "labelled": 297,
+  "n_all3": 294,
+  "coverage": 0.99,
+  "classes": {
+   "MSS": 286,
+   "MSI-H": 8
+  }
+ },
+ {
+  "task": "CESC:cesc_pancan:MSI_SENSOR_SCORE",
+  "labelled": 297,
+  "n_all3": 294,
+  "coverage": 0.99,
+  "classes": {
+   "MSS": 290,
+   "MSI-H": 4
+  }
+ },
+ {
+  "task": "CESC:cesc_pancan:GRADE",
+  "labelled": 289,
+  "n_all3": 286,
+  "coverage": 0.99,
+  "classes": {
+   "G2": 130,
+   "G3": 114,
+   "GX": 24,
+   "G1": 17,
+   "G4": 1
+  }
+ },
+ {
+  "task": "CESC:cesc_pancan:TUMOR_TYPE",
+  "labelled": 297,
+  "n_all3": 294,
+  "coverage": 0.99,
+  "classes": {
+   "Cervical Squamous Cell Carcinoma": 243,
+   "Endocervical Adenocarcinoma": 20,
+   "Mucinous Adenocarcinoma, Endocervical Type": 17,
+   "Endocervical Adenocarcinoma, Usual Type": 6,
+   "Adenosquamous": 5,
+   "Endometrioid Endometrial Adenocarcinoma": 3
+  }
+ },
+ {
+  "task": "CESC:cesc_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 294,
+  "n_all3": 291,
+  "coverage": 0.99,
+  "classes": {
+   "5": 29,
+   "7": 22,
+   "6": 20,
+   "4": 19,
+   "9": 18,
+   "3": 17,
+   "10": 15,
+   "1": 13,
+   "8": 13,
+   "2": 10,
+   "13": 9,
+   "0": 9,
+   "18": 9,
+   "11": 8,
+   "20": 8,
+   "16": 8,
+   "21": 8,
+   "23": 8,
+   "12": 8,
+   "22": 8,
+   "14": 7,
+   "17": 6,
+   "28": 4,
+   "24": 4,
+   "29": 3,
+   "19": 2,
+   "15": 2,
+   "27": 2,
+   "25": 1,
+   "33": 1
+  }
+ },
+ {
+  "task": "THCA:thca_pancan:SUBTYPE",
+  "labelled": 480,
+  "n_all3": 479,
+  "coverage": 0.998,
+  "classes": {
+   "THCA": 479
+  }
+ },
+ {
+  "task": "THCA:thca_pancan:MSI_SCORE_MANTIS",
+  "labelled": 488,
+  "n_all3": 485,
+  "coverage": 0.994,
+  "classes": {
+   "MSS": 485
+  }
+ },
+ {
+  "task": "THCA:thca_pancan:MSI_SENSOR_SCORE",
+  "labelled": 488,
+  "n_all3": 485,
+  "coverage": 0.994,
+  "classes": {
+   "MSS": 485
+  }
+ },
+ {
+  "task": "THCA:thca_pancan:TUMOR_TYPE",
+  "labelled": 499,
+  "n_all3": 496,
+  "coverage": 0.994,
+  "classes": {
+   "Thyroid Papillary Carcinoma, Classical/Usual Type": 352,
+   "Thyroid Papillary Carcinoma, Follicular (>= 99% Follicular Patterned)": 102,
+   "Thyroid Papillary Carcinoma, Tall Cell (>= 50% Tall Cell Features)": 35,
+   "Other": 7
+  }
+ },
+ {
+  "task": "THCA:thca_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 463,
+  "n_all3": 460,
+  "coverage": 0.994,
+  "classes": {
+   "0": 341,
+   "1": 74,
+   "2": 18,
+   "3": 4,
+   "8": 3,
+   "5": 2,
+   "4": 2,
+   "6": 2,
+   "13": 2,
+   "21": 2,
+   "9": 1,
+   "18": 1,
+   "11": 1,
+   "7": 1,
+   "12": 1,
+   "19": 1,
+   "23": 1,
+   "20": 1,
+   "26": 1,
+   "17": 1
+  }
+ },
+ {
+  "task": "SARC:sarc_pancan:SUBTYPE",
+  "labelled": 229,
+  "n_all3": 228,
+  "coverage": 0.996,
+  "classes": {
+   "SARC_LMS": 83,
+   "SARC_MFS/UPS": 79,
+   "SARC_DDLPS": 46,
+   "SARC_Other": 20
+  }
+ },
+ {
+  "task": "SARC:sarc_pancan:MSI_SCORE_MANTIS",
+  "labelled": 251,
+  "n_all3": 248,
+  "coverage": 0.988,
+  "classes": {
+   "MSS": 246,
+   "MSI-H": 2
+  }
+ },
+ {
+  "task": "SARC:sarc_pancan:MSI_SENSOR_SCORE",
+  "labelled": 252,
+  "n_all3": 249,
+  "coverage": 0.988,
+  "classes": {
+   "MSS": 248,
+   "MSI-H": 1
+  }
+ },
+ {
+  "task": "SARC:sarc_pancan:TUMOR_TYPE",
+  "labelled": 255,
+  "n_all3": 252,
+  "coverage": 0.988,
+  "classes": {
+   "Leiomyosarcoma (LMS)": 99,
+   "Dedifferentiated Liposarcoma": 58,
+   "Pleomorphic MFH|Undifferentiated Pleomorphic Sarcoma": 28,
+   "Myxofibrosarcoma": 25,
+   "Pleomorphic Sarcoma (UPS), Undifferentiated": 20,
+   "Malignant Peripheral Nerve Sheath Tumors (MPNST)": 9,
+   "Synovial Sarcoma, Monophasic Type": 6,
+   "Synovial Sarcoma, Biphasic Type": 2,
+   "Sarcoma, Synovial, Poorly Differentiated": 2,
+   "Desmoid Tumor": 2,
+   "Giant Cell MFH, Undifferentiated Pleomorphic Sarcoma": 1
+  }
+ },
+ {
+  "task": "SARC:sarc_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 244,
+  "n_all3": 241,
+  "coverage": 0.988,
+  "classes": {
+   "1": 18,
+   "0": 17,
+   "6": 17,
+   "7": 13,
+   "2": 13,
+   "5": 10,
+   "4": 10,
+   "15": 9,
+   "11": 9,
+   "19": 9,
+   "16": 9,
+   "20": 9,
+   "18": 9,
+   "21": 8,
+   "13": 8,
+   "8": 8,
+   "9": 7,
+   "23": 7,
+   "14": 7,
+   "3": 7,
+   "10": 6,
+   "12": 6,
+   "17": 5,
+   "22": 5,
+   "24": 4,
+   "25": 3,
+   "27": 3,
+   "28": 3,
+   "30": 1,
+   "31": 1
+  }
+ },
+ {
+  "task": "PAAD:paad_pancan:SUBTYPE",
+  "labelled": 152,
+  "n_all3": 152,
+  "coverage": 1.0,
+  "classes": {
+   "PAAD": 152
+  }
+ },
+ {
+  "task": "PAAD:paad_pancan:MSI_SCORE_MANTIS",
+  "labelled": 181,
+  "n_all3": 175,
+  "coverage": 0.967,
+  "classes": {
+   "MSS": 175
+  }
+ },
+ {
+  "task": "PAAD:paad_pancan:MSI_SENSOR_SCORE",
+  "labelled": 182,
+  "n_all3": 176,
+  "coverage": 0.967,
+  "classes": {
+   "MSS": 176
+  }
+ },
+ {
+  "task": "PAAD:paad_pancan:GRADE",
+  "labelled": 183,
+  "n_all3": 177,
+  "coverage": 0.967,
+  "classes": {
+   "G2": 94,
+   "G3": 48,
+   "G1": 31,
+   "G4": 2,
+   "GX": 2
+  }
+ },
+ {
+  "task": "PAAD:paad_pancan:TUMOR_TYPE",
+  "labelled": 183,
+  "n_all3": 177,
+  "coverage": 0.967,
+  "classes": {
+   "Pancreas Adenocarcinoma, Ductal Type": 146,
+   "Pancreas Adenocarcinoma, Other Subtype": 25,
+   "Pancreas Carcinoma, Colloid (Mucinous Non-Cystic)": 4,
+   "Pancreas Carcinoma, Undifferentiated": 1,
+   "Pancreatic Adenocarcinoma": 1
+  }
+ },
+ {
+  "task": "PAAD:paad_pancan:ANEUPLOIDY_SCORE",
+  "labelled": 164,
+  "n_all3": 158,
+  "coverage": 0.963,
+  "classes": {
+   "0": 34,
+   "6": 13,
+   "8": 13,
+   "5": 11,
+   "4": 11,
+   "9": 11,
+   "7": 9,
+   "21": 4,
+   "11": 4,
+   "13": 4,
+   "24": 4,
+   "22": 3,
+   "18": 3,
+   "2": 3,
+   "19": 3,
+   "23": 3,
+   "20": 3,
+   "10": 3,
+   "26": 3,
+   "25": 3,
+   "12": 2,
+   "32": 2,
+   "3": 2,
+   "27": 1,
+   "38": 1,
+   "15": 1,
+   "16": 1,
+   "17": 1,
+   "14": 1,
+   "1": 1
+  }
+ },
+ {
+  "task": "STAD:stad_tcga_pub:LAUREN_CLASS",
+  "labelled": 284,
+  "n_all3": 228,
+  "coverage": 0.803,
+  "classes": {
+   "Intestinal": 151,
+   "Diffuse": 58,
+   "Mixed": 19
+  }
+ },
+ {
+  "task": "STAD:stad_tcga_pub:EBV_PRESENT",
+  "labelled": 295,
+  "n_all3": 235,
+  "coverage": 0.797,
+  "classes": {
+   "0": 211,
+   "1": 24
+  }
+ },
+ {
+  "task": "STAD:stad_tcga_pub:MOLECULAR_SUBTYPE",
+  "labelled": 295,
+  "n_all3": 235,
+  "coverage": 0.797,
+  "classes": {
+   "CIN": 116,
+   "GS": 49,
+   "MSI": 46,
+   "EBV": 24
+  }
+ },
+ {
+  "task": "ATTRIBUTES stad_tcga_pub",
+  "attributes": [
+   [
+    "AGE",
+    "ANATOMIC_REGION",
+    "COPY_NUMBER_CLUSTER",
+    "COUNTRY_OF_PROCUREMENT",
+    "DFS_MONTHS",
+    "DFS_STATUS",
+    "EBV_PRESENT",
+    "INTESTINAL_TYPE_SUBCLASS",
+    "LAUREN_CLASS",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "PATH_M_STAGE",
+    "PATH_N_STAGE",
+    "PATH_T_STAGE",
+    "PERCENT_LYMPHOCYTE_INFILTRATION",
+    "PERCENT_TUMOR_CELLS",
+    "PERCENT_TUMOR_NUCLEI",
+    "RACE",
+    "RESIDUAL_TUMOR",
+    "SAMPLE_COUNT",
+    "SEX",
+    "SIGNET_RING",
+    "WHO_CLASS"
+   ],
+   [
+    "ABSOLUTE_EXTRACT_PLOIDY",
+    "ABSOLUTE_EXTRACT_PURITY",
+    "ARHGAP26_ARHGAP6_CLDN18_REARRANGEMENT",
+    "ARID1A_MUTATION",
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "CDKN2A_SILENCING",
+    "CIMP_CATEGORY",
+    "ESTIMATED_LEUKOCYTE_PERCENTAGE",
+    "FRACTION_GENOME_ALTERED",
+    "GENE_EXPRESSION_CLUSTER",
+    "HYPERMUTATED",
+    "KRAS_MUTATION",
+    "METHYLATION_CLUSTER",
+    "MET_SKIPPED_EXONS_18_AND_19",
+    "MET_SKIPPED_EXON_2",
+    "MICRORNA_EXPRESSION_CLUSTER",
+    "MLH1_SILENCING",
+    "MOLECULAR_SUBTYPE",
+    "MSI_STATUS",
+    "MUTATION_COUNT",
+    "MUTATION_RATE",
+    "ONCOTREE_CODE",
+    "PIK3CA_MUTATION",
+    "RHOA_MUTATION",
+    "SAMPLE_TYPE",
+    "SOMATIC_STATUS",
+    "TMB_NONSYNONYMOUS",
+    "TNMSTAGE",
+    "TP53_MUTATION"
+   ]
+  ]
+ },
+ {
+  "task": "COAD:coadread_tcga_pub:METHYLATION_SUBTYPE",
+  "labelled": 158,
+  "n_all3": 3,
+  "coverage": 0.019,
+  "classes": {
+   "Cluster3": 1,
+   "CIMP.H": 1,
+   "Cluster4": 1
+  }
+ },
+ {
+  "task": "READ:coadread_tcga_pub:METHYLATION_SUBTYPE",
+  "labelled": 63,
+  "n_all3": 1,
+  "coverage": 0.016,
+  "classes": {
+   "Cluster3": 1
+  }
+ },
+ {
+  "task": "COAD:coadread_tcga_pub:MSI_STATUS",
+  "labelled": 193,
+  "n_all3": 36,
+  "coverage": 0.187,
+  "classes": {
+   "MSS": 23,
+   "MSI-H": 7,
+   "MSI-L": 6
+  }
+ },
+ {
+  "task": "READ:coadread_tcga_pub:MSI_STATUS",
+  "labelled": 68,
+  "n_all3": 5,
+  "coverage": 0.074,
+  "classes": {
+   "MSS": 4,
+   "MSI-H": 1
+  }
+ },
+ {
+  "task": "COAD:coadread_tcga_pub:HYPERMUTATED",
+  "labelled": 146,
+  "n_all3": 2,
+  "coverage": 0.014,
+  "classes": {
+   "0": 2
+  }
+ },
+ {
+  "task": "READ:coadread_tcga_pub:HYPERMUTATED",
+  "labelled": 64,
+  "n_all3": 5,
+  "coverage": 0.078,
+  "classes": {
+   "0": 4,
+   "1": 1
+  }
+ },
+ {
+  "task": "ATTRIBUTES coadread_tcga_pub",
+  "attributes": [
+   [
+    "HISTOLOGICAL_SUBTYPE",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "PRIMARY_TUMOR_PATHOLOGIC_SPREAD",
+    "SAMPLE_COUNT",
+    "SEX"
+   ],
+   [
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "COPY_NUMBER",
+    "EXPRESSION_SUBTYPE",
+    "FRACTION_GENOME_ALTERED",
+    "HYPERMUTATED",
+    "ICLUSTER",
+    "METHYLATION_STATUS",
+    "METHYLATION_SUBTYPE",
+    "MLH1_SILENCING",
+    "MRNA_DATA",
+    "MSI_STATUS",
+    "MUTATION_COUNT",
+    "ONCOTREE_CODE",
+    "PRIMARY_SITE",
+    "SAMPLE_TYPE",
+    "SEQUENCED",
+    "SOMATIC_STATUS",
+    "TMB_NONSYNONYMOUS",
+    "TUMOR_STAGE_2009"
+   ]
+  ]
+ },
+ {
+  "task": "THCA:thca_tcga_pub:BRAFV600E_RAS",
+  "labelled": 391,
+  "n_all3": 388,
+  "coverage": 0.992,
+  "classes": {
+   "Braf-like": 270,
+   "Ras-like": 118
+  }
+ },
+ {
+  "task": "THCA:thca_tcga_pub:DIFFERENTIATION_SCORE",
+  "labelled": 391,
+  "n_all3": 388,
+  "coverage": 0.992,
+  "classes": {
+   "0.979": 2,
+   "0.712": 2,
+   "-0.853": 2,
+   "-0.187": 2,
+   "-0.811": 2,
+   "-1.19": 2,
+   "-0.491": 2,
+   "-1.222": 2,
+   "0.749": 2,
+   "-0.704": 2,
+   "1.397": 2,
+   "-0.561": 2,
+   "0.95": 2,
+   "-0.874": 2,
+   "-0.546": 2,
+   "-0.726": 1,
+   "0.843": 1,
+   "-0.506": 1,
+   "0.175": 1,
+   "0.161": 1,
+   "1.518": 1,
+   "1.613": 1,
+   "0.136": 1,
+   "0.967": 1,
+   "1.869": 1,
+   "1.634": 1,
+   "-0.599": 1,
+   "-0.734": 1,
+   "-0.244": 1,
+   "-0.707": 1,
+   "2.098": 1,
+   "-0.662": 1,
+   "1.747": 1,
+   "-0.64": 1,
+   "0.301": 1,
+   "0.622": 1,
+   "1.274": 1,
+   "-0.852": 1,
+   "0.924": 1,
+   "-2.145": 1,
+   "1.949": 1,
+   "0.882": 1,
+   "1.712": 1,
+   "-1.896": 1,
+   "0.888": 1,
+   "1.923": 1,
+   "-0.951": 1,
+   "1.654": 1,
+   "-1.69": 1,
+   "-0.542": 1,
+   "0.475": 1,
+   "1.657": 1,
+   "-0.283": 1,
+   "0.003": 1,
+   "0.083": 1,
+   "-0.379": 1,
+   "-1.573": 1,
+   "1.155": 1,
+   "0.257": 1,
+   "-2.018": 1,
+   "1.549": 1,
+   "-0.854": 1,
+   "0.852": 1,
+   "-0.365": 1,
+   "1.38": 1,
+   "-0.416": 1,
+   "1.066": 1,
+   "-1.637": 1,
+   "-0.261": 1,
+   "2.048": 1,
+   "0.362": 1,
+   "0.803": 1,
+   "-1.905": 1,
+   "-1.491": 1,
+   "-1.131": 1,
+   "1.795": 1,
+   "0.693": 1,
+   "0.244": 1,
+   "1.516": 1,
+   "0.51": 1,
+   "1.52": 1,
+   "0.735": 1,
+   "1.353": 1,
+   "1.514": 1,
+   "1.515": 1,
+   "-0.674": 1,
+   "-1.09": 1,
+   "1.988": 1,
+   "2.152": 1,
+   "1.247": 1,
+   "1.063": 1,
+   "2.085": 1,
+   "2.203": 1,
+   "0.405": 1,
+   "0.911": 1,
+   "1.576": 1,
+   "-0.681": 1,
+   "-0.772": 1,
+   "1.116": 1,
+   "-0.303": 1,
+   "1.659": 1,
+   "0.833": 1,
+   "1.142": 1,
+   "-1.737": 1,
+   "-0.719": 1,
+   "1.126": 1,
+   "-0.463": 1,
+   "-0.8": 1,
+   "-0.391": 1,
+   "0.609": 1,
+   "-1.034": 1,
+   "-1.481": 1,
+   "-1.47": 1,
+   "-1.418": 1,
+   "-0.878": 1,
+   "-1.092": 1,
+   "-1.717": 1,
+   "-0.758": 1,
+   "-0.73": 1,
+   "0.353": 1,
+   "0.912": 1,
+   "1.6": 1,
+   "-1.247": 1,
+   "-0.48": 1,
+   "-1.411": 1,
+   "0.246": 1,
+   "0.185": 1,
+   "-0.785": 1,
+   "-1.484": 1,
+   "-0.072": 1,
+   "1.42": 1,
+   "1.917": 1,
+   "-1.116": 1,
+   "-1.284": 1,
+   "1.387": 1,
+   "-0.648": 1,
+   "-1.849": 1,
+   "1.797": 1,
+   "1.163": 1,
+   "1.039": 1,
+   "1.334": 1,
+   "-0.017": 1,
+   "2.23": 1,
+   "-0.23": 1,
+   "-0.466": 1,
+   "-1.277": 1,
+   "-1.402": 1,
+   "0.146": 1,
+   "-0.408": 1,
+   "1.094": 1,
+   "-0.275": 1,
+   "-0.61": 1,
+   "-1.069": 1,
+   "0.481": 1,
+   "-1.076": 1,
+   "0.636": 1,
+   "-1.561": 1,
+   "-0.386": 1,
+   "2.019": 1,
+   "1.17": 1,
+   "-0.245": 1,
+   "-0.353": 1,
+   "-0.893": 1,
+   "-0.932": 1,
+   "-1.104": 1,
+   "-0.5": 1,
+   "-0.355": 1,
+   "-2.175": 1,
+   "0.552": 1,
+   "-1.515": 1,
+   "-1.403": 1,
+   "-0.424": 1,
+   "-0.377": 1,
+   "-0.477": 1,
+   "1.894": 1,
+   "0.807": 1,
+   "-1.316": 1,
+   "-1.068": 1,
+   "0.127": 1,
+   "-0.02": 1,
+   "2.131": 1,
+   "1.609": 1,
+   "0.032": 1,
+   "-1.302": 1,
+   "1.183": 1,
+   "-0.651": 1,
+   "2.588": 1,
+   "0.985": 1,
+   "-0.204": 1,
+   "-1.487": 1,
+   "-0.286": 1,
+   "-0.927": 1,
+   "-1.056": 1,
+   "0.318": 1,
+   "-0.846": 1,
+   "-0.535": 1,
+   "-0.83": 1,
+   "0.82": 1,
+   "0.651": 1,
+   "0.014": 1,
+   "-1.223": 1,
+   "1.232": 1,
+   "0.782": 1,
+   "-0.54": 1,
+   "1.169": 1,
+   "1.239": 1,
+   "-0.739": 1,
+   "1.796": 1,
+   "-1.536": 1,
+   "1.171": 1,
+   "0.575": 1,
+   "-0.075": 1,
+   "1.135": 1,
+   "-0.84": 1,
+   "-0.226": 1,
+   "0.22": 1,
+   "1.842": 1,
+   "-2.265": 1,
+   "0.087": 1,
+   "0.275": 1,
+   "0.223": 1,
+   "-1.088": 1,
+   "0.227": 1,
+   "1.648": 1,
+   "-1.522": 1,
+   "0.494": 1,
+   "-1.112": 1,
+   "-0.834": 1,
+   "1.327": 1,
+   "-0.439": 1,
+   "0.088": 1,
+   "0.357": 1,
+   "0.152": 1,
+   "-1.027": 1,
+   "2.22": 1,
+   "-0.746": 1,
+   "-1.414": 1,
+   "-2.393": 1,
+   "-3.163": 1,
+   "-0.309": 1,
+   "1.089": 1,
+   "2.072": 1,
+   "0.574": 1,
+   "0.21": 1,
+   "-0.664": 1,
+   "-1.031": 1,
+   "1.958": 1,
+   "0.352": 1,
+   "-0.862": 1,
+   "-0.422": 1,
+   "1.944": 1,
+   "1.588": 1,
+   "0.708": 1,
+   "0.937": 1,
+   "-0.32": 1,
+   "-0.606": 1,
+   "1.844": 1,
+   "0.834": 1,
+   "0.681": 1,
+   "-0.108": 1,
+   "2.533": 1,
+   "1.818": 1,
+   "1.156": 1,
+   "-0.177": 1,
+   "1.798": 1,
+   "-1.135": 1,
+   "0.045": 1,
+   "0.23": 1,
+   "1.806": 1,
+   "-0.696": 1,
+   "0.049": 1,
+   "0.126": 1,
+   "-0.447": 1,
+   "-1.6": 1,
+   "-1.089": 1,
+   "-0.517": 1,
+   "1.914": 1,
+   "-0.583": 1,
+   "-1.348": 1,
+   "-0.497": 1,
+   "-0.752": 1,
+   "-0.389": 1,
+   "0.38": 1,
+   "1.008": 1,
+   "-0.931": 1,
+   "0.642": 1,
+   "-1.412": 1,
+   "2.043": 1,
+   "-0.548": 1,
+   "-4.084": 1,
+   "1.302": 1,
+   "-1.278": 1,
+   "-1.029": 1,
+   "-1.543": 1,
+   "-0.633": 1,
+   "-1.216": 1,
+   "1.151": 1,
+   "-1.155": 1,
+   "-1.136": 1,
+   "-0.116": 1,
+   "-0.841": 1,
+   "0.296": 1,
+   "0.359": 1,
+   "-0.627": 1,
+   "-0.505": 1,
+   "-0.982": 1,
+   "1.235": 1,
+   "-1.945": 1,
+   "-0.576": 1,
+   "-0.981": 1,
+   "-1.129": 1,
+   "-1.398": 1,
+   "-2.059": 1,
+   "-1.925": 1,
+   "-0.507": 1,
+   "-0.839": 1,
+   "-1.766": 1,
+   "-1.826": 1,
+   "-0.63": 1,
+   "2.226": 1,
+   "1.49": 1,
+   "-1.052": 1,
+   "-1.695": 1,
+   "0.598": 1,
+   "0.036": 1,
+   "-0.691": 1,
+   "-0.66": 1,
+   "1.189": 1,
+   "-1.703": 1,
+   "-1.14": 1,
+   "-0.947": 1,
+   "-0.753": 1,
+   "-0.847": 1,
+   "0.841": 1,
+   "1.134": 1,
+   "-0.29": 1,
+   "0.586": 1,
+   "0.086": 1,
+   "1.367": 1,
+   "-0.321": 1,
+   "-0.156": 1,
+   "0.665": 1,
+   "-0.34": 1,
+   "0.03": 1,
+   "-0.358": 1,
+   "-0.778": 1,
+   "1.293": 1,
+   "0.626": 1,
+   "-0.294": 1,
+   "1.838": 1,
+   "-1.193": 1,
+   "-1.159": 1,
+   "1.645": 1,
+   "0.787": 1,
+   "0.239": 1,
+   "-0.502": 1,
+   "-1.366": 1,
+   "-0.584": 1,
+   "-0.266": 1,
+   "0.32": 1,
+   "0.9": 1,
+   "1.783": 1,
+   "-0.498": 1,
+   "-1.133": 1,
+   "-0.547": 1,
+   "-0.083": 1,
+   "0.312": 1,
+   "0.315": 1,
+   "-0.39": 1,
+   "1.77": 1,
+   "-0.071": 1,
+   "-0.972": 1,
+   "0.583": 1
+  }
+ },
+ {
+  "task": "ATTRIBUTES thca_tcga_pub",
+  "attributes": [
+   [
+    "AGE",
+    "DARK",
+    "DFS_MONTHS",
+    "DFS_STATUS",
+    "ETHNICITY",
+    "FUSION_OTHER",
+    "HISTOLOGICAL_TYPE",
+    "HISTORY_RADIATION_EXPOSURE",
+    "MACIS_SCORE",
+    "MB_COV",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "PATH_M_STAGE",
+    "PATH_N_STAGE",
+    "PATH_T_STAGE",
+    "RACE",
+    "RISK_GROUP",
+    "SAMPLE_COUNT",
+    "SEX",
+    "TUMOR_STATUS"
+   ],
+   [
+    "ARMDRIVER_CN",
+    "ARM_SCNA_CLUSTER",
+    "BRAFV600E_RAF_SCORE",
+    "BRAFV600E_RAS",
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "DIFFERENTIATION_SCORE",
+    "DISEASE_STAGE",
+    "ERK_SCORE",
+    "EXOME",
+    "EXTRATHYROIDAL_EXTENSION",
+    "FOCAL_DRIVER_CN",
+    "FOLLICULAR_COMPONENT_PERCENT",
+    "FRACTION_GENOME_ALTERED",
+    "GENOME_DOUBLINGS",
+    "GERMLINE_MUT_GENES_VARIANT",
+    "HISTOLOGICAL_TYPE_OTHER",
+    "LOWPASS",
+    "METHOD_PURITY",
+    "METHYLATION_CLUSTER",
+    "MIRNA_CLUSTER",
+    "MRNA_CLUSTER",
+    "MUTATION_COUNT",
+    "MUT_CANCER_GENE_CENSUS_PROTEIN_CHANGE",
+    "MUT_CLINDX_TX_GENE_PROTEIN_CHANGE",
+    "MUT_DNAREPAIR_GENE_PROTEIN_CHANGE",
+    "MUT_DRIVER_PROTEIN_CHANGE",
+    "MUT_EPIGENETIC_PROTEIN_CHANGE",
+    "MUT_OTHER_PROTEIN_CHANGE",
+    "MUT_RARE_DRIVER_PROTEIN_CHANGE",
+    "MUT_TUMORPORTAL_GENE_PROTEIN_CHANGE",
+    "NONSILENT_DENSITY_AGE_FIT",
+    "NONSILENT_MUTATION_DENSITY",
+    "NORMAL_EXOME_DEPTH",
+    "NUM_MUT_APOBEC",
+    "NUM_MUT_CPGT",
+    "NUM_MUT_DBSNP",
+    "NUM_NONSILENT_MUTATION",
+    "NUM_SILENT_MUTATION",
+    "ONCOTREE_CODE",
+    "PLOIDY",
+    "PRIMARY_EXOME",
+    "PURITY",
+    "RNASEQ_DATA",
+    "RPPA_CLUSTER",
+    "SAMPLE_TYPE",
+    "SOMATIC_STATUS",
+    "TERT_PROMOTER_MUTATION",
+    "TMB_NONSYNONYMOUS",
+    "TUMOR_EXOME_DEPTH",
+    "WGS_STATUS"
+   ]
+  ]
+ },
+ {
+  "task": "PRAD:prad_tcga_pub:SUBTYPE",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "1-ERG": 151,
+   "8-other": 85,
+   "5-SPOP": 37,
+   "2-ETV1": 27,
+   "3-ETV4": 14,
+   "6-FOXA1": 9,
+   "4-FLI1": 4,
+   "7-IDH1": 3
+  }
+ },
+ {
+  "task": "ATTRIBUTES prad_tcga_pub",
+  "attributes": [
+   [
+    "AGE",
+    "BRCA1_CNA",
+    "CDKN1B_MUT",
+    "ERG_STATUS",
+    "PREOPERATIVE_PSA",
+    "RACE",
+    "RB1_MUT",
+    "RESIDUAL_TUMOR",
+    "SAMPLE_COUNT",
+    "SEX",
+    "SUBTYPE",
+    "ZMYM3_MUT"
+   ],
+   [
+    "ABSOLUTE_EXTRACT_PLOIDY",
+    "ABSOLUTE_EXTRACT_PURITY",
+    "ABSOLUTE_GENOME_DOUBLINGS",
+    "AKT1_MUTATION",
+    "AR_MRNA",
+    "AR_PROTEIN",
+    "AR_SCORE",
+    "AR_V7_PRESENCE",
+    "AR_V7_RATIO",
+    "AR_V7_READS",
+    "ATM_MUT",
+    "AVE_DNA_PURITY",
+    "AVE_RNA_PURITY",
+    "BATCH_NUMBER",
+    "BRAF_MUTATION",
+    "BRCA1_GERMLINE_MUT",
+    "BRCA1_MUTATION",
+    "BRCA2_CNA",
+    "BRCA2_GERMLINE_MUT",
+    "BRCA2_MUTATION",
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "CDK12_CNA",
+    "CDK12_MUT",
+    "CDKN1B_CNA",
+    "CHD1_CNA",
+    "CHD1_MUTATION",
+    "CLINICAL_GLEASON",
+    "CLINICAL_GLEASON_CATEGORY",
+    "CLINICAL_GLEASON_SUM",
+    "CLONET_PURITY",
+    "CTNNB1_MUTATION",
+    "DEMIX_PURITY",
+    "ETV1_STATUS",
+    "ETV4_STATUS",
+    "EXON_IMBALANCE_SCORE",
+    "FAM175A_CNA",
+    "FANCC_CNA",
+    "FANCC_MUT",
+    "FANCD2_CNA",
+    "FANCD2_MUT",
+    "FLI1_STATUS",
+    "FOXA1_MUTATION",
+    "FRACTION_GENOME_ALTERED",
+    "HRAS_MUTATION",
+    "ICLUSTER",
+    "IDH1_MUTATION",
+    "ISOPURE_PURITY",
+    "KDM6A_MUTATION",
+    "KMT2A_MUTATION",
+    "KMT2C_MUT",
+    "KMT2D_MUTATION",
+    "MED12_MUTATION",
+    "METHYLATION_CLUSTER",
+    "MIRNA_CLUSTER",
+    "MRNA_EXPRESSION_CLUSTER",
+    "MUTATIONS",
+    "MUTATION_COUNT",
+    "ONCOTREE_CODE",
+    "PIK3CA_MUTATION",
+    "PTEN_CNA",
+    "PTEN_MUTATION",
+    "RAD51C_CNA",
+    "RB1_CNA",
+    "REVIEWED_GLEASON",
+    "REVIEWED_GLEASON_CATEGORY",
+    "REVIEWED_GLEASON_SUM",
+    "RPPA_CLUSTER",
+    "SAMPLE_TYPE",
+    "SCNA_CLUSTER",
+    "SETD2_MUTATION",
+    "SOMATIC_STATUS",
+    "SPINK1_HIGH",
+    "SPOPL_CNA",
+    "SPOP_MUTATION",
+    "TMB_NONSYNONYMOUS",
+    "TP53_CNA",
+    "TP53_MUTATION",
+    "TUMOR_CELLULARITY_PATHOLOGY_REVIEW"
+   ]
+  ]
+ },
+ {
+  "task": "UCEC:ucec_tcga_pub:GRADE",
+  "labelled": 360,
+  "n_all3": 244,
+  "coverage": 0.678,
+  "classes": {
+   "Grade 3": 120,
+   "Grade 2": 72,
+   "Grade 1": 52
+  }
+ },
+ {
+  "task": "ATTRIBUTES ucec_tcga_pub",
+  "attributes": [
+   [
+    "AGE",
+    "DFS_MONTHS",
+    "DFS_STATUS",
+    "HISTOLOGICAL_SUBTYPE",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "SAMPLE_COUNT",
+    "SEX",
+    "SUBTYPE"
+   ],
+   [
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "CNA_CLUSTER_K4",
+    "CNA_DATA",
+    "DATA_CORE_SAMPLE",
+    "FRACTION_GENOME_ALTERED",
+    "GRADE",
+    "MAF_DATA",
+    "METHYLATION_CLUSTER",
+    "MICRO_RNA_CLUSTER",
+    "MICRO_RNA_SCORE",
+    "MLH1_SILENCING",
+    "MRNA_EXPRESSION_CLUSTER",
+    "MSI_STATUS_5_MARKER_CALL",
+    "MSI_STATUS_7_MARKER_CALL",
+    "MUTATION_COUNT",
+    "MUTATION_RATE_CLUSTER",
+    "ONCOTREE_CODE",
+    "RNASEQ_DATA",
+    "SAMPLE_TYPE",
+    "SOMATIC_STATUS",
+    "TMB_NONSYNONYMOUS",
+    "TUMOR_STAGE_2009"
+   ]
+  ]
+ },
+ {
+  "task": "HNSC:hnsc_tcga_pub:HPV_STATUS",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "HPV-": 241,
+   "HPV+": 35
+  }
+ },
+ {
+  "task": "ATTRIBUTES hnsc_tcga_pub",
+  "attributes": [
+   [
+    "HPV_STATUS",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "SAMPLE_COUNT"
+   ],
+   [
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "FRACTION_GENOME_ALTERED",
+    "MUTATION_COUNT",
+    "ONCOTREE_CODE",
+    "PRIMARY_SITE",
+    "SAMPLE_TYPE",
+    "SOMATIC_STATUS",
+    "TMB_NONSYNONYMOUS"
+   ]
+  ]
+ },
+ {
+  "task": "ATTRIBUTES lgg_tcga_pub",
+  "attributes": []
+ },
+ {
+  "task": "ATTRIBUTES kirc_tcga_pub",
+  "attributes": [
+   [
+    "OS_MONTHS",
+    "OS_STATUS",
+    "SAMPLE_COUNT"
+   ],
+   [
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "FRACTION_GENOME_ALTERED",
+    "MUTATION_COUNT",
+    "ONCOTREE_CODE",
+    "SAMPLE_TYPE",
+    "SOMATIC_STATUS",
+    "TMB_NONSYNONYMOUS"
+   ]
+  ]
+ },
+ {
+  "task": "BLCA:blca_tcga_pub_2017:HISTOLOGICAL_SUBTYPE",
+  "labelled": 406,
+  "n_all3": 398,
+  "coverage": 0.98,
+  "classes": {
+   "Non-Papillary": 268,
+   "Papillary": 130
+  }
+ },
+ {
+  "task": "BLCA:blca_tcga_pub_2017:GRADE",
+  "labelled": 408,
+  "n_all3": 400,
+  "coverage": 0.98,
+  "classes": {
+   "High Grade": 379,
+   "Low Grade": 21
+  }
+ },
+ {
+  "task": "ATTRIBUTES blca_tcga_pub_2017",
+  "attributes": [
+   [
+    "AGE",
+    "AJCC_INCIDENTAL_PROSTATE_CANCER",
+    "AJCC_METASTASIS_PATHOLOGIC_PM",
+    "AJCC_NODES_PATHOLOGIC_PN",
+    "AJCC_PATHOLOGIC_TUMOR_STAGE",
+    "AJCC_STAGING_EDITION",
+    "AJCC_TUMOR_PATHOLOGIC_PT",
+    "ANGIOLYMPHATIC_INVASION",
+    "CLIN_T_STAGE",
+    "DAYS_TO_BIRTH",
+    "DAYS_TO_DEATH",
+    "DAYS_TO_INITIAL_PATHOLOGIC_DIAGNOSIS",
+    "DAYS_TO_LAST_FOLLOWUP",
+    "DFS_MONTHS",
+    "DFS_STATUS",
+    "DISEASE_CODE",
+    "ECOG_SCORE",
+    "ETHNICITY",
+    "EXTRACAPSULAR_EXTENSION",
+    "EXTRACAPSULAR_EXTENSION_PRESENT",
+    "FAMILY_HISTORY_CANCER_RELATIONSHIP",
+    "FAMILY_HISTORY_CANCER_TYPE",
+    "FORM_COMPLETION_DATE",
+    "GRADE",
+    "HEIGHT",
+    "HISTOLOGICAL_DIAGNOSIS",
+    "HISTOLOGICAL_SUBTYPE",
+    "HISTORY_NEOADJUVANT_TRTYN",
+    "HISTORY_OTHER_MALIGNANCY",
+    "ICD_10",
+    "ICD_O_3_HISTOLOGY",
+    "ICD_O_3_SITE",
+    "INCIDENTAL_PROSTATE_CANCER",
+    "INFORMED_CONSENT_VERIFIED",
+    "INITIAL_PATHOLOGIC_DX_YEAR",
+    "KARNOFSKY_PERFORMANCE_SCORE",
+    "LYMPH_NODES_EXAMINED",
+    "LYMPH_NODES_EXAMINED_HE_COUNT",
+    "LYMPH_NODE_EXAMINED_COUNT",
+    "METASTATIC_SITE_OTHER",
+    "METASTATIC_SITE_PATIENT",
+    "METHOD_OF_INITIAL_SAMPLE_PROCUREMENT",
+    "METHOD_OF_INITIAL_SAMPLE_PROCUREMENT_OTHER",
+    "NEW_TUMOR_EVENT_AFTER_INITIAL_TREATMENT",
+    "NONINVASIVE_BLADDER_CA_TX_TYPE",
+    "NONINVASIVE_BLADDER_HISTORY",
+    "OCCUPATION_CURRENT",
+    "OCCUPATION_PRIMARY",
+    "OCCUPATION_PRIMARY_CHEMICAL_EXPOSURE",
+    "OCCUPATION_PRIMARY_INDUSTRY",
+    "OCCUPATION_PRIMARY_YEARS_WORKED",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "OTHER_PATIENT_ID",
+    "PHARMACEUTICAL_TX_ADJUVANT",
+    "PRIMARY_SITE_PATIENT",
+    "PROJECT_CODE",
+    "PROSPECTIVE_COLLECTION",
+    "RACE",
+    "RADIATION_TREATMENT_ADJUVANT",
+    "RETROSPECTIVE_COLLECTION",
+    "SAMPLE_COUNT",
+    "SEX",
+    "SMOKING_PACK_YEARS",
+    "SMOKING_YEAR_STARTED",
+    "SMOKING_YEAR_STOPPED",
+    "TIME_TO_COMPLETE_RESPONSE",
+    "TISSUE_SOURCE_SITE",
+    "TOBACCO_SMOKING_HISTORY_INDICATOR",
+    "TREATMENT_OUTCOME_FIRST_COURSE",
+    "TUMOR_STATUS",
+    "TUMOR_TISSUE_SITE_PATIENT",
+    "TX_90DAYS_POST_RESECTION",
+    "TX_COMPLETE_RESPONSE",
+    "TX_INDUCTION_COURSES_INDICATOR",
+    "TX_MAINTENANCE_COURSES_INDICATOR",
+    "WEIGHT"
+   ],
+   [
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "DAYS_TO_COLLECTION",
+    "IS_FFPE",
+    "MUTATION_COUNT",
+    "OCT_EMBEDDED",
+    "ONCOTREE_CODE",
+    "OTHER_SAMPLE_ID",
+    "PATHOLOGY_REPORT_FILE_NAME",
+    "PATHOLOGY_REPORT_UUID",
+    "SAMPLE_INITIAL_WEIGHT",
+    "SAMPLE_TYPE",
+    "SAMPLE_TYPE_ID",
+    "SOMATIC_STATUS",
+    "TMB_NONSYNONYMOUS",
+    "VIAL_NUMBER"
+   ]
+  ]
+ },
+ {
+  "task": "BRCA:brca_tcga_pub2015:HISTOLOGICAL_DIAGNOSIS",
+  "labelled": 816,
+  "n_all3": 551,
+  "coverage": 0.675,
+  "classes": {
+   "Infiltrating Ductal Carcinoma": 366,
+   "Infiltrating Lobular Carcinoma": 124,
+   "Other, specify": 20,
+   "Mixed Histology (please specify)": 20,
+   "Mucinous Carcinoma": 12,
+   "Medullary Carcinoma": 5,
+   "Metaplastic Carcinoma": 3,
+   "Infiltrating Carcinoma NOS": 1
+  }
+ },
+ {
+  "task": "BRCA:brca_tcga_pub2015:ER_STATUS_BY_IHC",
+  "labelled": 778,
+  "n_all3": 517,
+  "coverage": 0.665,
+  "classes": {
+   "Positive": 399,
+   "Negative": 118
+  }
+ },
+ {
+  "task": "BRCA:brca_tcga_pub2015:HER2_FISH_STATUS",
+  "labelled": 315,
+  "n_all3": 184,
+  "coverage": 0.584,
+  "classes": {
+   "Negative": 150,
+   "Positive": 27,
+   "Equivocal": 4,
+   "Indeterminate": 3
+  }
+ },
+ {
+  "task": "BRCA:brca_tcga_pub2015:IHC_HER2",
+  "labelled": 683,
+  "n_all3": 453,
+  "coverage": 0.663,
+  "classes": {
+   "Negative": 279,
+   "Equivocal": 104,
+   "Positive": 61,
+   "Indeterminate": 9
+  }
+ },
+ {
+  "task": "ATTRIBUTES brca_tcga_pub2015",
+  "attributes": [
+   [
+    "AGE",
+    "AJCC_METASTASIS_PATHOLOGIC_PM",
+    "AJCC_NODES_PATHOLOGIC_PN",
+    "AJCC_PATHOLOGIC_TUMOR_STAGE",
+    "AJCC_STAGING_EDITION",
+    "AJCC_TUMOR_PATHOLOGIC_PT",
+    "BRACHYTHERAPY_TOTAL_DOSE_POINT_A",
+    "DAYS_TO_BIRTH",
+    "DAYS_TO_DEATH",
+    "DAYS_TO_INITIAL_PATHOLOGIC_DIAGNOSIS",
+    "DAYS_TO_LAST_FOLLOWUP",
+    "DFS_MONTHS",
+    "DFS_STATUS",
+    "ETHNICITY",
+    "FORM_COMPLETION_DATE",
+    "HISTOLOGICAL_DIAGNOSIS",
+    "HISTOLOGICAL_SUBTYPE",
+    "HISTORY_NEOADJUVANT_TRTYN",
+    "HISTORY_OTHER_MALIGNANCY",
+    "ICD_10",
+    "ICD_O_3_HISTOLOGY",
+    "ICD_O_3_SITE",
+    "INFORMED_CONSENT_VERIFIED",
+    "INITIAL_PATHOLOGIC_DX_YEAR",
+    "LYMPH_NODES_EXAMINED",
+    "LYMPH_NODES_EXAMINED_HE_COUNT",
+    "LYMPH_NODES_EXAMINED_IHC_COUNT",
+    "LYMPH_NODE_EXAMINED_COUNT",
+    "MENOPAUSE_STATUS",
+    "METHOD_OF_INITIAL_SAMPLE_PROCUREMENT",
+    "METHOD_OF_INITIAL_SAMPLE_PROCUREMENT_OTHER",
+    "OS_MONTHS",
+    "OS_STATUS",
+    "OTHER_PATIENT_ID",
+    "PATH_MARGIN",
+    "PHARMACEUTICAL_TX_ADJUVANT",
+    "PROSPECTIVE_COLLECTION",
+    "RACE",
+    "RADIATION_TREATMENT_ADJUVANT",
+    "RETROSPECTIVE_COLLECTION",
+    "SAMPLE_COUNT",
+    "SEX",
+    "STAGING_SYSTEM",
+    "TUMOR_STATUS"
+   ],
+   [
+    "CANCER_TYPE",
+    "CANCER_TYPE_DETAILED",
+    "CENT17_COPY_NUMBER",
+    "DAYS_TO_COLLECTION",
+    "DISEASE_CODE",
+    "ER_POSITIVITY_SCALE_OTHER",
+    "ER_POSITIVITY_SCALE_USED",
+    "ER_STATUS_BY_IHC",
+    "ER_STATUS_IHC_PERCENT_POSITIVE",
+    "FIRST_SURGICAL_PROCEDURE_OTHER",
+    "FRACTION_GENOME_ALTERED",
+    "HER2_AND_CENT17_CELLS_COUNT",
+    "HER2_AND_CENT17_SCALE_OTHER",
+    "HER2_CENT17_RATIO",
+    "HER2_COPY_NUMBER",
+    "HER2_FISH_METHOD",
+    "HER2_FISH_STATUS",
+    "HER2_IHC_PERCENT_POSITIVE",
+    "HER2_IHC_SCORE",
+    "HER2_POSITIVITY_METHOD_TEXT",
+    "HER2_POSITIVITY_SCALE_OTHER",
+    "IHC_HER2",
+    "IHC_SCORE",
+    "IS_FFPE",
+    "MARGIN_STATUS_REEXCISION",
+    "METASTATIC_SITE",
+    "METASTATIC_SITE_OTHER",
+    "METASTATIC_TUMOR_INDICATOR",
+    "MICROMET_DETECTION_BY_IHC",
+    "MUTATION_COUNT",
+    "NEW_TUMOR_EVENT_AFTER_INITIAL_TREATMENT",
+    "NTE_CENT_17_HER2_RATIO",
+    "NTE_ER_IHC_INTENSITY_SCORE",
+    "NTE_ER_STATUS",
+    "NTE_ER_STATUS_IHC__POSITIVE",
+    "NTE_HER2_FISH_STATUS",
+    "NTE_HER2_POSITIVITY_IHC_SCORE",
+    "NTE_HER2_STATUS",
+    "NTE_HER2_STATUS_IHC__POSITIVE",
+    "NTE_PR_IHC_INTENSITY_SCORE",
+    "NTE_PR_STATUS_BY_IHC",
+    "NTE_PR_STATUS_IHC__POSITIVE",
+    "OCT_EMBEDDED",
+    "ONCOTREE_CODE",
+    "OTHER_SAMPLE_ID",
+    "PATHOLOGY_REPORT_FILE_NAME",
+    "PRIMARY_SITE",
+    "PROJECT_CODE",
+    "PR_POSITIVITY_DEFINE_METHOD",
+    "PR_POSITIVITY_IHC_INTENSITY_SCORE",
+    "PR_POSITIVITY_SCALE_OTHER",
+    "PR_POSITIVITY_SCALE_USED",
+    "PR_STATUS_BY_IHC",
+    "PR_STATUS_IHC_PERCENT_POSITIVE",
+    "SAMPLE_TYPE",
+    "SOMATIC_STATUS",
+    "STAGING_SYSTEM_OTHER",
+    "SURGERY_FOR_POSITIVE_MARGINS",
+    "SURGERY_FOR_POSITIVE_MARGINS_OTHER",
+    "SURGICAL_PROCEDURE_FIRST",
+    "TISSUE_SOURCE_SITE",
+    "TMB_NONSYNONYMOUS",
+    "TUMOR_TISSUE_SITE"
+   ]
+  ]
+ },
+ {
+  "task": "SV thca_tcga_pan_can_atlas_2018",
+  "n_records": 59,
+  "genes": {
+   "CCDC6": 21,
+   "BRAF": 6,
+   "ETV6": 5,
+   "NCOA4": 4,
+   "RET": 3,
+   "SND1": 3,
+   "ERC1": 2,
+   "NTRK3": 2,
+   "AKAP13": 1,
+   "AP3B1": 1
+  }
+ },
+ {
+  "task": "SV prad_tcga_pan_can_atlas_2018",
+  "n_records": 220,
+  "genes": {
+   "TMPRSS2": 189,
+   "ERG": 14,
+   "SLC45A3": 12,
+   "NDRG1": 3,
+   "GRHL2": 1,
+   "GUCA2A": 1
+  }
+ },
+ {
+  "task": "SV brca_tcga_pan_can_atlas_2018",
+  "n_records": 17,
+  "genes": {
+   "ERBB2": 10,
+   "ADGRA3": 1,
+   "CACNB1": 1,
+   "AP2B1": 1,
+   "CORO1B": 1,
+   "EME1": 1,
+   "MYO18A": 1,
+   "PIP4K2B": 1
+  }
+ }
+]

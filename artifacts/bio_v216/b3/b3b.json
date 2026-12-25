@@ -1,0 +1,27 @@
+{
+ "ucec_MSI": {
+  "n": 398,
+  "n_pos": 92,
+  "AUC_unadjusted": 0.9353076747041232,
+  "AUC_adjusted": 0.9343696364125545,
+  "frac_test_missing_purity": 0.010094936708860759,
+  "PASS": true
+ },
+ "stad_EBV": {
+  "n": 336,
+  "n_pos": 29,
+  "AUC_unadjusted": 1.0,
+  "AUC_adjusted": 1.0,
+  "frac_test_missing_purity": 0.023814749780509216,
+  "PASS": true
+ },
+ "coadread_MSI": {
+  "n": 347,
+  "n_pos": 51,
+  "AUC_unadjusted": 0.9851368772470467,
+  "AUC_adjusted": 0.9795043656908063,
+  "frac_test_missing_purity": 0.002877846790890269,
+  "PASS": true
+ },
+ "PASS_all": true
+}

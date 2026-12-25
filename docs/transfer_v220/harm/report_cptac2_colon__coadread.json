@@ -1,0 +1,8 @@
+{
+ "mrna": {
+  "tcga_features": 20531,
+  "shared": 17407,
+  "max_corr_scaled_literal": 0.9799801111221313,
+  "max_corr_outside_vs_tcga": 0.5981471538543701
+ }
+}

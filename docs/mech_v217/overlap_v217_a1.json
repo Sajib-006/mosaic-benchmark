@@ -1,0 +1,282 @@
+[
+ {
+  "a": "r_blca_hyper",
+  "b": "f_blca_tp53",
+  "n_shared": 402,
+  "V": 0.134,
+  "V_nocorr": 0.134
+ },
+ {
+  "a": "r_blca_hyper",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 401,
+  "V": 0.268,
+  "V_nocorr": 0.268
+ },
+ {
+  "a": "r_blca_hyper",
+  "b": "m_blca_pap",
+  "n_shared": 399,
+  "V": 0.205,
+  "V_nocorr": 0.205
+ },
+ {
+  "a": "r_blca_hyper",
+  "b": "d_blca_e2f3",
+  "n_shared": 401,
+  "V": 0.291,
+  "V_nocorr": 0.291
+ },
+ {
+  "a": "r_blca_hyper",
+  "b": "r_blca_ccnd1",
+  "n_shared": 401,
+  "V": 0.098,
+  "V_nocorr": 0.098
+ },
+ {
+  "a": "r_blca_hyper",
+  "b": "r_blca_hypo",
+  "n_shared": 404,
+  "V": 0.268,
+  "V_nocorr": 0.268
+ },
+ {
+  "a": "r_blca_hyper",
+  "b": "r_blca_mrna17",
+  "n_shared": 385,
+  "V": 0.241,
+  "V_nocorr": 0.241
+ },
+ {
+  "a": "r_blca_hypo",
+  "b": "f_blca_tp53",
+  "n_shared": 402,
+  "V": 0.263,
+  "V_nocorr": 0.263
+ },
+ {
+  "a": "r_blca_hypo",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 401,
+  "V": 0.3,
+  "V_nocorr": 0.3
+ },
+ {
+  "a": "r_blca_hypo",
+  "b": "m_blca_pap",
+  "n_shared": 399,
+  "V": 0.391,
+  "V_nocorr": 0.391
+ },
+ {
+  "a": "r_blca_hypo",
+  "b": "d_blca_e2f3",
+  "n_shared": 401,
+  "V": 0.27,
+  "V_nocorr": 0.27
+ },
+ {
+  "a": "r_blca_hypo",
+  "b": "r_blca_ccnd1",
+  "n_shared": 401,
+  "V": 0.098,
+  "V_nocorr": 0.098
+ },
+ {
+  "a": "r_blca_hypo",
+  "b": "r_blca_mrna17",
+  "n_shared": 385,
+  "V": 0.382,
+  "V_nocorr": 0.382
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "hnsc",
+  "n_shared": 275,
+  "V": 0.245,
+  "V_nocorr": 0.245
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "m_hnsc_ccnd1",
+  "n_shared": 498,
+  "V": 0.079,
+  "V_nocorr": 0.086
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "m_hnsc_meth",
+  "n_shared": 275,
+  "V": 0.6,
+  "V_nocorr": 0.6
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "m_hnsc_grade",
+  "n_shared": 475,
+  "V": 0.063,
+  "V_nocorr": 0.063
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "d_hnsc_egfr",
+  "n_shared": 498,
+  "V": 0.0,
+  "V_nocorr": 0.004
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "r_hnsc_cdkn2a",
+  "n_shared": 498,
+  "V": 0.031,
+  "V_nocorr": 0.038
+ },
+ {
+  "a": "r_hnsc_nsd1",
+  "b": "r_hnsc_sox2",
+  "n_shared": 498,
+  "V": 0.0,
+  "V_nocorr": 0.001
+ },
+ {
+  "a": "r_stad_mlh1",
+  "b": "stad",
+  "n_shared": 210,
+  "V": 0.876,
+  "V_nocorr": 0.876
+ },
+ {
+  "a": "r_stad_mlh1",
+  "b": "r_stad_lauren",
+  "n_shared": 196,
+  "V": 0.153,
+  "V_nocorr": 0.168
+ },
+ {
+  "a": "r_ucec_mlh1",
+  "b": "ucec",
+  "n_shared": 230,
+  "V": 0.829,
+  "V_nocorr": 0.829
+ },
+ {
+  "a": "r_ucec_mlh1",
+  "b": "r_ucec_meth",
+  "n_shared": 241,
+  "V": 0.526,
+  "V_nocorr": 0.526
+ },
+ {
+  "a": "r_ucec_mlh1",
+  "b": "r_ucec_mrna",
+  "n_shared": 208,
+  "V": 0.182,
+  "V_nocorr": 0.182
+ },
+ {
+  "a": "r_blca_mrna17",
+  "b": "f_blca_tp53",
+  "n_shared": 383,
+  "V": 0.253,
+  "V_nocorr": 0.253
+ },
+ {
+  "a": "r_blca_mrna17",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 383,
+  "V": 0.118,
+  "V_nocorr": 0.118
+ },
+ {
+  "a": "r_blca_mrna17",
+  "b": "m_blca_pap",
+  "n_shared": 381,
+  "V": 0.412,
+  "V_nocorr": 0.412
+ },
+ {
+  "a": "r_blca_mrna17",
+  "b": "d_blca_e2f3",
+  "n_shared": 383,
+  "V": 0.197,
+  "V_nocorr": 0.197
+ },
+ {
+  "a": "r_blca_mrna17",
+  "b": "r_blca_ccnd1",
+  "n_shared": 383,
+  "V": 0.082,
+  "V_nocorr": 0.082
+ },
+ {
+  "a": "r_pcpg_hist",
+  "b": "m_pcpg_meth",
+  "n_shared": 173,
+  "V": 0.563,
+  "V_nocorr": 0.563
+ },
+ {
+  "a": "r_ucec_mrna",
+  "b": "ucec",
+  "n_shared": 201,
+  "V": 0.443,
+  "V_nocorr": 0.443
+ },
+ {
+  "a": "r_ucec_mrna",
+  "b": "r_ucec_meth",
+  "n_shared": 211,
+  "V": 0.436,
+  "V_nocorr": 0.436
+ },
+ {
+  "a": "r_ucec_grade",
+  "b": "ucec",
+  "n_shared": 389,
+  "V": 0.358,
+  "V_nocorr": 0.358
+ },
+ {
+  "a": "r_ucec_grade",
+  "b": "r_ucec_meth",
+  "n_shared": 237,
+  "V": 0.308,
+  "V_nocorr": 0.308
+ },
+ {
+  "a": "r_ucec_grade",
+  "b": "r_ucec_mlh1",
+  "n_shared": 234,
+  "V": 0.128,
+  "V_nocorr": 0.128
+ },
+ {
+  "a": "r_ucec_grade",
+  "b": "r_ucec_mrna",
+  "n_shared": 204,
+  "V": 0.445,
+  "V_nocorr": 0.445
+ },
+ {
+  "a": "r_stad_grade",
+  "b": "stad",
+  "n_shared": 321,
+  "V": 0.243,
+  "V_nocorr": 0.243
+ },
+ {
+  "a": "r_stad_grade",
+  "b": "r_stad_lauren",
+  "n_shared": 201,
+  "V": 0.424,
+  "V_nocorr": 0.435
+ },
+ {
+  "a": "r_stad_grade",
+  "b": "r_stad_mlh1",
+  "n_shared": 211,
+  "V": 0.052,
+  "V_nocorr": 0.066
+ }
+]

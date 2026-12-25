@@ -1,0 +1,16 @@
+mech,row,best_in_cells,cells
+driver,LE,0,9
+driver,ENET,5,9
+driver,XGB,4,9
+driver,MRNA,0,9
+driver,L2C,0,9
+epigenetic,LE,0,9
+epigenetic,ENET,0,9
+epigenetic,XGB,9,9
+epigenetic,MRNA,0,9
+epigenetic,L2C,0,9
+program,LE,0,9
+program,ENET,0,9
+program,XGB,9,9
+program,MRNA,0,9
+program,L2C,0,9

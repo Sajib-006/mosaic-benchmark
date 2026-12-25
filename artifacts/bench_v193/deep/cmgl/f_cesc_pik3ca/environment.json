@@ -1,0 +1,11 @@
+{
+  "host": "Deepmed2",
+  "n_cpu": 20,
+  "python": "3.10.20",
+  "torch": "2.5.1+cu121",
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA TITAN RTX\nNVIDIA TITAN RTX",
+  "cuda_visible": "1",
+  "note": "shared server; timings are bookkeeping only"
+}

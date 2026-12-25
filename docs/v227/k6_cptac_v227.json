@@ -1,0 +1,161 @@
+{
+ "summary": {
+  "n": 16,
+  "mean_r2": -0.08430546589077388,
+  "max_r2": -0.017759247664085986,
+  "min_r2": -0.1364144541626886,
+  "K6_fires": false,
+  "by_group": {
+   "cptac_prot_dense": {
+    "n": 4,
+    "mean": -0.05775994632774334,
+    "max": -0.017759247664085986
+   },
+   "cptac_prot_sparse": {
+    "n": 4,
+    "mean": -0.09972955230524638,
+    "max": -0.0847379669918471
+   },
+   "cptac_phos_dense": {
+    "n": 4,
+    "mean": -0.06266812434427221,
+    "max": -0.03487739414489699
+   },
+   "cptac_phos_sparse": {
+    "n": 4,
+    "mean": -0.11706424058583359,
+    "max": -0.10049174014070705
+   }
+  }
+ },
+ "labels": [
+  {
+   "name": "cptac__all__prot_u050_dense_d0",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.07859467367331452
+  },
+  {
+   "name": "cptac__all__prot_u050_dense_d1",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.017759247664085986
+  },
+  {
+   "name": "cptac__all__prot_u050_dense_d2",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.05158268091354801
+  },
+  {
+   "name": "cptac__all__prot_u050_sparse_d0",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.12818793610613266
+  },
+  {
+   "name": "cptac__all__prot_u050_sparse_d1",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.09836548066193229
+  },
+  {
+   "name": "cptac__all__prot_u050_sparse_d2",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.08762682546107348
+  },
+  {
+   "name": "cptac__all__phos_u050_dense_d0",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.10153800791171674
+  },
+  {
+   "name": "cptac__all__phos_u050_dense_d1",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.06162085819528795
+  },
+  {
+   "name": "cptac__all__phos_u050_dense_d2",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.05263623712518717
+  },
+  {
+   "name": "cptac__all__phos_u050_sparse_d0",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.10049174014070705
+  },
+  {
+   "name": "cptac__all__phos_u050_sparse_d1",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1150813634599106
+  },
+  {
+   "name": "cptac__all__phos_u050_sparse_d2",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1162694045800281
+  },
+  {
+   "name": "cptac__all__prot_u100_dense_d0",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.08310318306002484
+  },
+  {
+   "name": "cptac__all__prot_u100_sparse_d0",
+   "arm": "cptac",
+   "layer": "prot",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.0847379669918471
+  },
+  {
+   "name": "cptac__all__phos_u100_dense_d0",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.03487739414489699
+  },
+  {
+   "name": "cptac__all__phos_u100_sparse_d0",
+   "arm": "cptac",
+   "layer": "phos",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.1364144541626886
+  }
+ ]
+}

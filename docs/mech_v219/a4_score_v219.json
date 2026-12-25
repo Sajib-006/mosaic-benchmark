@@ -1,0 +1,45 @@
+{
+ "pass": false,
+ "cells_big": 27,
+ "wins_big": 5,
+ "wins_big_by_mech": {
+  "driver": 5,
+  "epigenetic": 0,
+  "program": 0
+ },
+ "wins_070": 2,
+ "cells_070": 9,
+ "wins_070_by_mech": {
+  "driver": 2,
+  "epigenetic": 0,
+  "program": 0
+ },
+ "shuffle_obs_mean_regret": 0.22001672534298602,
+ "shuffle_mean": 0.2452204497998374,
+ "shuffle_p": 9.99990000099999e-06,
+ "multi_over_mrna_ratio_by_mech": {
+  "driver": 1.1687493762264094,
+  "epigenetic": 1.2610513555310392,
+  "program": 1.874178243214409
+ },
+ "best_row_counts_big_cells": {
+  "driver": {
+   "ENET": 5,
+   "XGB": 4
+  },
+  "epigenetic": {
+   "XGB": 9
+  },
+  "program": {
+   "XGB": 9
+  }
+ },
+ "null_row_means": {
+  "LE": 0.4936,
+  "ENET": 0.4828,
+  "XGB": 0.47,
+  "MRNA": 0.5059,
+  "L2C": 0.4932
+ },
+ "null_max": 0.5356218986123504
+}

@@ -1,0 +1,2 @@
+R 4.5.2
+mixOmics 6.34.0 (Bioconductor), used only for DIABLO (scripts/run_diablo_v222.R)

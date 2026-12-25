@@ -1,0 +1,58 @@
+{
+ "task": "z_stad_arid1a",
+ "tcga": "t_stad_arid1a",
+ "device": "cuda",
+ "full": {
+  "f1": {
+   "late_equal": 0.7193426042983565,
+   "enet_concat": 0.7657657657657657,
+   "xgboost": 0.7073446327683616,
+   "mrna_only_lr": 0.7297297297297298,
+   "l2_concat": 0.7430555555555556
+  },
+  "sec": 83.53592157363892,
+  "n_features": {
+   "mrna": 19076,
+   "meth": 394665,
+   "mirna": 743
+  }
+ },
+ "full2": {
+  "f1": {
+   "late_equal": 0.7193426042983565,
+   "enet_concat": 0.7657657657657657,
+   "xgboost": 0.7073446327683616,
+   "mrna_only_lr": 0.7297297297297298,
+   "l2_concat": 0.7430555555555556
+  },
+  "sec": 82.08095717430115,
+  "n_features": {
+   "mrna": 19076,
+   "meth": 394665,
+   "mirna": 743
+  }
+ },
+ "shared": {
+  "f1": {
+   "late_equal": 0.7297297297297298,
+   "enet_concat": 0.7737003058103975,
+   "xgboost": 0.6939619520264682,
+   "mrna_only_lr": 0.7430555555555556,
+   "l2_concat": 0.7193426042983565
+  },
+  "sec": 90.5217444896698,
+  "n_features": {
+   "mrna": 16180,
+   "meth": 327766,
+   "mirna": 636
+  }
+ },
+ "diff_run2_vs_run1": {
+  "late_equal": 0.0,
+  "enet_concat": 0.0,
+  "xgboost": 0.0,
+  "mrna_only_lr": 0.0,
+  "l2_concat": 0.0
+ },
+ "pass": true
+}

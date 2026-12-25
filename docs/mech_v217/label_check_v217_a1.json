@@ -1,0 +1,244 @@
+[
+ {
+  "task": "r_blca_hyper",
+  "cancer": "BLCA",
+  "class": "epigenetic",
+  "source": "GDC blca_2017 Table_S1 Master table hyper",
+  "labelled": 412,
+  "n_all3": 404,
+  "coverage": 0.981,
+  "tier": "A",
+  "classes_all3": {
+   "1": 118,
+   "3": 94,
+   "5": 89,
+   "4": 54,
+   "2": 49
+  },
+  "n_final": 404,
+  "k_final": 5,
+  "size_ok": true,
+  "classes_final": {
+   "1": 118,
+   "3": 94,
+   "5": 89,
+   "4": 54,
+   "2": 49
+  },
+  "circular": true
+ },
+ {
+  "task": "r_blca_hypo",
+  "cancer": "BLCA",
+  "class": "epigenetic",
+  "source": "GDC blca_2017 Table_S1 Master table hypo",
+  "labelled": 412,
+  "n_all3": 404,
+  "coverage": 0.981,
+  "tier": "A",
+  "classes_all3": {
+   "1": 158,
+   "5": 82,
+   "3": 64,
+   "2": 64,
+   "4": 36
+  },
+  "n_final": 404,
+  "k_final": 5,
+  "size_ok": true,
+  "classes_final": {
+   "1": 158,
+   "5": 82,
+   "3": 64,
+   "2": 64,
+   "4": 36
+  },
+  "circular": true
+ },
+ {
+  "task": "r_hnsc_nsd1",
+  "cancer": "HNSC",
+  "class": "epigenetic",
+  "source": "cBioPortal hnsc pancan MC3 NSD1 non-silent",
+  "labelled": 515,
+  "n_all3": 503,
+  "coverage": 0.977,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 444,
+   "mut": 59
+  },
+  "n_final": 503,
+  "k_final": 2,
+  "size_ok": true,
+  "classes_final": {
+   "wt": 444,
+   "mut": 59
+  },
+  "circular": false
+ },
+ {
+  "task": "r_stad_mlh1",
+  "cancer": "STAD",
+  "class": "epigenetic",
+  "source": "cBioPortal stad_tcga_pub MLH1_SILENCING",
+  "labelled": 220,
+  "n_all3": 219,
+  "coverage": 0.995,
+  "tier": "A",
+  "classes_all3": {
+   "FALSE": 182,
+   "TRUE": 37
+  },
+  "n_final": 219,
+  "k_final": 2,
+  "size_ok": true,
+  "classes_final": {
+   "FALSE": 182,
+   "TRUE": 37
+  },
+  "circular": true
+ },
+ {
+  "task": "r_ucec_mlh1",
+  "cancer": "UCEC",
+  "class": "epigenetic",
+  "source": "cBioPortal ucec_tcga_pub MLH1_SILENCING",
+  "labelled": 357,
+  "n_all3": 241,
+  "coverage": 0.675,
+  "tier": "B",
+  "classes_all3": {
+   "0": 169,
+   "1": 72
+  },
+  "n_final": 241,
+  "k_final": 2,
+  "size_ok": true,
+  "classes_final": {
+   "0": 169,
+   "1": 72
+  },
+  "circular": true
+ },
+ {
+  "task": "r_blca_mrna17",
+  "cancer": "BLCA",
+  "class": "expression",
+  "source": "GDC blca_2017 Table_S1 Master table mrna17",
+  "labelled": 408,
+  "n_all3": 404,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "Luminal_papillary": 141,
+   "Basal_squamous": 140,
+   "Luminal_infiltrated": 78,
+   "Luminal": 26,
+   "Neuronal": 19
+  },
+  "n_final": 385,
+  "k_final": 4,
+  "size_ok": true,
+  "classes_final": {
+   "Luminal_papillary": 141,
+   "Basal_squamous": 140,
+   "Luminal_infiltrated": 78,
+   "Luminal": 26
+  },
+  "circular": true
+ },
+ {
+  "task": "r_pcpg_hist",
+  "cancer": "PCPG",
+  "class": "expression",
+  "source": "cBioPortal pcpg pancan TUMOR_TYPE",
+  "labelled": 178,
+  "n_all3": 178,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "pheo": 147,
+   "para": 31
+  },
+  "n_final": 178,
+  "k_final": 2,
+  "size_ok": true,
+  "classes_final": {
+   "pheo": 147,
+   "para": 31
+  },
+  "circular": false
+ },
+ {
+  "task": "r_ucec_mrna",
+  "cancer": "UCEC",
+  "class": "expression",
+  "source": "TCGASubtype Xena Subtype_mRNA",
+  "labelled": 321,
+  "n_all3": 211,
+  "coverage": 0.657,
+  "tier": "B",
+  "classes_all3": {
+   "1": 87,
+   "2": 72,
+   "3": 52
+  },
+  "n_final": 211,
+  "k_final": 3,
+  "size_ok": true,
+  "classes_final": {
+   "1": 87,
+   "2": 72,
+   "3": 52
+  },
+  "circular": true
+ },
+ {
+  "task": "r_ucec_grade",
+  "cancer": "UCEC",
+  "class": "expression",
+  "source": "cBioPortal ucec_tcga_pan_can_atlas_2018 GRADE",
+  "labelled": 518,
+  "n_all3": 404,
+  "coverage": 0.78,
+  "tier": "B",
+  "classes_all3": {
+   "G3": 255,
+   "G2": 88,
+   "G1": 61
+  },
+  "n_final": 404,
+  "k_final": 3,
+  "size_ok": true,
+  "classes_final": {
+   "G3": 255,
+   "G2": 88,
+   "G1": 61
+  },
+  "circular": false
+ },
+ {
+  "task": "r_stad_grade",
+  "cancer": "STAD",
+  "class": "expression",
+  "source": "TCGA CDR histological_grade STAD",
+  "labelled": 434,
+  "n_all3": 358,
+  "coverage": 0.825,
+  "tier": "B",
+  "classes_all3": {
+   "G3": 220,
+   "G2": 131,
+   "G1": 7
+  },
+  "n_final": 351,
+  "k_final": 2,
+  "size_ok": true,
+  "classes_final": {
+   "G3": 220,
+   "G2": 131
+  },
+  "circular": false
+ }
+]

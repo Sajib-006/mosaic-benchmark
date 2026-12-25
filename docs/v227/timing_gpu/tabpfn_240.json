@@ -1,0 +1,17 @@
+{
+ "arm": "tabpfn",
+ "size": 240,
+ "label": "single__BRCA__meth_u000_dense_d0",
+ "train": 240,
+ "test": 122,
+ "rows": {
+  "TABPFN_M": 37.7,
+  "TABPFN_M_features": 20000,
+  "TABPFN": 121.7,
+  "TABPFN_features": 40934
+ },
+ "torch_peak_alloc_gb": 11.8,
+ "torch_peak_reserved_gb": 17.4,
+ "nvidia_smi_peak_mib": 16889,
+ "wall_s": 189.7
+}

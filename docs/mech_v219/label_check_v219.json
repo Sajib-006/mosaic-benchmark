@@ -1,0 +1,2045 @@
+[
+ {
+  "task": "blca_IDH12_hotspot",
+  "cancer": "BLCA",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 410,
+  "n_all3": 403,
+  "coverage": 0.983,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 401,
+   "mut": 2
+  },
+  "n_final": 401,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "blca_DNMT3A_TET2",
+  "cancer": "BLCA",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 410,
+  "n_all3": 403,
+  "coverage": 0.983,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 385,
+   "mut": 18
+  },
+  "n_final": 385,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "blca_SDHx_FH",
+  "cancer": "BLCA",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 410,
+  "n_all3": 403,
+  "coverage": 0.983,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 383,
+   "mut": 20
+  },
+  "n_final": 383,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "brca_IDH12_hotspot",
+  "cancer": "BRCA",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 1065,
+  "n_all3": 747,
+  "coverage": 0.701,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 745,
+   "mut": 2
+  },
+  "n_final": 745,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "brca_DNMT3A_TET2",
+  "cancer": "BRCA",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 1065,
+  "n_all3": 747,
+  "coverage": 0.701,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 729,
+   "mut": 18
+  },
+  "n_final": 729,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "brca_SDHx_FH",
+  "cancer": "BRCA",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 1065,
+  "n_all3": 747,
+  "coverage": 0.701,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 741,
+   "mut": 6
+  },
+  "n_final": 741,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "cesc_IDH12_hotspot",
+  "cancer": "CESC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 291,
+  "n_all3": 288,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 288
+  },
+  "n_final": 288,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "cesc_DNMT3A_TET2",
+  "cancer": "CESC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 291,
+  "n_all3": 288,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 278,
+   "mut": 10
+  },
+  "n_final": 278,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "cesc_SDHx_FH",
+  "cancer": "CESC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 291,
+  "n_all3": 288,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 276,
+   "mut": 12
+  },
+  "n_final": 276,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "coadread_IDH12_hotspot",
+  "cancer": "COAD+READ",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 530,
+  "n_all3": 366,
+  "coverage": 0.691,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 364,
+   "mut": 2
+  },
+  "n_final": 364,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "coadread_DNMT3A_TET2",
+  "cancer": "COAD+READ",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 530,
+  "n_all3": 366,
+  "coverage": 0.691,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 343,
+   "mut": 23
+  },
+  "n_final": 343,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "coadread_SDHx_FH",
+  "cancer": "COAD+READ",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 530,
+  "n_all3": 366,
+  "coverage": 0.691,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 343,
+   "mut": 23
+  },
+  "n_final": 343,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "esca_IDH12_hotspot",
+  "cancer": "ESCA",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 180
+  },
+  "n_final": 180,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "esca_DNMT3A_TET2",
+  "cancer": "ESCA",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 173,
+   "mut": 7
+  },
+  "n_final": 173,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "esca_SDHx_FH",
+  "cancer": "ESCA",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 182,
+  "n_all3": 180,
+  "coverage": 0.989,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 176,
+   "mut": 4
+  },
+  "n_final": 176,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "hnsc_IDH12_hotspot",
+  "cancer": "HNSC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 515,
+  "n_all3": 503,
+  "coverage": 0.977,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 502,
+   "mut": 1
+  },
+  "n_final": 502,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "hnsc_DNMT3A_TET2",
+  "cancer": "HNSC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 515,
+  "n_all3": 503,
+  "coverage": 0.977,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 485,
+   "mut": 18
+  },
+  "n_final": 485,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "hnsc_SDHx_FH",
+  "cancer": "HNSC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 515,
+  "n_all3": 503,
+  "coverage": 0.977,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 495,
+   "mut": 8
+  },
+  "n_final": 495,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kirc_IDH12_hotspot",
+  "cancer": "KIRC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 402,
+  "n_all3": 276,
+  "coverage": 0.687,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 276
+  },
+  "n_final": 276,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kirc_DNMT3A_TET2",
+  "cancer": "KIRC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 402,
+  "n_all3": 276,
+  "coverage": 0.687,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 268,
+   "mut": 8
+  },
+  "n_final": 268,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kirc_SDHx_FH",
+  "cancer": "KIRC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 402,
+  "n_all3": 276,
+  "coverage": 0.687,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 273,
+   "mut": 3
+  },
+  "n_final": 273,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kirp_IDH12_hotspot",
+  "cancer": "KIRP",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 276,
+  "n_all3": 262,
+  "coverage": 0.949,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 262
+  },
+  "n_final": 262,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kirp_DNMT3A_TET2",
+  "cancer": "KIRP",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 276,
+  "n_all3": 262,
+  "coverage": 0.949,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 253,
+   "mut": 9
+  },
+  "n_final": 253,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kirp_SDHx_FH",
+  "cancer": "KIRP",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 276,
+  "n_all3": 262,
+  "coverage": 0.949,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 259,
+   "mut": 3
+  },
+  "n_final": 259,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lgg_IDH12_hotspot",
+  "cancer": "LGG",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 513,
+  "n_all3": 509,
+  "coverage": 0.992,
+  "tier": "A",
+  "classes_all3": {
+   "mut": 410,
+   "wt": 99
+  },
+  "n_final": 509,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "m_lgg_idh"
+   ],
+   "classes": {
+    "wt": 3
+   },
+   "n": 3,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "lgg_DNMT3A_TET2",
+  "cancer": "LGG",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 513,
+  "n_all3": 509,
+  "coverage": 0.992,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 493,
+   "mut": 16
+  },
+  "n_final": 493,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lgg_SDHx_FH",
+  "cancer": "LGG",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 513,
+  "n_all3": 509,
+  "coverage": 0.992,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 505,
+   "mut": 4
+  },
+  "n_final": 505,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lihc_IDH12_hotspot",
+  "cancer": "LIHC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 366,
+  "n_all3": 357,
+  "coverage": 0.975,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 351,
+   "mut": 6
+  },
+  "n_final": 351,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lihc_DNMT3A_TET2",
+  "cancer": "LIHC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 366,
+  "n_all3": 357,
+  "coverage": 0.975,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 350,
+   "mut": 7
+  },
+  "n_final": 350,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lihc_SDHx_FH",
+  "cancer": "LIHC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 366,
+  "n_all3": 357,
+  "coverage": 0.975,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 351,
+   "mut": 6
+  },
+  "n_final": 351,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "luad_IDH12_hotspot",
+  "cancer": "LUAD",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 514,
+  "n_all3": 451,
+  "coverage": 0.877,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 449,
+   "mut": 2
+  },
+  "n_final": 449,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "luad_DNMT3A_TET2",
+  "cancer": "LUAD",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 514,
+  "n_all3": 451,
+  "coverage": 0.877,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 423,
+   "mut": 28
+  },
+  "n_final": 451,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "luad_SDHx_FH",
+  "cancer": "LUAD",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 514,
+  "n_all3": 451,
+  "coverage": 0.877,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 433,
+   "mut": 18
+  },
+  "n_final": 433,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lusc_IDH12_hotspot",
+  "cancer": "LUSC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 484,
+  "n_all3": 354,
+  "coverage": 0.731,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 354
+  },
+  "n_final": 354,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lusc_DNMT3A_TET2",
+  "cancer": "LUSC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 484,
+  "n_all3": 354,
+  "coverage": 0.731,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 334,
+   "mut": 20
+  },
+  "n_final": 334,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "lusc_SDHx_FH",
+  "cancer": "LUSC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 484,
+  "n_all3": 354,
+  "coverage": 0.731,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 342,
+   "mut": 12
+  },
+  "n_final": 342,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "paad_IDH12_hotspot",
+  "cancer": "PAAD",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 178,
+  "n_all3": 172,
+  "coverage": 0.966,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 172
+  },
+  "n_final": 172,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "paad_DNMT3A_TET2",
+  "cancer": "PAAD",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 178,
+  "n_all3": 172,
+  "coverage": 0.966,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 168,
+   "mut": 4
+  },
+  "n_final": 168,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "paad_SDHx_FH",
+  "cancer": "PAAD",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 178,
+  "n_all3": 172,
+  "coverage": 0.966,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 170,
+   "mut": 2
+  },
+  "n_final": 170,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "pcpg_IDH12_hotspot",
+  "cancer": "PCPG",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 178,
+  "n_all3": 178,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 177,
+   "mut": 1
+  },
+  "n_final": 177,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "pcpg_DNMT3A_TET2",
+  "cancer": "PCPG",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 178,
+  "n_all3": 178,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 177,
+   "mut": 1
+  },
+  "n_final": 177,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "pcpg_SDHx_FH",
+  "cancer": "PCPG",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 178,
+  "n_all3": 178,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 177,
+   "mut": 1
+  },
+  "n_final": 177,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "prad_IDH12_hotspot",
+  "cancer": "PRAD",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 485,
+   "mut": 4
+  },
+  "n_final": 485,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "prad_DNMT3A_TET2",
+  "cancer": "PRAD",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 486,
+   "mut": 3
+  },
+  "n_final": 486,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "prad_SDHx_FH",
+  "cancer": "PRAD",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 483,
+   "mut": 6
+  },
+  "n_final": 483,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "sarc_IDH12_hotspot",
+  "cancer": "SARC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 255,
+  "n_all3": 252,
+  "coverage": 0.988,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 251,
+   "mut": 1
+  },
+  "n_final": 251,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "sarc_DNMT3A_TET2",
+  "cancer": "SARC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 255,
+  "n_all3": 252,
+  "coverage": 0.988,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 243,
+   "mut": 9
+  },
+  "n_final": 243,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "sarc_SDHx_FH",
+  "cancer": "SARC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 255,
+  "n_all3": 252,
+  "coverage": 0.988,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 250,
+   "mut": 2
+  },
+  "n_final": 250,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "stad_IDH12_hotspot",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 436,
+  "n_all3": 366,
+  "coverage": 0.839,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 366
+  },
+  "n_final": 366,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "stad_DNMT3A_TET2",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 436,
+  "n_all3": 366,
+  "coverage": 0.839,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 346,
+   "mut": 20
+  },
+  "n_final": 346,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "stad_SDHx_FH",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 436,
+  "n_all3": 366,
+  "coverage": 0.839,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 351,
+   "mut": 15
+  },
+  "n_final": 351,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "thca_IDH12_hotspot",
+  "cancer": "THCA",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 489,
+  "n_all3": 486,
+  "coverage": 0.994,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 486
+  },
+  "n_final": 486,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "thca_DNMT3A_TET2",
+  "cancer": "THCA",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 489,
+  "n_all3": 486,
+  "coverage": 0.994,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 480,
+   "mut": 6
+  },
+  "n_final": 480,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "thca_SDHx_FH",
+  "cancer": "THCA",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 489,
+  "n_all3": 486,
+  "coverage": 0.994,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 485,
+   "mut": 1
+  },
+  "n_final": 485,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "ucec_IDH12_hotspot",
+  "cancer": "UCEC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 517,
+  "n_all3": 404,
+  "coverage": 0.781,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 404
+  },
+  "n_final": 404,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "ucec_DNMT3A_TET2",
+  "cancer": "UCEC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 517,
+  "n_all3": 404,
+  "coverage": 0.781,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 355,
+   "mut": 49
+  },
+  "n_final": 404,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "ucec"
+   ],
+   "classes": {
+    "wt": 6
+   },
+   "n": 6,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "ucec_SDHx_FH",
+  "cancer": "UCEC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 517,
+  "n_all3": 404,
+  "coverage": 0.781,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 373,
+   "mut": 31
+  },
+  "n_final": 404,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "ucec"
+   ],
+   "classes": {
+    "wt": 6
+   },
+   "n": 6,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "chol_IDH12_hotspot",
+  "cancer": "CHOL",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 36,
+  "n_all3": 36,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 29,
+   "mut": 7
+  },
+  "n_final": 29,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "chol_DNMT3A_TET2",
+  "cancer": "CHOL",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 36,
+  "n_all3": 36,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 36
+  },
+  "n_final": 36,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "chol_SDHx_FH",
+  "cancer": "CHOL",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 36,
+  "n_all3": 36,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 36
+  },
+  "n_final": 36,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "skcm_IDH12_hotspot",
+  "cancer": "SKCM",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 77,
+  "n_all3": 71,
+  "coverage": 0.922,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 67,
+   "mut": 4
+  },
+  "n_final": 67,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "skcm_DNMT3A_TET2",
+  "cancer": "SKCM",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 77,
+  "n_all3": 71,
+  "coverage": 0.922,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 63,
+   "mut": 8
+  },
+  "n_final": 63,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "skcm_SDHx_FH",
+  "cancer": "SKCM",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 77,
+  "n_all3": 71,
+  "coverage": 0.922,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 66,
+   "mut": 5
+  },
+  "n_final": 66,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "acc_IDH12_hotspot",
+  "cancer": "ACC",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 79,
+  "n_all3": 78,
+  "coverage": 0.987,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 78
+  },
+  "n_final": 78,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "acc_DNMT3A_TET2",
+  "cancer": "ACC",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 79,
+  "n_all3": 78,
+  "coverage": 0.987,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 77,
+   "mut": 1
+  },
+  "n_final": 77,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "acc_SDHx_FH",
+  "cancer": "ACC",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 79,
+  "n_all3": 78,
+  "coverage": 0.987,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 76,
+   "mut": 2
+  },
+  "n_final": 76,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "uvm_IDH12_hotspot",
+  "cancer": "UVM",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 80,
+  "n_all3": 80,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 80
+  },
+  "n_final": 80,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "uvm_DNMT3A_TET2",
+  "cancer": "UVM",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 80,
+  "n_all3": 80,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 80
+  },
+  "n_final": 80,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "uvm_SDHx_FH",
+  "cancer": "UVM",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 80,
+  "n_all3": 80,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 80
+  },
+  "n_final": 80,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "meso_IDH12_hotspot",
+  "cancer": "MESO",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 86,
+  "n_all3": 86,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 86
+  },
+  "n_final": 86,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "meso_DNMT3A_TET2",
+  "cancer": "MESO",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 86,
+  "n_all3": 86,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 84,
+   "mut": 2
+  },
+  "n_final": 84,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "meso_SDHx_FH",
+  "cancer": "MESO",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 86,
+  "n_all3": 86,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 85,
+   "mut": 1
+  },
+  "n_final": 85,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "tgct_IDH12_hotspot",
+  "cancer": "TGCT",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 133,
+  "n_all3": 133,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 133
+  },
+  "n_final": 133,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "tgct_DNMT3A_TET2",
+  "cancer": "TGCT",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 133,
+  "n_all3": 133,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 133
+  },
+  "n_final": 133,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "tgct_SDHx_FH",
+  "cancer": "TGCT",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 133,
+  "n_all3": 133,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 132,
+   "mut": 1
+  },
+  "n_final": 132,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "thym_IDH12_hotspot",
+  "cancer": "THYM",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 123,
+  "n_all3": 119,
+  "coverage": 0.967,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 118,
+   "mut": 1
+  },
+  "n_final": 118,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "thym_DNMT3A_TET2",
+  "cancer": "THYM",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 123,
+  "n_all3": 119,
+  "coverage": 0.967,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 118,
+   "mut": 1
+  },
+  "n_final": 118,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "thym_SDHx_FH",
+  "cancer": "THYM",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 123,
+  "n_all3": 119,
+  "coverage": 0.967,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 117,
+   "mut": 2
+  },
+  "n_final": 117,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "ucs_IDH12_hotspot",
+  "cancer": "UCS",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 57,
+  "n_all3": 56,
+  "coverage": 0.982,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 56
+  },
+  "n_final": 56,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "ucs_DNMT3A_TET2",
+  "cancer": "UCS",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 57,
+  "n_all3": 56,
+  "coverage": 0.982,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 55,
+   "mut": 1
+  },
+  "n_final": 55,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "ucs_SDHx_FH",
+  "cancer": "UCS",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 57,
+  "n_all3": 56,
+  "coverage": 0.982,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 55,
+   "mut": 1
+  },
+  "n_final": 55,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kich_IDH12_hotspot",
+  "cancer": "KICH",
+  "class_by_rule": "epigenetic (rule 1, IDH)",
+  "note": "IDH1 R132 or IDH2 R140/R172 vs rest of sequenced",
+  "labelled": 65,
+  "n_all3": 65,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 65
+  },
+  "n_final": 65,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kich_DNMT3A_TET2",
+  "cancer": "KICH",
+  "class_by_rule": "epigenetic (marked, as amendment 1 for LAML)",
+  "note": "any non-silent DNMT3A or TET2",
+  "labelled": 65,
+  "n_all3": 65,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 64,
+   "mut": 1
+  },
+  "n_final": 64,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "kich_SDHx_FH",
+  "cancer": "KICH",
+  "class_by_rule": "epigenetic (marked, hypermethylator)",
+  "note": "somatic only",
+  "labelled": 65,
+  "n_all3": 65,
+  "coverage": 1.0,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 63,
+   "mut": 2
+  },
+  "n_final": 63,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "hnsc_NSD1_full",
+  "cancer": "HNSC",
+  "class_by_rule": "epigenetic (marked, lead decision 9.9)",
+  "note": "as r_hnsc_nsd1 in v217",
+  "labelled": 515,
+  "n_all3": 503,
+  "coverage": 0.977,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 444,
+   "mut": 59
+  },
+  "n_final": 503,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "m_hnsc_meth"
+   ],
+   "classes": {
+    "wt": 196,
+    "mut": 32
+   },
+   "n": 228,
+   "size_ok": true
+  }
+ },
+ {
+  "task": "kirc_SETD2",
+  "cancer": "KIRC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 402,
+  "n_all3": 276,
+  "coverage": 0.687,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 236,
+   "mut": 40
+  },
+  "n_final": 276,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "kirc_BAP1",
+  "cancer": "KIRC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 402,
+  "n_all3": 276,
+  "coverage": 0.687,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 251,
+   "mut": 25
+  },
+  "n_final": 276,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "kirc_PBRM1",
+  "cancer": "KIRC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 402,
+  "n_all3": 276,
+  "coverage": 0.687,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 168,
+   "mut": 108
+  },
+  "n_final": 276,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "ucec_ARID1A",
+  "cancer": "UCEC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 517,
+  "n_all3": 404,
+  "coverage": 0.781,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 230,
+   "mut": 174
+  },
+  "n_final": 404,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "ucec"
+   ],
+   "classes": {
+    "wt": 4,
+    "mut": 2
+   },
+   "n": 6,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "stad_ARID1A",
+  "cancer": "STAD",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 436,
+  "n_all3": 366,
+  "coverage": 0.839,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 275,
+   "mut": 91
+  },
+  "n_final": 366,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "stad"
+   ],
+   "classes": {
+    "wt": 22,
+    "mut": 8
+   },
+   "n": 30,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "blca_KMT2D",
+  "cancer": "BLCA",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 410,
+  "n_all3": 403,
+  "coverage": 0.983,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 289,
+   "mut": 114
+  },
+  "n_final": 403,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "blca_ARID1A",
+  "cancer": "BLCA",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 410,
+  "n_all3": 403,
+  "coverage": 0.983,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 299,
+   "mut": 104
+  },
+  "n_final": 403,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "hnsc_KMT2D",
+  "cancer": "HNSC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 515,
+  "n_all3": 503,
+  "coverage": 0.977,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 428,
+   "mut": 75
+  },
+  "n_final": 503,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "lusc_KMT2D",
+  "cancer": "LUSC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 484,
+  "n_all3": 354,
+  "coverage": 0.731,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 277,
+   "mut": 77
+  },
+  "n_final": 354,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "blca_KMT2C",
+  "cancer": "BLCA",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 410,
+  "n_all3": 403,
+  "coverage": 0.983,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 322,
+   "mut": 81
+  },
+  "n_final": 403,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "ucec_KMT2D",
+  "cancer": "UCEC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 517,
+  "n_all3": 404,
+  "coverage": 0.781,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 286,
+   "mut": 118
+  },
+  "n_final": 404,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "ucec"
+   ],
+   "classes": {
+    "wt": 6
+   },
+   "n": 6,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "luad_KMT2C",
+  "cancer": "LUAD",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 514,
+  "n_all3": 451,
+  "coverage": 0.877,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 393,
+   "mut": 58
+  },
+  "n_final": 451,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "prad_KMT2C",
+  "cancer": "PRAD",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 494,
+  "n_all3": 489,
+  "coverage": 0.99,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 464,
+   "mut": 25
+  },
+  "n_final": 489,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "lihc_ARID1A",
+  "cancer": "LIHC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 366,
+  "n_all3": 357,
+  "coverage": 0.975,
+  "tier": "A",
+  "classes_all3": {
+   "wt": 328,
+   "mut": 29
+  },
+  "n_final": 357,
+  "k_final": 2,
+  "size_ok": true
+ },
+ {
+  "task": "ucec_EZH2",
+  "cancer": "UCEC",
+  "class_by_rule": "not epigenetic by rule 1 (chromatin, rule 4 point mutation)",
+  "note": "any non-silent",
+  "labelled": 517,
+  "n_all3": 404,
+  "coverage": 0.781,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 368,
+   "mut": 36
+  },
+  "n_final": 404,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "ucec"
+   ],
+   "classes": {
+    "wt": 6
+   },
+   "n": 6,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "coadread_BRAF_V600E",
+  "cancer": "COAD+READ",
+  "class_by_rule": "outside (rule 4 names BRAF V600E)",
+  "note": "CIMP-linked",
+  "labelled": 530,
+  "n_all3": 366,
+  "coverage": 0.691,
+  "tier": "B",
+  "classes_all3": {
+   "wt": 330,
+   "mut": 36
+  },
+  "n_final": 366,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "coadread"
+   ],
+   "classes": {
+    "wt": 21,
+    "mut": 1
+   },
+   "n": 22,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "hnsc_HPV",
+  "cancer": "HNSC",
+  "class_by_rule": "outside (rule 4: viral other than EBV)",
+  "note": "PanCan SUBTYPE HNSC_HPV+ vs HNSC_HPV-",
+  "labelled": 487,
+  "n_all3": 484,
+  "coverage": 0.994,
+  "tier": "A",
+  "classes_all3": {
+   "HNSC_HPV-": 413,
+   "HNSC_HPV+": 71
+  },
+  "n_final": 484,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "hnsc"
+   ],
+   "classes": {
+    "HNSC_HPV-": 177,
+    "HNSC_HPV+": 34
+   },
+   "n": 211,
+   "size_ok": true
+  }
+ },
+ {
+  "task": "ucec_MSI_MANTIS",
+  "cancer": "UCEC",
+  "class_by_rule": "epigenetic (rule 1, MSI)",
+  "note": "MANTIS > 0.4",
+  "labelled": 526,
+  "n_all3": 413,
+  "coverage": 0.785,
+  "tier": "B",
+  "classes_all3": {
+   "MSS": 283,
+   "MSI-H": 130
+  },
+  "n_final": 413,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "r_ucec_meth",
+    "ucec"
+   ],
+   "classes": {
+    "MSI-H": 3,
+    "MSS": 3
+   },
+   "n": 6,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "ucec_MSIH_MLH1mut",
+  "cancer": "UCEC",
+  "class_by_rule": "epigenetic (MSI split)",
+  "note": "within MSI-H: MLH1 non-silent vs none",
+  "labelled": 161,
+  "n_all3": 123,
+  "coverage": 0.764,
+  "tier": "B",
+  "classes_all3": {
+   "MLH1wt": 107,
+   "MLH1mut": 16
+  },
+  "n_final": 107,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "ucec_MSIH_MMRmut",
+  "cancer": "UCEC",
+  "class_by_rule": "epigenetic (MSI split)",
+  "note": "within MSI-H: any MMR gene non-silent vs none",
+  "labelled": 161,
+  "n_all3": 123,
+  "coverage": 0.764,
+  "tier": "B",
+  "classes_all3": {
+   "MMRwt": 73,
+   "MMRmut": 50
+  },
+  "n_final": 123,
+  "k_final": 2,
+  "size_ok": false,
+  "fresh_patients": {
+   "excluded_sets": [
+    "ucec"
+   ],
+   "classes": {
+    "MMRwt": 1
+   },
+   "n": 1,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "stad_MSI_MANTIS",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (rule 1, MSI)",
+  "note": "MANTIS > 0.4",
+  "labelled": 437,
+  "n_all3": 367,
+  "coverage": 0.84,
+  "tier": "B",
+  "classes_all3": {
+   "MSS": 303,
+   "MSI-H": 64
+  },
+  "n_final": 367,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "stad"
+   ],
+   "classes": {
+    "MSS": 26,
+    "MSI-H": 5
+   },
+   "n": 31,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "stad_MSIH_MLH1mut",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (MSI split)",
+  "note": "within MSI-H: MLH1 non-silent vs none",
+  "labelled": 83,
+  "n_all3": 64,
+  "coverage": 0.771,
+  "tier": "B",
+  "classes_all3": {
+   "MLH1wt": 55,
+   "MLH1mut": 9
+  },
+  "n_final": 55,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "stad_MSIH_MMRmut",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (MSI split)",
+  "note": "within MSI-H: any MMR gene non-silent vs none",
+  "labelled": 83,
+  "n_all3": 64,
+  "coverage": 0.771,
+  "tier": "B",
+  "classes_all3": {
+   "MMRwt": 42,
+   "MMRmut": 22
+  },
+  "n_final": 42,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "coadread_MSI_MANTIS",
+  "cancer": "COAD+READ",
+  "class_by_rule": "epigenetic (rule 1, MSI)",
+  "note": "MANTIS > 0.4",
+  "labelled": 553,
+  "n_all3": 370,
+  "coverage": 0.669,
+  "tier": "B",
+  "classes_all3": {
+   "MSS": 307,
+   "MSI-H": 63
+  },
+  "n_final": 370,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "coadread"
+   ],
+   "classes": {
+    "MSS": 21,
+    "MSI-H": 7
+   },
+   "n": 28,
+   "size_ok": false
+  }
+ },
+ {
+  "task": "coadread_MSIH_MLH1mut",
+  "cancer": "COAD+READ",
+  "class_by_rule": "epigenetic (MSI split)",
+  "note": "within MSI-H: MLH1 non-silent vs none",
+  "labelled": 85,
+  "n_all3": 62,
+  "coverage": 0.729,
+  "tier": "B",
+  "classes_all3": {
+   "MLH1wt": 50,
+   "MLH1mut": 12
+  },
+  "n_final": 50,
+  "k_final": 1,
+  "size_ok": false
+ },
+ {
+  "task": "coadread_MSIH_MMRmut",
+  "cancer": "COAD+READ",
+  "class_by_rule": "epigenetic (MSI split)",
+  "note": "within MSI-H: any MMR gene non-silent vs none",
+  "labelled": 85,
+  "n_all3": 62,
+  "coverage": 0.729,
+  "tier": "B",
+  "classes_all3": {
+   "MMRwt": 36,
+   "MMRmut": 26
+  },
+  "n_final": 62,
+  "k_final": 2,
+  "size_ok": false
+ },
+ {
+  "task": "stad_EBV",
+  "cancer": "STAD",
+  "class_by_rule": "epigenetic (rule 1, EBV)",
+  "note": "PanCan SUBTYPE STAD_EBV vs rest",
+  "labelled": 383,
+  "n_all3": 343,
+  "coverage": 0.896,
+  "tier": "B",
+  "classes_all3": {
+   "other": 314,
+   "EBV": 29
+  },
+  "n_final": 343,
+  "k_final": 2,
+  "size_ok": true,
+  "fresh_patients": {
+   "excluded_sets": [
+    "stad"
+   ],
+   "classes": {
+    "other": 7
+   },
+   "n": 7,
+   "size_ok": false
+  }
+ }
+]

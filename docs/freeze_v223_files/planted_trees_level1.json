@@ -1,0 +1,11 @@
+{
+ "level": 0.3,
+ "planted": 0.3,
+ "estimated": 0.5543462054735178,
+ "sum_T": 6.598221588724935,
+ "sum_U": 3.657699100583114,
+ "abs_error": 0.2543462054735178,
+ "rel_error": 0.8478206849117259,
+ "n_labels": 60,
+ "learner": "xgboost hist depth3 120 trees"
+}

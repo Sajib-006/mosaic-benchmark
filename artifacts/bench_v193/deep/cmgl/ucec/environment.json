@@ -1,0 +1,11 @@
+{
+  "host": "fal008",
+  "n_cpu": 64,
+  "python": "3.12.1",
+  "torch": "2.5.1+cu121",
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "gpu": "NVIDIA A30",
+  "cuda_visible": "0",
+  "note": "shared server; timings are bookkeeping only"
+}

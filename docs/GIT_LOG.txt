@@ -1,0 +1,255 @@
+4b68b4a  2026-12-24T03:19:18-05:00  v228 result: readable frontier, pair B tie at 4,000 patients; all gates pass; figures and ledger rows E108, E109
+053d0b4  2026-12-24T02:14:54-05:00  v228 GPU queue check block for the resubmit
+f53317b  2026-12-22T00:21:48-05:00  v228 GPU queue check block
+d8fe09f  2026-12-22T00:21:16-05:00  v228 plan, LE-centring check, 42 fresh planted labels, fit and score code, tests, Freeze 1; ledger row E107
+0f2b29c  2026-12-20T15:08:54-05:00  v227 pilot result: KILL (K1 and K2 fire, K3, K4, K5 do not); figures, status, ledger rows E89 to E92, E98, E106
+aa0b0b1  2026-12-16T22:05:49-05:00  v227 A1 (K6 fix), fit and score scripts, A30 timing, Freeze 1 (pilot); ledger rows E88, E103 to E105
+ae91cb5  2026-12-15T16:31:27-05:00  v227 step 0: files and hashes, 5,576 patients, 17 labels and 114 cells (K0 clear), caches, folds, planted labels, timing probe, K6 fires for TCGA planted labels; ledger rows E87, E100 to E102
+876b056  2026-12-13T10:14:11-05:00  v227 pre-registration: readability frontier
+1441b78  2026-12-13T09:48:38-05:00  v226 audit: late_stack under shuffled labels, effect on earlier claims, K2 oracle check; ledger rows E81 to E85. Diagnostic only, v225 verdict unchanged
+76d08a5  2026-12-08T14:59:42-05:00  v225 pilot result: KILL (K1, K2 and K4 fire, K0 does not); figures, status, ledger rows E74 to E76
+a5ed66c  2026-12-03T21:46:52-05:00  v225 Freeze 1 (pilot): code, data and task hashes, rules fixed before any pilot statistic; code and unit tests
+e090929  2026-12-02T23:27:20-05:00  v225 step 0: BCM pan-cancer release, label counts, task list (48 tasks, 10 cohorts), plex table; ledger rows E71 to E80
+a3d2b53  2026-12-02T22:58:40-05:00  v225 pre-registration: protein layer test
+e73e447  2026-12-02T22:14:21-05:00  v222 ledger rows E46 to E50, E59 to E61 and status: all four standard analyses scored
+275118d  2026-12-02T22:13:53-05:00  v222 result analysis 3: runtime and memory on exclusive nodes; MOGONET rerun, DIABLO timed on ucec only
+7dcd8f3  2026-12-02T05:12:40-05:00  story lock v224 after confirmed outside equivalence and v223 kill
+5968783  2026-12-02T04:44:14-05:00  v222 results: learning curves (not settled), missing omics (P2 passed, all-patient training does not help), DIABLO (adds nothing); crash fixes for DIABLO and launcher; figures
+8bd273b  2026-12-01T16:16:11-05:00  v222 result analysis 4: intervals with four decimals
+4ae8fc5  2026-12-01T16:16:07-05:00  v223: post-freeze crash fix of the boosted-tree check (observed rows only) and figure script
+2556c5d  2026-12-01T16:15:48-05:00  v222 result analysis 4: outside-TCGA equivalence test scored once, EQUIVALENT (ratio 1.0114, 90 percent interval 1.0003 to 1.0225, TOST p 0.0002, 30 tasks, 7 cohorts); figure, status, ledger E56 to E58
+68e9ee0  2026-12-01T16:15:44-05:00  v223 pilot result: KILL (K1 and K2 fire), figures, status, ledger
+a532950  2026-11-25T14:02:00-05:00  v223 Freeze 2: cell line array hashes on ARC and Deepmed2 (before any cell line fit)
+8aa2dad  2026-11-25T12:58:09-05:00  v223 Freeze 1: pilot design, kill rules, planted check and sparse findings, tumor array hashes, code hashes
+9f4e947  2026-11-25T12:38:21-05:00  v222 outside freeze: task list, label and harmonised-file hashes, repro check (5 ENET misses accepted as v220 A8), ARC rebuild of the 30 TCGA sets checked by hash; ledger E53 to E55
+a28f714  2026-11-24T15:15:12-05:00  v223 plan: Amendment A2 (before any score), pilot goes ahead, cell-line H2 deferred; step 0 notes on the array copy
+65550ac  2026-11-24T15:13:41-05:00  v223 plan: Amendment A1 (before any score), second mRNA measurement in cell lines is the Sanger array
+17ae3db  2026-11-24T15:07:44-05:00  v223 step 0: data inventory, sha256 list, overlaps and label counts; stop rule S0a met (137 lines); pilot code and unit tests
+5337e36  2026-11-24T01:19:47-05:00  v222 freeze (analyses 1, 2, 3, 5): code, task lists, hashes, WARN_enet rule change; smoke passed on f_paad_grade and r_stad_lauren; 2b builds (10 tasks)
+042c5ac  2026-11-23T20:00:28-05:00  v223 hypothesis plan: mediation and exceptions across TCGA, CPTAC, DepMap
+891e107  2026-11-23T19:37:04-05:00  v222 analysis 4: download, ARC job scripts, freeze, figure and smoke scripts; 30 TCGA sets built and checked (reproduction of prad and hnsc passed)
+b7400a6  2026-11-22T15:40:19-05:00  v222 analysis 4: TCGA and outside label build by the frozen count rules, task list 30 tasks in 7 cohorts (counts only, no fit, no prediction), code for build, harmonise, fit, score; ledger E51, E52
+0200494  2026-11-22T15:18:21-05:00  v222 pre-registration: learning curves, missing-omic, runtime, wider outside-TCGA equivalence test
+398c60f  2026-11-21T17:28:51-05:00  story lock after v221: claims, evidence, figures, writing plan
+6995395  2026-11-21T17:23:10-05:00  v221 result: A4b stopped by K1 (HNSC epigenetic pool 205 < 300) before any freeze or row fit; 12 driver tasks passed the gates; status, ledger E42-E44
+3aeec06  2026-11-19T19:18:09-05:00  v221 code (C1): rank-shift plant, gates G1 to G5 under A1, scoring, slurm, sb_ loader branch, unit tests (16 pass); hashes in docs/FREEZE_v221.md
+2a5183e  2026-11-19T19:18:09-05:00  v221 A4b Amendment A1 (A1.1 to A1.6): frozen zeros, min and max; G2 descriptive only; G3 task-level gate with null limits from 50 random-class twins; null and control rules
+6e77f7a  2026-11-18T01:39:19-05:00  v220 result: outside-cohort transfer scored once, not shown outside TCGA (p 0.44); figure, status, ledger E38-E40
+1522c95  2026-11-18T00:38:25-05:00  v221 A4b pre-registration draft (clean plant, leak gates), not frozen
+58ebd5d  2026-11-18T00:30:18-05:00  v219 result: NSD1 check (miss), A4 spike-in scored once (fail, planting artifact), figures, ledger E30 E33
+80d2938  2026-11-18T00:28:32-05:00  v220 freeze hash recorded, ledger E37
+b81e4bd  2026-11-18T00:28:32-05:00  v220 freeze
+9da9d8c  2026-11-14T22:35:08-05:00  ledger: v220 E34-E36, E41 (file also holds pending v219 rows)
+83d72c2  2026-11-14T22:34:29-05:00  v220 harmonisation, reproduction results, status, amendments before freeze
+91e014a  2026-11-14T22:29:46-05:00  v219 status: ARC key refused, scoring script for Part 1
+953025e  2026-11-14T15:25:05-05:00  v219 status: A4 jobs submitted
+02262e1  2026-11-14T15:24:09-05:00  v219 A4 freeze: plant file, rules and hashes fixed before any A4 row is fit
+fb417f4  2026-11-14T14:58:18-05:00  v219 status, gpu queue check, ledger E28 E29
+953247f  2026-11-14T14:56:02-05:00  v219 fix: set mRNA columns are HGNC symbols (positions and promoter map keyed by symbol); NSD1 counts
+8160614  2026-11-14T12:35:15-05:00  v220 label-only build (counts, hashes, ledger E34) and code for downloads, harmonisation, fits, scoring
+78ece9c  2026-11-14T12:06:24-05:00  v220 pre-registration: outside-cohort transfer, tasks and bar fixed before any outside label is compared with any prediction
+318aba7  2026-11-14T11:54:21-05:00  v219 code: in-job spike-in planting, calibration, scoring, NSD1 build script, unit tests
+88fc035  2026-11-14T11:44:34-05:00  v219 pre-registration: non-circular epigenetic check not testable (1 task), NSD1 descriptive, A4 spike-in plan
+c91cd2b  2026-11-14T11:19:36-05:00  v217 status: A4 not started, reasons
+6463516  2026-11-14T11:19:07-05:00  v217 result: expanded mechanism panel scored once, confirmed (p 0.00036); figure, share, ledger E24-E26
+e92392a  2026-11-12T14:56:59-05:00  v217 freeze hash recorded, ledger E22 E23
+457d569  2026-11-12T14:56:47-05:00  v217 freeze: expanded mechanism panel, class map and pass bar fixed before any new task is built
+2a60820  2026-11-12T14:52:58-05:00  v217 amendment 1: candidate list extended before any task is built, bars unchanged
+5df1452  2026-11-12T14:41:40-05:00  v217 label-only check: expanded panel is not testable under the prereg rules (18 tasks, epigenetic 3), nothing built or frozen
+ba4af6c  2026-11-12T14:19:21-05:00  v218 result: noise test and secondary metrics from stored predictions, ledger E19
+d5809d5  2026-11-12T14:16:33-05:00  v216 RESULT: fix B6 zero-index count
+b61fe0d  2026-11-12T14:16:21-05:00  v216 round 2 complete: B2 and B6 results, summary table, ledger E15 E18, figure script
+f2de52e  2026-11-12T14:15:08-05:00  v218 pre-registration: noise test and secondary metrics from stored predictions
+92e5a1a  2026-11-10T22:18:25-05:00  v216 round 2: B4 and B5 results, ledger E16 E17, fig script, status
+5fce825  2026-11-10T22:12:50-05:00  v216 B6 fix: match genes to mRNA columns by symbol (ids were symbols, only 7 genes matched); no rule changed
+d581ba9  2026-11-10T21:49:54-05:00  v216 status: B2 signature step done, B5 B4 B6 started
+9bf1a46  2026-11-10T12:31:18-05:00  v216 prereg addendum A2e: B4 and B6 details; scripts committed before any run
+083fed8  2026-11-10T12:26:27-05:00  v216 prereg addendum A2d: B5 stage column, call rule, empty levels; B5 script committed before any fit
+c468b7f  2026-11-10T12:23:54-05:00  v216 prereg addendum A2c: B2 BH scope, missing beta, null seed; B2 script committed before the signature step
+107cb51  2026-11-10T12:10:19-05:00  v216 prereg addendum A2b: binary tasks use the smaller class
+1014882  2026-11-10T12:09:58-05:00  v216 prereg addendum A2: details for B2, B4, B5, B6, bars unchanged
+9d632af  2026-11-10T12:05:04-05:00  v216 round 1: B1 and B3 results, figures, ledger E13 E14
+ca963a9  2026-11-06T15:02:27-05:00  v216 prereg addendum A1: B1a uses the confirmatory proteome, bar unchanged
+b4b5121  2026-11-06T12:12:38-05:00  v216 prereg: record prereg commit hash
+50cfe00  2026-11-06T12:12:23-05:00  v216 pre-registration: biology analyses B1 to B6, pass bars fixed before any new data is compared
+8ab4060  2026-11-06T11:17:19-05:00  ledger: restore v211 section lost when the v215 close-out copied over the file
+b17b8f3  2026-11-06T11:15:00-05:00  v215 result: final numbers, shuffled ahead on 5 of 7
+ff6bfdc  2026-11-06T11:13:13-05:00  v215 result: DoseSplit killed by frozen gate G1 (ahead on 2 of 7, 6 of 10 unreachable)
+b8ce746  2026-11-06T09:08:59-05:00  v215: faster DoseSplit (threaded search, quick gene lookup, portable paths)
+afdfff5  2026-11-05T23:08:34-05:00  v215 step 0: partial go (stop rule not met), dev tasks built, DoseSplit code and unit tests
+8a34942  2026-11-05T22:30:32-05:00  v215 freeze: DoseSplit plan, fresh 14-task panel table, reserves, pass and kill rules fixed before any task is built or run
+ff5412a  2026-11-05T22:11:17-05:00  v214 result: BRM killed by frozen rules (safety, sign test); mechanism class predicts winning family better than shuffled classes (p 0.027)
+179d649  2026-11-05T22:10:52-05:00  v214 scorer and builder committed before scoring (rules from 828bc81 unchanged)
+c9d870e  2026-11-05T19:42:52-05:00  v214 build: 15 panel tasks built, counts match the plan; kirp_type needed a sample-level fetch (build fix, no setting changed)
+828bc81  2026-11-05T18:47:29-05:00  v214 freeze: biology-routed model choice plan, 15-task panel, routing table and pass/kill rules fixed before any task is built or run
+4f86e8b  2026-11-05T18:24:55-05:00  F result: add pre-registered mRNA-only row (better on 5 of 11, mean about tie)
+984b77c  2026-11-05T15:00:53-05:00  F result v208: frozen ensemble P3-X fails K1, K2, K3 on 11 fresh cohorts
+a2f5bfd  2026-11-05T14:45:46-05:00  v208 crash fix in F scoring: non-finite MMDynamics probabilities in older caches get training class frequencies (addendum item 3 rule); no setting changed
+02c463b  2026-11-05T14:31:13-05:00  Record before F scoring: PaD and v211 screens killed, F scored once with frozen P3-X
+09b1409  2026-11-04T13:31:44-05:00  v208 crash fixes: numpy ints in cache json, NaN probabilities replaced by class frequencies, empty files removed; no setting changed
+d43ad8c  2026-11-02T00:45:39-05:00  FREEZE v208: combiner P3-X (10 experts, anchor LE) chosen by the pre-written rule; F keep rules fixed; no F output existed
+7f7cd88  2026-11-01T14:25:40-05:00  v208: expert_cache_v208 recomputes a part when its checkpoint file is corrupt (crash fix, no setting changed)
+bb435c6  2026-10-29T20:49:28-04:00  v208: combiners_v208 (P3-X, P6-X, P7-X, references, Stage 0 choice rule, F keep rules and statistics)
+b360246  2026-10-29T20:48:08-04:00  v208: expert_cache_v208 (10 experts, part checkpoints, merge mode, blind), fresh chain, fresh F builder with reproduction check, counts
+2c51d4b  2026-10-29T20:34:45-04:00  v208 plan: fresh hold-out benchmark F (task list, label rules, expanded library, combiner choice rule, keep rules) fixed before any F data or score exists
+19cb2b3  2026-10-29T20:22:04-04:00  v207: mRNA-only tuned logistic regression control on all 10 cohorts
+0255a57  2026-10-29T20:20:59-04:00  Sealed result for the frozen method P6: fails K1 and K2 (read once)
+7234fcc  2026-10-23T21:05:25-04:00  FREEZE v206: anchored shrunk stacking (P6), pass rules and sealed-set protocol fixed before any sealed set is touched
+9b36972  2026-10-23T21:02:26-04:00  v206: combiner panel P6 (post hoc), fair best-single reference incl. capped and bagged experts; inflation and diversity scripts
+e3695f6  2026-10-22T22:45:57-04:00  v206: retry wrapper that waits for 9 GB free on the card
+985469e  2026-10-22T22:45:30-04:00  v206: chunked TabPFN predictions (GPU memory), cache queue order brca_tcga 0-4, lgg, brca_tcga 5-9
+ed591ae  2026-10-22T22:09:45-04:00  v206: E2 combiner panel (LE-anchored shrunk stacking, bagged ensemble selection) and E3 X1 shrunken-centroid expert
+d83261e  2026-10-22T22:07:36-04:00  v206 E1: honest expert cache script, plan and GPU queue log
+99c9946  2026-10-22T14:55:05-04:00  v205: adaptive heterogeneous late fusion with five experts (LE, per-omic TabPFN, RBF-SVM, MMDynamics, CMGL); subset chosen by inner OOF macro-F1
+24aec09  2026-10-21T23:18:40-04:00  v204: adaptive heterogeneous late fusion (LE, per-omic TabPFN, RBF-SVM; simplex weights on inner OOF log-loss; late_equal fallback)
+ed89fe4  2026-10-21T16:05:58-04:00  v204: Correct & Smooth on a multi-omic patient graph over tuned late fusion (inductive and transductive)
+7f458cc  2026-10-21T10:41:08-04:00  v204: fixed equal-weight blends of saved predictions (late fusion / LR+TabPFN + deep models)
+82b2ba1  2026-10-20T20:54:39-04:00  v204: multiclass cooperative learning candidate (agreement penalty between omic logits, rho by inner CV)
+9dd5efa  2026-10-20T20:51:39-04:00  v204: oracle headroom audit; per-omic TabPFN late-fusion candidates
+694a85e  2026-10-20T15:01:40-04:00  v204: pilot harness for cross-field candidates (reproduces stored late_equal exactly) + macro-F1 plug-in decision rule
+a959473  2026-10-20T00:47:48-04:00  v203 v2: omics-derived synthetic tasks mixed into ICL meta-training (v1 overfit ~160 real tasks)
+3f2ded0  2026-10-19T22:53:21-04:00  v203: in-context learner meta-trained on real TCGA tasks; keep rule written before runs
+eaf6e46  2026-10-19T18:39:57-04:00  v202: gentle fine-tuning (LP-FT, encoder lr multiplier, L2-SP) and seed ensembles
+e1b31e4  2026-10-19T18:31:55-04:00  v201: shared label-budget helper; baselines at low labels; test-time missing-omic option (late fusion averages remaining omics; nets mask the omic, settings reused)
+945b150  2026-10-19T14:20:03-04:00  v200: all-feature pretraining/fine-tuning and inner 3-fold CV selection (v198/v199 nets saw only 19 of 49 PAM50 genes)
+724e572  2026-10-18T01:59:41-04:00  v199: fine-tuning grid chain
+35d55c6  2026-10-18T01:58:55-04:00  v199: pretraining schemes S3-S5, C1, label budgets and late-fusion baseline in the same script; decision rule written first
+c5dfc70  2026-10-18T01:10:18-04:00  v199: supervised multi-task pretraining on the real task bank (arm c), recon as helper loss
+d3e06f6  2026-10-18T01:09:36-04:00  v198 fix store loading; v199 task bank (176 real tasks, 19 non-target non-sealed cancers); pretraining review docs; brca_tcga rebuilt with full methylation
+576bc16  2026-10-17T22:44:46-04:00  v198: BRCA methylation rebuilt from the Xena PanCan 450K file (cBioPortal file truncated at source), with a KICH cross-source check; store-build fix; smoke-tested pretrain/finetune
+35fd830  2026-10-17T18:10:55-04:00  v198: pan-cancer pretraining (store build, masked AE, fine-tune vs scratch vs frozen; kill rule in docstring); brca_tcga rebuild after truncated BRCA methylation download
+291ac34  2026-10-17T03:04:18-04:00  v197: analysis script for the three pre-registered tests
+375e130  2026-10-17T03:03:50-04:00  v197: brca_tcga built (764 patients, 74 IHC conflicts of 687 checkable)
+1b761d2  2026-10-17T03:02:35-04:00  v197: predictions for the real label-noise test, written before the run; brca_tcga build script
+4fcb5e2  2026-10-16T14:44:12-04:00  v196: CoLate (tuned late fusion with cross-omic co-teaching weights) + shuffled-weight control; keep rule in docstring
+7ae0954  2026-10-16T12:54:09-04:00  v196: kill tests A (cross-omic co-teaching) and D (generative classifier), rules in the docstring
+f220caf  2026-10-16T00:51:39-04:00  v196: plan for novel models and the site-effect pilot (kill test written first)
+0f2a728  2026-10-15T18:01:37-04:00  v195: NAMO v2 backbone (no attention, late head, wider grid); decision rule written before runs
+d8b06cd  2026-10-14T16:58:21-04:00  v193: planted label-noise option in all runners (train labels flipped, test labels clean)
+a5830af  2026-10-14T01:22:02-04:00  NAMO model code and the feature plan (groups, controls, selection rule)
+f5dd262  2026-10-14T01:06:35-04:00  Protocol: what was changed from the official code of each deep baseline
+bae28b3  2026-10-14T01:06:08-04:00  v193: faster MOGONET grid (official widths per dataset, 300+700 epochs)
+1674f43  2026-10-14T00:47:12-04:00  v193: TabPFN-Wide uses the wide-v2-5k weights
+3194ac6  2026-10-14T00:40:18-04:00  v193: wrappers for MMDynamics, MOGONET, CMGL and TabPFN-Wide on the shared folds
+44afa09  2026-10-14T00:29:41-04:00  v193: per-method timing and environment record; consistency and runtime protocol
+7ef81cb  2026-10-14T00:29:00-04:00  v193: XGBoost can run on GPU (same settings and tuning budget)
+f198a11  2026-10-13T23:11:39-04:00  v193 step 1: shared folds and tuned simple baselines
+5d75eac  2026-10-13T23:05:18-04:00  Plan v193: noise-aware multi-omics method, baselines, label-noise tests and pass rule
+385f9f8  2026-10-13T23:00:53-04:00  Deep dive into about 50 multi-omics methods: implementation details, ablations, protocol issues, gaps
+a8b812f  2026-10-13T16:50:33-04:00  Survey of deep-learning multi-omics classifiers and gaps not found in search
+717bdf1  2026-10-13T16:49:12-04:00  v192: build script for the 7 TCGA benchmark sets
+db99bc0  2026-10-13T16:44:56-04:00  Plan v192: benchmark setup matching the field, with sealed datasets
+bd742c5  2026-10-13T16:30:46-04:00  Literature table: datasets, splits and results of 11 recent multi-omics integration papers
+699cbf6  2026-10-13T16:20:59-04:00  v191: combining a few labels with ProtLift-Q does not help; supervised needs over 80 labels to match zero-shot
+1f8ee74  2026-10-11T16:49:42-04:00  Plan and scripts v191: label-efficiency headroom in the protein-only setting, before running
+6c32019  2026-10-11T14:58:25-04:00  v190: gene trust from other cancers does not improve ProtLift-Q
+945451d  2026-10-10T22:55:26-04:00  v190: gene trust from other cancers, development run and summary, before running
+cc404ed  2026-10-10T22:54:40-04:00  Plan v190: gene trust learned from other cancers, written before running
+d27f41c  2026-10-09T21:03:45-04:00  v189: quantile matching improves ProtLift on development; on fresh cohorts +0.012 over ProtLift, primary rule borderline
+23d3acb  2026-10-09T20:38:02-04:00  v189: fresh evaluation script for the frozen ProtLift-Q, before running
+83062f6  2026-10-09T20:37:38-04:00  v189: development result and freeze of ProtLift-Q before the fresh evaluation
+689497b  2026-10-09T01:58:49-04:00  v189: ProtLift variants, development run and selection script, before running
+9ce6b15  2026-10-09T01:57:59-04:00  Plan v189: improving ProtLift on development data only, with a selection rule and one fresh evaluation
+73e9a55  2026-10-09T01:32:00-04:00  v188: three more fresh cohorts; ProtLift +0.029 pooled, primary rule just missed
+a573920  2026-10-09T00:53:47-04:00  v188: read gene symbols from the first column of the protein files (crash before any score)
+e1a9e3b  2026-10-09T00:52:48-04:00  v188: label fetch and fresh-cohort test script, before running
+c3d8486  2026-10-09T00:46:07-04:00  Plan v188: three more fresh cohorts for ProtLift, written before opening labels
+dbc697d  2026-10-08T23:55:21-04:00  v187: kidney fresh test; ProtLift is positive on 3 of 4 labels but the pre-set rule is not met
+088e06f  2026-10-08T23:34:54-04:00  v187: use shared genes for the ComBat steps (crash before any score was produced)
+9aa7087  2026-10-08T23:33:36-04:00  v187: kidney label fetch and fresh-cancer test script, before running
+470c807  2026-10-08T23:17:38-04:00  Plan v187: fresh-cancer test of ProtLift on kidney, written before opening kidney labels
+13e4055  2026-10-08T18:09:43-04:00  v186: gene selection adds little over the plain protein proxy
+436e24d  2026-10-08T10:16:16-04:00  v186: reliability-selected protein proxy and no-bridge selection comparators, before running
+612c0a4  2026-10-08T10:14:15-04:00  v181: a no-bridge proxy gets most of the gain; bridge claim withdrawn; plan v186
+8be3e1c  2026-10-08T01:16:35-04:00  v180 lung: the frozen bridge method fails the cross-cohort test; amendment frozen for fresh pairs
+1143827  2026-10-08T00:16:12-04:00  v180: lung cross-cohort bridge test script (frozen method), before running
+bccf056  2026-10-08T00:15:42-04:00  v181 summary script
+74ed288  2026-10-08T00:05:12-04:00  v181: comparators for the bridge method (no-bridge proxy, per-gene, nearest, neural translator, labelled bridge)
+4eeebe8  2026-10-08T00:00:18-04:00  Plan the next bridge experiments (v180 to v185), with pass rules
+ea20afa  2026-10-07T23:53:11-04:00  Freeze the bridge method and the cross-cohort test, before running it
+404644e  2026-10-07T23:52:22-04:00  v179: the bridge method beats the 130-protein bar in all 9 cancers (development run)
+3402b85  2026-10-05T13:56:25-04:00  v179: bridge method plan and development script, before running
+014599a  2026-10-05T13:28:50-04:00  v178: MOGONET benchmark; tuned simple models beat official MOGONET on BRCA, tie on ROSMAP
+e1bfe80  2026-10-04T01:16:01-04:00  v178: MOGONET benchmark plan and script, before running
+ada2973  2026-10-04T00:36:03-04:00  v177: second sealed test also not passed; imputation method does not work
+19bdaf5  2026-10-04T00:20:13-04:00  v177: plan and script for a second sealed test (molecular labels, protein only), before running
+abcb008  2026-10-03T10:33:19-04:00  v176: honest label correction helps in breast and endometrial, not in colorectal or stomach
+b66d996  2026-10-03T02:08:14-04:00  v176: label correction with the method chosen by inner CV on gold-train, 5 repeats
+0931567  2026-10-03T01:52:00-04:00  v175 sealed kidney test: the frozen imputation method does not beat the bar
+6f72c0d  2026-10-03T01:40:01-04:00  v175 sealed test script (applies the frozen method only)
+b523bcb  2026-10-03T01:38:52-04:00  Freeze the impute-then-predict method and the sealed kidney test, before opening sealed data
+fa7a44e  2026-10-02T00:02:52-04:00  v173: label correction with gold defined by independent evidence only
+0e98090  2026-10-01T14:18:07-04:00  v174 MLP argument fix; v173 option for gold defined by independent evidence only
+fe50c74  2026-10-01T12:10:44-04:00  v174: imputation method with choices made by simulated deployment inside TCGA
+205caf8  2026-10-01T12:07:23-04:00  Plan v174: imputation method with inner-CV choices and a sealed check on new cancers
+5652555  2026-10-01T12:05:28-04:00  v169 final: imputing missing assays beats the tuned bar when RNA is absent; v172 within-cohort benchmark
+e4c71a2  2026-10-01T12:04:25-04:00  v173 correction: align label-spreading columns; v172 summary script
+62654ac  2026-09-30T18:32:51-04:00  v173: gold + noisy label correction and planted-flip test
+ae36c72  2026-09-30T18:31:39-04:00  v173 validation: match CNV_H/CNV_L label spelling; pan-cancer column is not independent
+b7f2ea7  2026-09-30T15:56:22-04:00  v173: validation of flags with independent evidence, second caller and survival
+c4f3249  2026-09-30T15:54:50-04:00  v173: expected independent evidence per subtype, written before looking at flags
+7baadc2  2026-09-30T15:54:23-04:00  v173: evidence tables and suspect-label detection (clustering views + confident learning)
+37bd941  2026-09-30T15:46:45-04:00  v173 plan: many clustering views and gold plus noisy label correction
+417282b  2026-09-30T15:39:02-04:00  Plan v173: find and fix faulty subtype labels, validated only with independent evidence
+13ddb8e  2026-09-30T15:36:22-04:00  v172: main benchmark inside one cohort with nested tuning (plan and script)
+eb1abdb  2026-09-30T12:28:45-04:00  v169: fill empty features before imputation
+519c576  2026-09-30T11:32:52-04:00  v170: fusion helps on DNA-driven labels; v171 within-cohort CV script
+767032f  2026-09-30T11:31:41-04:00  Plan v169-v171 and v169 missing-assay script, before running
+71299cb  2026-09-30T09:20:56-04:00  v165: normalise the cost for class-regularised OT (plan was empty), rerun that part
+bb904a7  2026-09-30T09:19:26-04:00  v168 eval: string column names
+22dc818  2026-09-29T01:36:24-04:00  v161, v162 final: translation and pretraining do not beat ComBat
+7176d8d  2026-09-29T00:46:29-04:00  v167: MOGONET version closer to the paper (train-only graph, fixed epochs)
+c1ad63e  2026-09-29T00:23:55-04:00  v168: diffusion purification, flow matching and transformer MAE (plan and scripts)
+891f982  2026-09-28T19:15:53-04:00  v165 extended OT, v166 translation latent, v167 deep baselines
+47c0f73  2026-09-28T16:42:37-04:00  v164: joint and integrative NMF with OT on factors and a network penalty
+3e364f6  2026-09-28T15:36:48-04:00  v163: knowledge-guided integration (gene-anchored, pathway, network, stability)
+f651672  2026-09-28T15:21:43-04:00  Plan v163-v167: knowledge-guided, NMF, extended OT, translation latent, deep baselines
+e049ee3  2026-09-28T14:23:22-04:00  v162: compendium build, pretraining and evaluation scripts
+3ab5be8  2026-09-28T14:21:20-04:00  v161: paired array to RNA-seq translation learned on 877 CCLE lines
+6f6ce2c  2026-09-28T13:09:26-04:00  Plan for v161 paired translation and v162 compendium pretraining, before running
+b446fb8  2026-09-28T12:14:27-04:00  v160: cohort-mix augmentation hurts, stability weighting ties ComBat
+aecd6c4  2026-09-28T05:00:19-04:00  v159b: tuning the classifier is the main gain; our alignment adds little
+fb99abf  2026-09-28T04:59:08-04:00  v160: cohort-mix augmentation and stability weighting, leave one platform out
+52046b3  2026-09-27T04:49:36-04:00  Docs: replace em dashes with plain punctuation
+297dbe2  2026-09-27T04:49:20-04:00  Tuned method search: no candidate beats ComBat plus a tuned linear model
+24f7e24  2026-09-26T00:22:21-04:00  v159b: label-protected alignment crossed with a tuned classifier
+ac7f9b8  2026-09-25T19:00:03-04:00  v159: label-protected alignment, self-training and standard baselines against ComBat
+32a8e6d  2026-09-25T18:43:06-04:00  List of every idea to beat ComBat, with run order
+1cafb9f  2026-09-25T16:32:56-04:00  v157 contrastive multimodal latent grid
+5916140  2026-09-25T14:15:43-04:00  v153-v155 results: multi-cohort RNA with ComBat wins on CPTAC, teacher-student does not
+9193ed2  2026-09-25T14:15:19-04:00  v153-v155 scripts, settings grids and leave-one-cancer-out summary
+c135ac3  2026-09-25T13:00:33-04:00  Tuning protocol (leave-one-cancer-out choice) and v156 OT grid, before running
+6cd7f04  2026-09-25T11:49:11-04:00  Plan and reading rules for v153-v155, written before running
+b369ddb  2026-09-25T01:20:02-04:00  v152: combinatorial fusion analysis finds no headroom in the combiner
+773de46  2026-09-25T01:07:15-04:00  v150: per-assay ComBat does not rescue multi-omic fusion
+e050642  2026-09-24T22:48:03-04:00  Add v136 method suite script
+f07e799  2026-09-24T17:57:24-04:00  v148 batch correction and purity checks
+c4951de  2026-09-24T17:31:00-04:00  v136c method suite (MOFA/SNF fixed) and v149 prior-shift correction
+778c6fc  2026-09-24T02:03:49-04:00  v146 transfer pre-check; v147 label audit finds two circular MSI label sets, results recomputed
+479c838  2026-09-24T00:16:38-04:00  v145: at matched training size, platform diversity beats more samples from one platform
+9234b36  2026-09-23T16:33:53-04:00  v144: data quality, platform structure, and why linear batch-effect checks mislead
+f4646f8  2026-09-23T15:36:37-04:00  v143: invariance not confirmed on sealed data; IRM/DANN fairly tested and worse; scaling holds
+8e8a8de  2026-09-23T14:47:00-04:00  v142 sealed confirmation: scaling replicates, invariance not yet proven, IRM/DANN untrained
+c69a351  2026-09-23T14:29:23-04:00  Pre-registration for v142: sealed cohorts GSE21653 and GSE35896, hypotheses fixed before download
+3d11f42  2026-09-23T11:19:33-04:00  v141: more training platforms improve unseen-platform accuracy; alignment beats pooling
+5bf11af  2026-09-23T10:52:41-04:00  v141: fourth platform per cancer and training-platform scaling curve
+a01f884  2026-09-23T10:38:52-04:00  v140: leave-one-platform-out; invariant features beat best single platform and pooling
+1fe4fdb  2026-09-22T23:36:37-04:00  v137: failure is symmetric across directions; hospital change cheap, platform change costly
+09c645d  2026-09-22T23:24:26-04:00  v135 diagnostic + v137 validity checks; journal plan and project summary
+a1c6cbd  2026-09-21T00:19:09-04:00  v133: XPL pre-registered primary test is null at 38 tasks; per-assay gain holds
+2cbc44b  2026-09-21T00:11:09-04:00  v133: expanded endpoint set (38 tasks) for XPL, rule fixed before running
+3ca30d7  2026-09-20T23:53:39-04:00  v132 XPL: label-free cross-assay adaptation closes ~59% of platform gap on clinical endpoints
+565a944  2026-09-20T23:26:34-04:00  v131: per-patient routing headroom is below chance; assays are redundant not complementary
+add65d7  2026-09-20T14:29:33-04:00  v130: on clinical endpoints all fusion beats single assay, but equal fusion beats the trained model
+1ceef48  2026-09-20T01:31:23-04:00  v129: trained cross-cancer fusion ties best single, beats all fixed rules
+99e608d  2026-09-20T00:46:39-04:00  v128 HARMONY: cohort-wise transform worth +0.15; learned selector does not beat fixed cohort_z
+4c10b76  2026-09-20T00:35:22-04:00  v127: source-only subset/rule selection fails; oracle headroom +0.037
+164ea6d  2026-09-19T23:46:58-04:00  Phase A+B results: unified pipeline, orthogonal endpoints, raw corruption (v122-v126)
+6a4b2fb  2026-09-17T18:06:24-04:00  Add v126 raw-assay corruption benchmark on unified models
+e4d996c  2026-09-17T18:04:57-04:00  Add Phase A scripts: v122 harmonization audit, v123 assembly, v124 headline, v125 orthogonal endpoints
+2a32400  2026-09-17T17:52:34-04:00  Add whole-project journal-readiness review and v122-v138 experiment plan
+7a66063  2026-09-17T17:26:02-04:00  Add experiment ledger, claims table, and v119-v121 raw-corruption experiments
+8acac09  2026-08-24T16:03:20-04:00  Compare against a fixed best single assay
+8fac8d2  2026-08-24T16:02:51-04:00  Record explicit UCEC feasibility decisions
+e3ae6dd  2026-08-24T15:55:46-04:00  Add leakage-safe UCEC and acquisition feasibility studies
+4edf320  2026-08-24T15:11:49-04:00  Initialize MOSAIC feasibility study

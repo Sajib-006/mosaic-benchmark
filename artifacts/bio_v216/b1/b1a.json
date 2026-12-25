@@ -1,0 +1,16 @@
+{
+ "n": 138,
+ "n_MSI": 47,
+ "n_MSS": 91,
+ "protein_MSI_mean": -1.1348510638297873,
+ "protein_MSS_mean": 0.059589340659340656,
+ "p": 4.419980991151342e-14,
+ "AUC_lower_is_MSI": 0.8929155950432547,
+ "PASS": true,
+ "spearman_meth_beta_mrna": -0.8180154175127943,
+ "n_meth_beta_mrna": 135,
+ "spearman_mrna_protein": 0.7550227537610966,
+ "n_mrna_protein": 138,
+ "spearman_meth_beta_protein": -0.7155762154451442,
+ "n_meth_beta_protein": 135
+}

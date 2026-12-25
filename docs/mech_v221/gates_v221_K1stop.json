@@ -1,0 +1,2533 @@
+{
+ "version": "v221",
+ "amendment": "A1 with A1.5",
+ "tasks": {
+  "sb_hnsc_driver_070_0": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5541979949874687,
+       "at_floor": 0.5541979949874687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.506641604010025,
+      "max_auc_at_floor": 0.506641604010025,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.6444444444444444,
+    "max_tree_minus_parent_tree": 0.19983291562238925,
+    "median_tree_minus_parent_tree": 0.07484335839598999,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.699812030075188,
+      "tree1_auc": 0.6157894736842106,
+      "tree2_auc": 0.6444444444444444,
+      "parent_tree1_auc": 0.46797201336675026,
+      "parent_tree2_auc": 0.4446115288220551,
+      "parent_rank_auc": 0.5114557226399332
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.6341060985797827,
+      "tree1_auc": 0.5608813700918964,
+      "tree2_auc": 0.5803780284043443,
+      "parent_tree1_auc": 0.45694444444444443,
+      "parent_tree2_auc": 0.5079573934837092,
+      "parent_rank_auc": 0.5236946532999165
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.5989870509607351,
+      "tree1_auc": 0.5439954051796158,
+      "tree2_auc": 0.5649853801169591,
+      "parent_tree1_auc": 0.5093671679197994,
+      "parent_tree2_auc": 0.4784252297410192,
+      "parent_rank_auc": 0.5144423558897244
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.5938178780284044,
+      "tree1_auc": 0.575281954887218,
+      "tree2_auc": 0.5618421052631578,
+      "parent_tree1_auc": 0.5121553884711779,
+      "parent_tree2_auc": 0.5537593984962406,
+      "parent_rank_auc": 0.5103696741854636
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.5864348370927318,
+      "tree1_auc": 0.5250522138680033,
+      "tree2_auc": 0.5103801169590643,
+      "parent_tree1_auc": 0.47767335004177114,
+      "parent_tree2_auc": 0.47536549707602344,
+      "parent_rank_auc": 0.5244465329991645
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.5403822055137845,
+      "tree1_auc": 0.517408103592314,
+      "tree2_auc": 0.5289578111946533,
+      "parent_tree1_auc": 0.5485588972431078,
+      "parent_tree2_auc": 0.5574770258980785,
+      "parent_rank_auc": 0.5739557226399332
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.6277986633249791,
+    "l2_auc": 0.7239139515455305,
+    "oracle_auc": 0.699812030075188,
+    "xgb_minus_oracle": -0.07201336675020886,
+    "xgb_minus_l2": -0.09611528822055138,
+    "lim_oracle": 0.1141311612364244,
+    "lim_l2": 0.1472556390977444,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.11523696780204773,
+      "ref_1": -0.4914497435092926,
+      "ref_99": 0.1752840258181096
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.25272497348487377,
+      "ref_1": -3.850587773323059,
+      "ref_99": 1.6181323528289895
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 11.8
+  },
+  "sb_hnsc_driver_080_0": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5541979949874687,
+       "at_floor": 0.5541979949874687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.506641604010025,
+      "max_auc_at_floor": 0.506641604010025,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.7536445279866333,
+    "max_tree_minus_parent_tree": 0.30903299916457816,
+    "median_tree_minus_parent_tree": 0.14234544695071014,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.7997807017543859,
+      "tree1_auc": 0.7179928989139515,
+      "tree2_auc": 0.7536445279866333,
+      "parent_tree1_auc": 0.46797201336675026,
+      "parent_tree2_auc": 0.4446115288220551,
+      "parent_rank_auc": 0.5114557226399332
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.6957393483709272,
+      "tree1_auc": 0.6139411027568922,
+      "tree2_auc": 0.6486946532999165,
+      "parent_tree1_auc": 0.45694444444444443,
+      "parent_tree2_auc": 0.5079573934837092,
+      "parent_rank_auc": 0.5236946532999165
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.6627923976608187,
+      "tree1_auc": 0.6014933166248955,
+      "tree2_auc": 0.6219089390142022,
+      "parent_tree1_auc": 0.5093671679197994,
+      "parent_tree2_auc": 0.4784252297410192,
+      "parent_rank_auc": 0.5144423558897244
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.6490810359231414,
+      "tree1_auc": 0.5908521303258145,
+      "tree2_auc": 0.6165726817042607,
+      "parent_tree1_auc": 0.47767335004177114,
+      "parent_tree2_auc": 0.47536549707602344,
+      "parent_rank_auc": 0.5244465329991645
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.6534461152882205,
+      "tree1_auc": 0.6177318295739349,
+      "tree2_auc": 0.627297410192147,
+      "parent_tree1_auc": 0.5121553884711779,
+      "parent_tree2_auc": 0.5537593984962406,
+      "parent_rank_auc": 0.5103696741854636
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.6071950710108605,
+      "tree1_auc": 0.5230367585630743,
+      "tree2_auc": 0.5290622389306601,
+      "parent_tree1_auc": 0.5485588972431078,
+      "parent_tree2_auc": 0.5574770258980785,
+      "parent_rank_auc": 0.5739557226399332
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.7634920634920637,
+    "l2_auc": 0.8390768588137009,
+    "oracle_auc": 0.7997807017543859,
+    "xgb_minus_oracle": -0.036288638262322204,
+    "xgb_minus_l2": -0.0755847953216372,
+    "lim_oracle": 0.1141311612364244,
+    "lim_l2": 0.1472556390977444,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.13823506981134415,
+      "ref_1": -0.4914497435092926,
+      "ref_99": 0.1752840258181096
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.2103775292634964,
+      "ref_1": -3.850587773323059,
+      "ref_99": 1.6181323528289895
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 4.5
+  },
+  "sb_hnsc_driver_090_0": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5541979949874687,
+       "at_floor": 0.5541979949874687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.506641604010025,
+      "max_auc_at_floor": 0.506641604010025,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 6,
+    "n_fail_parent_part": 6,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 1,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.8737468671679197,
+    "max_tree_minus_parent_tree": 0.4291353383458646,
+    "median_tree_minus_parent_tree": 0.2246658312447786,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.8999582289055973,
+      "tree1_auc": 0.7915517961570593,
+      "tree2_auc": 0.8737468671679197,
+      "parent_tree1_auc": 0.46797201336675026,
+      "parent_tree2_auc": 0.4446115288220551,
+      "parent_rank_auc": 0.5114557226399332
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.7443086883876358,
+      "tree1_auc": 0.669172932330827,
+      "tree2_auc": 0.706672932330827,
+      "parent_tree1_auc": 0.5093671679197994,
+      "parent_tree2_auc": 0.4784252297410192,
+      "parent_rank_auc": 0.5144423558897244
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.7733918128654972,
+      "tree1_auc": 0.6779239766081872,
+      "tree2_auc": 0.7332184628237259,
+      "parent_tree1_auc": 0.45694444444444443,
+      "parent_tree2_auc": 0.5079573934837092,
+      "parent_rank_auc": 0.5236946532999165
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.7297096908939016,
+      "tree1_auc": 0.6617272347535506,
+      "tree2_auc": 0.6994360902255639,
+      "parent_tree1_auc": 0.47767335004177114,
+      "parent_tree2_auc": 0.47536549707602344,
+      "parent_rank_auc": 0.5244465329991645
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.7306599832915623,
+      "tree1_auc": 0.6795217209690894,
+      "tree2_auc": 0.6926587301587301,
+      "parent_tree1_auc": 0.5121553884711779,
+      "parent_tree2_auc": 0.5537593984962406,
+      "parent_rank_auc": 0.5103696741854636
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.6963032581453634,
+      "tree1_auc": 0.6340643274853801,
+      "tree2_auc": 0.6552109440267335,
+      "parent_tree1_auc": 0.5485588972431078,
+      "parent_tree2_auc": 0.5574770258980785,
+      "parent_rank_auc": 0.5739557226399332
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.906641604010025,
+    "l2_auc": 0.9357769423558898,
+    "oracle_auc": 0.8999582289055973,
+    "xgb_minus_oracle": 0.006683375104427736,
+    "xgb_minus_l2": -0.029135338345864792,
+    "lim_oracle": 0.1141311612364244,
+    "lim_l2": 0.1472556390977444,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.1363024190068245,
+      "ref_1": -0.4914497435092926,
+      "ref_99": 0.1752840258181096
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.22019225358963013,
+      "ref_1": -3.850587773323059,
+      "ref_99": 1.6181323528289895
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.2
+  },
+  "sb_hnsc_driver_097_0": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5541979949874687,
+       "at_floor": 0.5541979949874687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.506641604010025,
+      "max_auc_at_floor": 0.506641604010025,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 6,
+    "n_fail_parent_part": 6,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 1,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.9397556390977444,
+    "max_tree_minus_parent_tree": 0.4951441102756893,
+    "median_tree_minus_parent_tree": 0.31328320802005005,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.9701649958228906,
+      "tree1_auc": 0.8955722639933166,
+      "tree2_auc": 0.9397556390977444,
+      "parent_tree1_auc": 0.46797201336675026,
+      "parent_tree2_auc": 0.4446115288220551,
+      "parent_rank_auc": 0.5114557226399332
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.8621031746031746,
+      "tree1_auc": 0.7620927318295739,
+      "tree2_auc": 0.8375522138680033,
+      "parent_tree1_auc": 0.45694444444444443,
+      "parent_tree2_auc": 0.5079573934837092,
+      "parent_rank_auc": 0.5236946532999165
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.8382623224728487,
+      "tree1_auc": 0.733155806182122,
+      "tree2_auc": 0.793671679197995,
+      "parent_tree1_auc": 0.5093671679197994,
+      "parent_tree2_auc": 0.4784252297410192,
+      "parent_rank_auc": 0.5144423558897244
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.822984544695071,
+      "tree1_auc": 0.7327485380116959,
+      "tree2_auc": 0.7866854636591478,
+      "parent_tree1_auc": 0.47767335004177114,
+      "parent_tree2_auc": 0.47536549707602344,
+      "parent_rank_auc": 0.5244465329991645
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.8187447786131998,
+      "tree1_auc": 0.7470760233918128,
+      "tree2_auc": 0.7886382623224728,
+      "parent_tree1_auc": 0.5121553884711779,
+      "parent_tree2_auc": 0.5537593984962406,
+      "parent_rank_auc": 0.5103696741854636
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.8030388471177944,
+      "tree1_auc": 0.6985588972431077,
+      "tree2_auc": 0.7583228905597327,
+      "parent_tree1_auc": 0.5485588972431078,
+      "parent_tree2_auc": 0.5574770258980785,
+      "parent_rank_auc": 0.5739557226399332
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.9709795321637427,
+    "l2_auc": 0.9825605680868839,
+    "oracle_auc": 0.9701649958228906,
+    "xgb_minus_oracle": 0.0008145363408520456,
+    "xgb_minus_l2": -0.011581035923141192,
+    "lim_oracle": 0.1141311612364244,
+    "lim_l2": 0.1472556390977444,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": -0.1993473917245865,
+      "ref_1": -0.4914497435092926,
+      "ref_99": 0.1752840258181096
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": -0.16185861639678478,
+      "ref_1": -3.850587773323059,
+      "ref_99": 1.6181323528289895
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.6
+  },
+  "sb_hnsc_driver_070_1": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5861946532999165,
+       "at_floor": 0.5861946532999165,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5012740183792815,
+      "max_auc_at_floor": 0.5013157894736842,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.6631683375104428,
+    "max_tree_minus_parent_tree": 0.16921470342522976,
+    "median_tree_minus_parent_tree": 0.07445175438596494,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.6999895572263993,
+      "tree1_auc": 0.6314014202172097,
+      "tree2_auc": 0.6631683375104428,
+      "parent_tree1_auc": 0.504250208855472,
+      "parent_tree2_auc": 0.49395363408521303,
+      "parent_rank_auc": 0.5499686716791979
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.6339285714285714,
+      "tree1_auc": 0.5944862155388472,
+      "tree2_auc": 0.5798872180451128,
+      "parent_tree1_auc": 0.5028613199665831,
+      "parent_tree2_auc": 0.5420843776106934,
+      "parent_rank_auc": 0.5033730158730159
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.6117794486215539,
+      "tree1_auc": 0.5511278195488722,
+      "tree2_auc": 0.5404344193817878,
+      "parent_tree1_auc": 0.46900584795321637,
+      "parent_tree2_auc": 0.5142439431913115,
+      "parent_rank_auc": 0.5155284043441939
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.6041666666666667,
+      "tree1_auc": 0.5650271512113617,
+      "tree2_auc": 0.5691624895572264,
+      "parent_tree1_auc": 0.4982456140350877,
+      "parent_tree2_auc": 0.545749791144528,
+      "parent_rank_auc": 0.5270363408521302
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.5990497076023392,
+      "tree1_auc": 0.5254281537176273,
+      "tree2_auc": 0.5046992481203008,
+      "parent_tree1_auc": 0.4767335004177109,
+      "parent_tree2_auc": 0.44418337510442774,
+      "parent_rank_auc": 0.5295217209690894
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.5013575605680869,
+      "tree1_auc": 0.48350041771094404,
+      "tree2_auc": 0.48350041771094404,
+      "parent_tree1_auc": 0.48350041771094404,
+      "parent_tree2_auc": 0.48350041771094404,
+      "parent_rank_auc": 0.5013575605680869
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.7289682539682539,
+    "l2_auc": 0.749561403508772,
+    "oracle_auc": 0.6999895572263993,
+    "xgb_minus_oracle": 0.028978696741854604,
+    "xgb_minus_l2": -0.020593149540518052,
+    "lim_oracle": 0.13309523809523813,
+    "lim_l2": 0.12509607351712623,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 0.9333333333333333
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": -0.20451321452856064,
+      "ref_1": -0.3719933807849884,
+      "ref_99": 0.28344478368759035
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": 0.03245645761489868,
+      "ref_1": -1.1524208307266235,
+      "ref_99": 1.7726882028579698
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 9.0
+  },
+  "sb_hnsc_driver_080_1": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5861946532999165,
+       "at_floor": 0.5861946532999165,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5012740183792815,
+      "max_auc_at_floor": 0.5013157894736842,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.7655388471177946,
+    "max_tree_minus_parent_tree": 0.2715852130325816,
+    "median_tree_minus_parent_tree": 0.1380900167084377,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.80015664160401,
+      "tree1_auc": 0.7294068504594821,
+      "tree2_auc": 0.7655388471177946,
+      "parent_tree1_auc": 0.504250208855472,
+      "parent_tree2_auc": 0.49395363408521303,
+      "parent_rank_auc": 0.5499686716791979
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.658970342522974,
+      "tree1_auc": 0.577548036758563,
+      "tree2_auc": 0.6009711779448622,
+      "parent_tree1_auc": 0.4767335004177109,
+      "parent_tree2_auc": 0.44418337510442774,
+      "parent_rank_auc": 0.5295217209690894
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.6939118629908103,
+      "tree1_auc": 0.6446741854636591,
+      "tree2_auc": 0.6752923976608187,
+      "parent_tree1_auc": 0.5028613199665831,
+      "parent_tree2_auc": 0.5420843776106934,
+      "parent_rank_auc": 0.5033730158730159
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.6705409356725146,
+      "tree1_auc": 0.6033730158730158,
+      "tree2_auc": 0.6367272347535505,
+      "parent_tree1_auc": 0.46900584795321637,
+      "parent_tree2_auc": 0.5142439431913115,
+      "parent_rank_auc": 0.5155284043441939
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.666280284043442,
+      "tree1_auc": 0.5989557226399331,
+      "tree2_auc": 0.6087197159565582,
+      "parent_tree1_auc": 0.4982456140350877,
+      "parent_tree2_auc": 0.545749791144528,
+      "parent_rank_auc": 0.5270363408521302
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.5013366750208855,
+      "tree1_auc": 0.47698412698412707,
+      "tree2_auc": 0.47698412698412707,
+      "parent_tree1_auc": 0.48350041771094404,
+      "parent_tree2_auc": 0.48350041771094404,
+      "parent_rank_auc": 0.5013575605680869
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.8468671679197995,
+    "l2_auc": 0.8584795321637426,
+    "oracle_auc": 0.80015664160401,
+    "xgb_minus_oracle": 0.046710526315789536,
+    "xgb_minus_l2": -0.011612364243943074,
+    "lim_oracle": 0.13309523809523813,
+    "lim_l2": 0.12509607351712623,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": false
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 0.9333333333333333
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": -0.23968897759914398,
+      "ref_1": -0.3719933807849884,
+      "ref_99": 0.28344478368759035
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": 0.115274578332901,
+      "ref_1": -1.1524208307266235,
+      "ref_99": 1.7726882028579698
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.4
+  },
+  "sb_hnsc_driver_090_1": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5861946532999165,
+       "at_floor": 0.5861946532999165,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5012740183792815,
+      "max_auc_at_floor": 0.5013157894736842,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 2,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.876420217209691,
+    "max_tree_minus_parent_tree": 0.38246658312447795,
+    "median_tree_minus_parent_tree": 0.19664786967418543,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.9001044277360067,
+      "tree1_auc": 0.825,
+      "tree2_auc": 0.876420217209691,
+      "parent_tree1_auc": 0.504250208855472,
+      "parent_tree2_auc": 0.49395363408521303,
+      "parent_rank_auc": 0.5499686716791979
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.7346386800334169,
+      "tree1_auc": 0.6556599832915623,
+      "tree2_auc": 0.7058375104427737,
+      "parent_tree1_auc": 0.4767335004177109,
+      "parent_tree2_auc": 0.44418337510442774,
+      "parent_rank_auc": 0.5295217209690894
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.7675438596491229,
+      "tree1_auc": 0.7020989974937344,
+      "tree2_auc": 0.7480263157894737,
+      "parent_tree1_auc": 0.5028613199665831,
+      "parent_tree2_auc": 0.5420843776106934,
+      "parent_rank_auc": 0.5033730158730159
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.7459482038429407,
+      "tree1_auc": 0.656359649122807,
+      "tree2_auc": 0.7002610693400168,
+      "parent_tree1_auc": 0.46900584795321637,
+      "parent_tree2_auc": 0.5142439431913115,
+      "parent_rank_auc": 0.5155284043441939
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.7468567251461988,
+      "tree1_auc": 0.6653404344193818,
+      "tree2_auc": 0.6951754385964912,
+      "parent_tree1_auc": 0.4982456140350877,
+      "parent_tree2_auc": 0.545749791144528,
+      "parent_rank_auc": 0.5270363408521302
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.5013366750208855,
+      "tree1_auc": 0.47698412698412707,
+      "tree2_auc": 0.47698412698412707,
+      "parent_tree1_auc": 0.48350041771094404,
+      "parent_tree2_auc": 0.48350041771094404,
+      "parent_rank_auc": 0.5013575605680869
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.9393692564745196,
+    "l2_auc": 0.9461779448621555,
+    "oracle_auc": 0.9001044277360067,
+    "xgb_minus_oracle": 0.03926482873851289,
+    "xgb_minus_l2": -0.0068086883876358195,
+    "lim_oracle": 0.13309523809523813,
+    "lim_l2": 0.12509607351712623,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": false
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 0.9333333333333333
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.3333333333333333,
+      "planted_median": -0.31608086824417114,
+      "ref_1": -0.3719933807849884,
+      "ref_99": 0.28344478368759035
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": 0.2763788104057312,
+      "ref_1": -1.1524208307266235,
+      "ref_99": 1.7726882028579698
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.3
+  },
+  "sb_hnsc_driver_097_1": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5861946532999165,
+       "at_floor": 0.5861946532999165,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5012740183792815,
+      "max_auc_at_floor": 0.5013157894736842,
+      "max_auc_at_ceiling": 0.5013157894736842,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 2,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.9503550543024228,
+    "max_tree_minus_parent_tree": 0.4564014202172098,
+    "median_tree_minus_parent_tree": 0.2839964494569758,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.9699248120300752,
+      "tree1_auc": 0.8917815371762741,
+      "tree2_auc": 0.9503550543024228,
+      "parent_tree1_auc": 0.504250208855472,
+      "parent_tree2_auc": 0.49395363408521303,
+      "parent_rank_auc": 0.5499686716791979
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.8233918128654971,
+      "tree1_auc": 0.7265246449456975,
+      "tree2_auc": 0.7947472848788638,
+      "parent_tree1_auc": 0.4767335004177109,
+      "parent_tree2_auc": 0.44418337510442774,
+      "parent_rank_auc": 0.5295217209690894
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.8329573934837093,
+      "tree1_auc": 0.7348788638262322,
+      "tree2_auc": 0.802485380116959,
+      "parent_tree1_auc": 0.46900584795321637,
+      "parent_tree2_auc": 0.5142439431913115,
+      "parent_rank_auc": 0.5155284043441939
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.8510964912280701,
+      "tree1_auc": 0.7627401837928154,
+      "tree2_auc": 0.8218358395989974,
+      "parent_tree1_auc": 0.5028613199665831,
+      "parent_tree2_auc": 0.5420843776106934,
+      "parent_rank_auc": 0.5033730158730159
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.8374060150375939,
+      "tree1_auc": 0.7410818713450291,
+      "tree2_auc": 0.7997284878863828,
+      "parent_tree1_auc": 0.4982456140350877,
+      "parent_tree2_auc": 0.545749791144528,
+      "parent_rank_auc": 0.5270363408521302
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.5012740183792815,
+      "tree1_auc": 0.47598162071846284,
+      "tree2_auc": 0.47598162071846284,
+      "parent_tree1_auc": 0.48350041771094404,
+      "parent_tree2_auc": 0.48350041771094404,
+      "parent_rank_auc": 0.5013575605680869
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.9801378446115289,
+    "l2_auc": 0.9851294903926483,
+    "oracle_auc": 0.9699248120300752,
+    "xgb_minus_oracle": 0.010213032581453674,
+    "xgb_minus_l2": -0.004991645781119436,
+    "lim_oracle": 0.13309523809523813,
+    "lim_l2": 0.12509607351712623,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 5,
+       "kept_planted": 5,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 0.9333333333333333
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.6666666666666666,
+      "planted_median": -0.43053384125232697,
+      "ref_1": -0.3719933807849884,
+      "ref_99": 0.28344478368759035
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": 0.4273962154984474,
+      "ref_1": -1.1524208307266235,
+      "ref_99": 1.7726882028579698
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 9.6
+  },
+  "sb_hnsc_driver_070_2": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5635756056808687,
+       "at_floor": 0.5635756056808687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5039473684210527,
+      "max_auc_at_floor": 0.503968253968254,
+      "max_auc_at_ceiling": 0.503968253968254,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 5,
+    "n_fail_parent_part": 5,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.65859440267335,
+    "max_tree_minus_parent_tree": 0.17391395154553047,
+    "median_tree_minus_parent_tree": 0.07490079365079366,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.6996658312447785,
+      "tree1_auc": 0.6158521303258144,
+      "tree2_auc": 0.65859440267335,
+      "parent_tree1_auc": 0.4895989974937343,
+      "parent_tree2_auc": 0.48468045112781954,
+      "parent_rank_auc": 0.5007309941520468
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.599906015037594,
+      "tree1_auc": 0.5533312447786132,
+      "tree2_auc": 0.5661027568922306,
+      "parent_tree1_auc": 0.4414369256474519,
+      "parent_tree2_auc": 0.5144319131161236,
+      "parent_rank_auc": 0.5028613199665831
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.6137218045112782,
+      "tree1_auc": 0.5712092731829574,
+      "tree2_auc": 0.5746345029239766,
+      "parent_tree1_auc": 0.4859544695071011,
+      "parent_tree2_auc": 0.4947055137844612,
+      "parent_rank_auc": 0.5126670843776107
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.6135338345864663,
+      "tree1_auc": 0.5552736006683375,
+      "tree2_auc": 0.5889828738512949,
+      "parent_tree1_auc": 0.5159774436090225,
+      "parent_tree2_auc": 0.5244360902255639,
+      "parent_rank_auc": 0.5121345029239767
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.5958542188805347,
+      "tree1_auc": 0.5214494569757727,
+      "tree2_auc": 0.5427736006683376,
+      "parent_tree1_auc": 0.4730576441102757,
+      "parent_tree2_auc": 0.4872598162071845,
+      "parent_rank_auc": 0.5062134502923977
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.593295739348371,
+      "tree1_auc": 0.5221908939014202,
+      "tree2_auc": 0.5477861319966583,
+      "parent_tree1_auc": 0.5127297410192146,
+      "parent_tree2_auc": 0.5590121136173768,
+      "parent_rank_auc": 0.5086152882205514
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.6819757727652465,
+    "l2_auc": 0.7280492898913953,
+    "oracle_auc": 0.6996658312447785,
+    "xgb_minus_oracle": -0.01769005847953209,
+    "xgb_minus_l2": -0.04607351712614882,
+    "lim_oracle": 0.11949874686716798,
+    "lim_l2": 0.12641186299081034,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": 0.024949987418949604,
+      "ref_1": -0.5619319725036621,
+      "ref_99": 0.24415122151374816
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": 0.31752959638834,
+      "ref_1": -1.9066480350494386,
+      "ref_99": 1.881425679922105
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 11.9
+  },
+  "sb_hnsc_driver_080_2": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5635756056808687,
+       "at_floor": 0.5635756056808687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5039473684210527,
+      "max_auc_at_floor": 0.503968253968254,
+      "max_auc_at_ceiling": 0.503968253968254,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 6,
+    "n_fail_parent_part": 6,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.7619465329991646,
+    "max_tree_minus_parent_tree": 0.27726608187134505,
+    "median_tree_minus_parent_tree": 0.11248955722639933,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.7999060150375938,
+      "tree1_auc": 0.70406223893066,
+      "tree2_auc": 0.7619465329991646,
+      "parent_tree1_auc": 0.4895989974937343,
+      "parent_tree2_auc": 0.48468045112781954,
+      "parent_rank_auc": 0.5007309941520468
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.6600668337510442,
+      "tree1_auc": 0.6014202172096909,
+      "tree2_auc": 0.6123642439431913,
+      "parent_tree1_auc": 0.4414369256474519,
+      "parent_tree2_auc": 0.5144319131161236,
+      "parent_rank_auc": 0.5028613199665831
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.6702694235588973,
+      "tree1_auc": 0.6043546365914787,
+      "tree2_auc": 0.6205931495405179,
+      "parent_tree1_auc": 0.4859544695071011,
+      "parent_tree2_auc": 0.4947055137844612,
+      "parent_rank_auc": 0.5126670843776107
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.6559628237259817,
+      "tree1_auc": 0.5657790309106098,
+      "tree2_auc": 0.5863512949039265,
+      "parent_tree1_auc": 0.4730576441102757,
+      "parent_tree2_auc": 0.4872598162071845,
+      "parent_rank_auc": 0.5062134502923977
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.6520676691729325,
+      "tree1_auc": 0.5992898913951545,
+      "tree2_auc": 0.623203842940685,
+      "parent_tree1_auc": 0.5127297410192146,
+      "parent_tree2_auc": 0.5590121136173768,
+      "parent_rank_auc": 0.5086152882205514
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.6733918128654971,
+      "tree1_auc": 0.5666771094402673,
+      "tree2_auc": 0.6106516290726817,
+      "parent_tree1_auc": 0.5159774436090225,
+      "parent_tree2_auc": 0.5244360902255639,
+      "parent_rank_auc": 0.5121345029239767
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.7971386800334169,
+    "l2_auc": 0.8413533834586466,
+    "oracle_auc": 0.7999060150375938,
+    "xgb_minus_oracle": -0.0027673350041769185,
+    "xgb_minus_l2": -0.04421470342522971,
+    "lim_oracle": 0.11949874686716798,
+    "lim_l2": 0.12641186299081034,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": 0.01610922161489725,
+      "ref_1": -0.5619319725036621,
+      "ref_99": 0.24415122151374816
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": 0.27541549503803253,
+      "ref_1": -1.9066480350494386,
+      "ref_99": 1.881425679922105
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.7
+  },
+  "sb_hnsc_driver_090_2": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5635756056808687,
+       "at_floor": 0.5635756056808687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5039473684210527,
+      "max_auc_at_floor": 0.503968253968254,
+      "max_auc_at_ceiling": 0.503968253968254,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 6,
+    "n_fail_parent_part": 6,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.8721700083542188,
+    "max_tree_minus_parent_tree": 0.3874895572263992,
+    "median_tree_minus_parent_tree": 0.21059941520467831,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.8999895572263994,
+      "tree1_auc": 0.821501670843776,
+      "tree2_auc": 0.8721700083542188,
+      "parent_tree1_auc": 0.4895989974937343,
+      "parent_tree2_auc": 0.48468045112781954,
+      "parent_rank_auc": 0.5007309941520468
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.7360902255639097,
+      "tree1_auc": 0.6628028404344194,
+      "tree2_auc": 0.6966687552213868,
+      "parent_tree1_auc": 0.4414369256474519,
+      "parent_tree2_auc": 0.5144319131161236,
+      "parent_rank_auc": 0.5028613199665831
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.7406015037593985,
+      "tree1_auc": 0.6674498746867168,
+      "tree2_auc": 0.7077067669172932,
+      "parent_tree1_auc": 0.4859544695071011,
+      "parent_tree2_auc": 0.4947055137844612,
+      "parent_rank_auc": 0.5126670843776107
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.7320906432748538,
+      "tree1_auc": 0.6437447786131997,
+      "tree2_auc": 0.6954573934837092,
+      "parent_tree1_auc": 0.4730576441102757,
+      "parent_tree2_auc": 0.4872598162071845,
+      "parent_rank_auc": 0.5062134502923977
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.7509920634920635,
+      "tree1_auc": 0.6398182957393483,
+      "tree2_auc": 0.712082289055973,
+      "parent_tree1_auc": 0.5159774436090225,
+      "parent_tree2_auc": 0.5244360902255639,
+      "parent_rank_auc": 0.5121345029239767
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.7277568922305765,
+      "tree1_auc": 0.639390142021721,
+      "tree2_auc": 0.6753341687552215,
+      "parent_tree1_auc": 0.5127297410192146,
+      "parent_tree2_auc": 0.5590121136173768,
+      "parent_rank_auc": 0.5086152882205514
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.9220342522974102,
+    "l2_auc": 0.9345238095238095,
+    "oracle_auc": 0.8999895572263994,
+    "xgb_minus_oracle": 0.02204469507101081,
+    "xgb_minus_l2": -0.012489557226399328,
+    "lim_oracle": 0.11949874686716798,
+    "lim_l2": 0.12641186299081034,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": 0.008474813774228096,
+      "ref_1": -0.5619319725036621,
+      "ref_99": 0.24415122151374816
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": 0.4651889018714428,
+      "ref_1": -1.9066480350494386,
+      "ref_99": 1.881425679922105
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.6
+  },
+  "sb_hnsc_driver_097_2": {
+   "G1": {
+    "pass": true,
+    "by_omic": {
+     "mrna": {
+      "R": {
+       "is_zero": 0.5635756056808687,
+       "at_floor": 0.5635756056808687,
+       "at_ceiling": 0.503968253968254
+      },
+      "n_fail": 0,
+      "worst": [],
+      "n_features": 6,
+      "max_auc_is_zero": 0.5039473684210527,
+      "max_auc_at_floor": 0.503968253968254,
+      "max_auc_at_ceiling": 0.503968253968254,
+      "pass": true
+     }
+    }
+   },
+   "G2_descriptive": {
+    "rule": "A1 matched null: tree AUC vs parent tree AUC (same depth) + 0.03, or vs oracle + 0.03",
+    "n_features": 6,
+    "n_fail": 6,
+    "n_fail_parent_part": 6,
+    "n_fail_oracle_part": 0,
+    "oracle_part_used": true,
+    "reported_n_fail_excess_reading": 0,
+    "reported_n_fail_old_absolute_rule": 0,
+    "max_tree_auc": 0.9474624060150377,
+    "max_tree_minus_parent_tree": 0.4627819548872182,
+    "median_tree_minus_parent_tree": 0.2923767752715122,
+    "worst": [
+     {
+      "feature": 0,
+      "rank_auc": 0.9700605680868838,
+      "tree1_auc": 0.9103487886382624,
+      "tree2_auc": 0.9474624060150377,
+      "parent_tree1_auc": 0.4895989974937343,
+      "parent_tree2_auc": 0.48468045112781954,
+      "parent_rank_auc": 0.5007309941520468
+     },
+     {
+      "feature": 1,
+      "rank_auc": 0.8265455304928988,
+      "tree1_auc": 0.74968671679198,
+      "tree2_auc": 0.808030492898914,
+      "parent_tree1_auc": 0.4730576441102757,
+      "parent_tree2_auc": 0.4872598162071845,
+      "parent_rank_auc": 0.5062134502923977
+     },
+     {
+      "feature": 5,
+      "rank_auc": 0.8281954887218045,
+      "tree1_auc": 0.7407477025898079,
+      "tree2_auc": 0.7933688387635756,
+      "parent_tree1_auc": 0.4414369256474519,
+      "parent_tree2_auc": 0.5144319131161236,
+      "parent_rank_auc": 0.5028613199665831
+     },
+     {
+      "feature": 2,
+      "rank_auc": 0.8455409356725145,
+      "tree1_auc": 0.7522869674185463,
+      "tree2_auc": 0.8098788638262323,
+      "parent_tree1_auc": 0.5159774436090225,
+      "parent_tree2_auc": 0.5244360902255639,
+      "parent_rank_auc": 0.5121345029239767
+     },
+     {
+      "feature": 4,
+      "rank_auc": 0.8253654970760236,
+      "tree1_auc": 0.7369152046783625,
+      "tree2_auc": 0.7739348370927319,
+      "parent_tree1_auc": 0.4859544695071011,
+      "parent_tree2_auc": 0.4947055137844612,
+      "parent_rank_auc": 0.5126670843776107
+     },
+     {
+      "feature": 3,
+      "rank_auc": 0.8219820384294069,
+      "tree1_auc": 0.721470342522974,
+      "tree2_auc": 0.7635651629072683,
+      "parent_tree1_auc": 0.5127297410192146,
+      "parent_tree2_auc": 0.5590121136173768,
+      "parent_rank_auc": 0.5086152882205514
+     }
+    ],
+    "pass": false
+   },
+   "G3": {
+    "xgb_auc": 0.9846282372598162,
+    "l2_auc": 0.9822890559732664,
+    "oracle_auc": 0.9700605680868838,
+    "xgb_minus_oracle": 0.014567669172932396,
+    "xgb_minus_l2": 0.002339181286549752,
+    "lim_oracle": 0.11949874686716798,
+    "lim_l2": 0.12641186299081034,
+    "pass_vs_oracle": true,
+    "pass_vs_l2": true,
+    "pass": true,
+    "reported_old_rule_pass": true
+   },
+   "G4": {
+    "folds": [
+     {
+      "fold": 0,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 1,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 2,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 3,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     },
+     {
+      "fold": 4,
+      "mrna": {
+       "planted": 6,
+       "kept_parent": 6,
+       "kept_planted": 6,
+       "tol": 2,
+       "pass": true
+      }
+     }
+    ],
+    "pass": true,
+    "kept_share_planted": {
+     "mrna": 1.0
+    }
+   },
+   "G5_reported": {
+    "mrna": {
+     "log_sd_ratio": {
+      "share_outside_ref_1_99": 0.0,
+      "planted_median": -0.027699854224920273,
+      "ref_1": -0.5619319725036621,
+      "ref_99": 0.24415122151374816
+     },
+     "skew_diff": {
+      "share_outside_ref_1_99": 0.16666666666666666,
+      "planted_median": 0.5309369191527367,
+      "ref_1": -1.9066480350494386,
+      "ref_99": 1.881425679922105
+     }
+    }
+   },
+   "pass": true,
+   "seconds": 6.9
+  }
+ },
+ "positive_control": {},
+ "negative_control": {},
+ "null_identity": {},
+ "twin_limits": {
+  "hnsc_driver_0": {
+   "lim_oracle": 0.1141311612364244,
+   "lim_l2": 0.1472556390977444,
+   "n_twins": 50,
+   "twin_xgb_auc": [
+    0.514,
+    0.4904,
+    0.4798,
+    0.5128,
+    0.499,
+    0.5251,
+    0.5653,
+    0.5185,
+    0.5537,
+    0.537,
+    0.5363,
+    0.4894,
+    0.4425,
+    0.4463,
+    0.4283,
+    0.5703,
+    0.4314,
+    0.5393,
+    0.516,
+    0.5554,
+    0.5154,
+    0.5548,
+    0.5925,
+    0.4969,
+    0.577,
+    0.4142,
+    0.5152,
+    0.4489,
+    0.4072,
+    0.514,
+    0.5941,
+    0.4588,
+    0.5927,
+    0.5663,
+    0.537,
+    0.4947,
+    0.5577,
+    0.5126,
+    0.5439,
+    0.5691,
+    0.5185,
+    0.5588,
+    0.5245,
+    0.5248,
+    0.4812,
+    0.472,
+    0.4879,
+    0.5036,
+    0.4409,
+    0.4429
+   ],
+   "twin_l2_auc": [
+    0.4789,
+    0.5519,
+    0.5214,
+    0.5026,
+    0.4761,
+    0.4752,
+    0.4381,
+    0.5535,
+    0.5682,
+    0.4748,
+    0.5105,
+    0.4676,
+    0.5109,
+    0.5299,
+    0.4661,
+    0.5227,
+    0.508,
+    0.5558,
+    0.4801,
+    0.5083,
+    0.4839,
+    0.4856,
+    0.506,
+    0.4698,
+    0.5301,
+    0.5503,
+    0.4461,
+    0.5278,
+    0.4642,
+    0.514,
+    0.5326,
+    0.5125,
+    0.5768,
+    0.5333,
+    0.5455,
+    0.5359,
+    0.4906,
+    0.4429,
+    0.5081,
+    0.5019,
+    0.4681,
+    0.5141,
+    0.5507,
+    0.493,
+    0.533,
+    0.5522,
+    0.447,
+    0.4853,
+    0.554,
+    0.4498
+   ]
+  },
+  "hnsc_driver_1": {
+   "lim_oracle": 0.13309523809523813,
+   "lim_l2": 0.12509607351712623,
+   "n_twins": 50,
+   "twin_xgb_auc": [
+    0.5306,
+    0.5051,
+    0.4851,
+    0.4677,
+    0.5449,
+    0.4328,
+    0.4917,
+    0.5556,
+    0.4363,
+    0.4669,
+    0.4568,
+    0.4614,
+    0.518,
+    0.4335,
+    0.497,
+    0.4882,
+    0.4904,
+    0.4452,
+    0.5081,
+    0.5699,
+    0.428,
+    0.5082,
+    0.5236,
+    0.5301,
+    0.4399,
+    0.5119,
+    0.5337,
+    0.5445,
+    0.507,
+    0.5122,
+    0.4332,
+    0.5178,
+    0.4745,
+    0.4542,
+    0.5021,
+    0.4898,
+    0.5585,
+    0.6131,
+    0.4894,
+    0.5238,
+    0.4679,
+    0.4192,
+    0.5481,
+    0.4674,
+    0.4708,
+    0.4973,
+    0.4961,
+    0.5145,
+    0.5234,
+    0.5065
+   ],
+   "twin_l2_auc": [
+    0.5439,
+    0.5164,
+    0.4876,
+    0.4291,
+    0.4455,
+    0.4984,
+    0.4426,
+    0.5188,
+    0.4946,
+    0.4911,
+    0.4967,
+    0.5081,
+    0.4741,
+    0.4831,
+    0.4837,
+    0.4927,
+    0.4769,
+    0.5012,
+    0.403,
+    0.4901,
+    0.5133,
+    0.5003,
+    0.5028,
+    0.5414,
+    0.4931,
+    0.5265,
+    0.5087,
+    0.4875,
+    0.449,
+    0.5325,
+    0.4781,
+    0.4565,
+    0.4924,
+    0.4839,
+    0.4727,
+    0.454,
+    0.482,
+    0.5228,
+    0.5935,
+    0.5342,
+    0.4418,
+    0.4129,
+    0.4486,
+    0.5177,
+    0.4558,
+    0.5089,
+    0.4076,
+    0.5542,
+    0.5357,
+    0.5126
+   ]
+  },
+  "hnsc_driver_2": {
+   "lim_oracle": 0.11949874686716798,
+   "lim_l2": 0.12641186299081034,
+   "n_twins": 50,
+   "twin_xgb_auc": [
+    0.5249,
+    0.5161,
+    0.5657,
+    0.5147,
+    0.5183,
+    0.4812,
+    0.497,
+    0.5995,
+    0.5143,
+    0.4925,
+    0.4549,
+    0.4935,
+    0.4647,
+    0.4258,
+    0.4019,
+    0.4702,
+    0.497,
+    0.5336,
+    0.4799,
+    0.4794,
+    0.4665,
+    0.5316,
+    0.4882,
+    0.4796,
+    0.4878,
+    0.432,
+    0.5418,
+    0.5168,
+    0.4614,
+    0.469,
+    0.4611,
+    0.4858,
+    0.54,
+    0.4804,
+    0.4837,
+    0.4311,
+    0.4516,
+    0.4581,
+    0.4766,
+    0.4781,
+    0.5138,
+    0.5076,
+    0.4451,
+    0.4794,
+    0.4862,
+    0.5076,
+    0.3999,
+    0.5076,
+    0.4927,
+    0.4883
+   ],
+   "twin_l2_auc": [
+    0.5679,
+    0.5263,
+    0.4745,
+    0.5306,
+    0.536,
+    0.5101,
+    0.5434,
+    0.4957,
+    0.4621,
+    0.4377,
+    0.4759,
+    0.486,
+    0.4893,
+    0.5129,
+    0.4882,
+    0.5157,
+    0.4556,
+    0.4463,
+    0.3735,
+    0.5528,
+    0.4596,
+    0.4609,
+    0.3947,
+    0.5172,
+    0.4386,
+    0.5227,
+    0.5588,
+    0.5147,
+    0.5232,
+    0.5368,
+    0.4265,
+    0.5347,
+    0.5761,
+    0.5137,
+    0.4381,
+    0.5238,
+    0.4934,
+    0.4147,
+    0.4953,
+    0.5066,
+    0.5394,
+    0.52,
+    0.5571,
+    0.5193,
+    0.4981,
+    0.565,
+    0.4023,
+    0.5123,
+    0.5121,
+    0.4727
+   ]
+  }
+ },
+ "K1": "K1: epigenetic pool 205 < 300 (hnsc; genes with 3 visible probes 1146)",
+ "summary": {
+  "K1": "K1: epigenetic pool 205 < 300 (hnsc; genes with 3 visible probes 1146)",
+  "tasks_gated": 12,
+  "G1_tasks_failing": [],
+  "G3_tasks_failing": [],
+  "G4_tasks_failing": [],
+  "G2_descriptive_tasks_with_any_fail": [
+   "sb_hnsc_driver_070_0",
+   "sb_hnsc_driver_070_1",
+   "sb_hnsc_driver_070_2",
+   "sb_hnsc_driver_080_0",
+   "sb_hnsc_driver_080_1",
+   "sb_hnsc_driver_080_2",
+   "sb_hnsc_driver_090_0",
+   "sb_hnsc_driver_090_1",
+   "sb_hnsc_driver_090_2",
+   "sb_hnsc_driver_097_0",
+   "sb_hnsc_driver_097_1",
+   "sb_hnsc_driver_097_2"
+  ],
+  "all_task_gates_pass": true,
+  "positive_control_flagged": 0,
+  "positive_control_tasks": 0,
+  "positive_control_hnsc_program_070_0_flagged": false,
+  "positive_control_pass": false,
+  "positive_control_missed": [],
+  "negative_control_failing": [],
+  "negative_control_G1_failing": [],
+  "negative_control_G3_failing": [],
+  "negative_control_pass": false,
+  "null_identity_pass": false,
+  "unit_tests_pass": true,
+  "all_pass": false
+ }
+}

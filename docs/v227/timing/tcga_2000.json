@@ -1,0 +1,25 @@
+{
+ "arm": "tcga",
+ "size": 2000,
+ "label": "pooled__all__meth_u000_dense_d0",
+ "train": 2000,
+ "test": 1116,
+ "cpus": 16,
+ "rows": {
+  "prefilter": 18.7,
+  "MRNA": 15.4,
+  "ENET_M": 48.4,
+  "L2C_M": 8.4,
+  "total_M": 99.2,
+  "LE+late_stack": 21.1,
+  "ENET": 152.5,
+  "L2C": 20.1,
+  "total_F": 212.3,
+  "XGB_M": 111.9,
+  "total_M_xgb": 130.5,
+  "XGB": 361.7,
+  "total_F_xgb": 380.2
+ },
+ "peak_rss_gb": 12.4,
+ "wall_s": 822.3
+}

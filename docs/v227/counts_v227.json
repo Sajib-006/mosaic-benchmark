@@ -1,0 +1,1428 @@
+{
+ "header_mrna_samples": 11069,
+ "header_mrna_patients_01": 9702,
+ "header_mirna_samples": 10824,
+ "header_mirna_patients_01": 9554,
+ "header_meth_samples": 9664,
+ "header_meth_patients_01": 8281,
+ "header_rppa_samples": 7790,
+ "header_rppa_patients_01": 7480,
+ "four_layers_no_whitelist": 5773,
+ "do_not_use_dropped": 157,
+ "four_layers_after_whitelist": 5616,
+ "no_cancer_type": 19,
+ "pool_patients": 5576,
+ "pool_cancers": 29,
+ "patients_by_cancer_all": {
+  "BRCA": 610,
+  "LGG": 418,
+  "THCA": 363,
+  "PRAD": 342,
+  "BLCA": 327,
+  "UCEC": 320,
+  "LUAD": 305,
+  "STAD": 275,
+  "KIRC": 275,
+  "LUSC": 247,
+  "COAD": 224,
+  "SARC": 211,
+  "KIRP": 207,
+  "HNSC": 198,
+  "LIHC": 170,
+  "CESC": 162,
+  "ESCA": 121,
+  "TGCT": 104,
+  "PAAD": 101,
+  "THYM": 87,
+  "SKCM": 85,
+  "PCPG": 77,
+  "READ": 70,
+  "KICH": 62,
+  "MESO": 61,
+  "UCS": 46,
+  "ACC": 45,
+  "DLBC": 33,
+  "CHOL": 30,
+  "UVM": 12,
+  "OV": 9
+ },
+ "cancers_dropped_lt30": {
+  "UVM": 12,
+  "OV": 9
+ },
+ "cancers_ge300": {
+  "BRCA": 610,
+  "LGG": 418,
+  "THCA": 363,
+  "PRAD": 342,
+  "BLCA": 327,
+  "UCEC": 320,
+  "LUAD": 305
+ },
+ "L1_pairs_above_0.98": 0,
+ "L1_pairs": [],
+ "patients_json_sha256": "894c4aa0438bdd3ed56fb6efef3a73e48bb04223c4d515f1891e48ed8bc890b6",
+ "maf_patients_01": 9718,
+ "cn_patients_01": 10155,
+ "cn_genes_missing": [],
+ "K0_main": {
+  "labels": 17,
+  "cells": 114,
+  "cancer_types": 21,
+  "cancers_ge300": 7,
+  "fires": false
+ },
+ "sensitivity_maf_pass_only": {
+  "labels": 17,
+  "cells": 112,
+  "cancer_types": 21,
+  "cancers_ge300": 7,
+  "fires": false
+ },
+ "reading_used": "main (share 4 to 96 percent)",
+ "K0": {
+  "labels": 17,
+  "cells": 114,
+  "cancer_types": 21,
+  "cancers_ge300": 7,
+  "fires": false
+ },
+ "pilot_labels": [
+  "TP53_mut",
+  "PIK3CA_mut",
+  "CDKN2A_del",
+  "KRAS_mut",
+  "PTEN_mut",
+  "MYC_amp",
+  "ARID1A_mut",
+  "KMT2D_mut"
+ ],
+ "L11_cells_ge_0.60": 10,
+ "L11_cells": [
+  [
+   "TP53_mut",
+   "LIHC"
+  ],
+  [
+   "CDKN2A_del",
+   "ESCA"
+  ],
+  [
+   "KRAS_mut",
+   "UCEC"
+  ],
+  [
+   "KMT2D_mut",
+   "LUSC"
+  ],
+  [
+   "CCND1_amp",
+   "ESCA"
+  ],
+  [
+   "KMT2C_mut",
+   "LUSC"
+  ],
+  [
+   "FBXW7_mut",
+   "BLCA"
+  ],
+  [
+   "ATRX_mut",
+   "UCEC"
+  ],
+  [
+   "SOX2_amp",
+   "ESCA"
+  ],
+  [
+   "BRAF_mut",
+   "THCA"
+  ]
+ ],
+ "cells_with_own_rppa_antibody": 49,
+ "labels": {
+  "TP53_mut": {
+   "n": 5377,
+   "pos": 1948,
+   "share": 0.3622838013762321,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 158,
+     "neg": 167,
+     "tss_bal_acc": 0.5691465170923975,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 560,
+     "pos": 186,
+     "neg": 374,
+     "tss_bal_acc": 0.47832212063711116,
+     "tss_sites": 35
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 132,
+     "neg": 87,
+     "tss_bal_acc": 0.5064002089864159,
+     "tss_sites": 24
+    },
+    "HNSC": {
+     "n": 195,
+     "pos": 149,
+     "neg": 46,
+     "tss_bal_acc": 0.5364750510650715,
+     "tss_sites": 9
+    },
+    "KICH": {
+     "n": 62,
+     "pos": 21,
+     "neg": 41,
+     "tss_bal_acc": 0.5278745644599303,
+     "tss_sites": 4
+    },
+    "LGG": {
+     "n": 414,
+     "pos": 194,
+     "neg": 220,
+     "tss_bal_acc": 0.4766635426429241,
+     "tss_sites": 24
+    },
+    "LIHC": {
+     "n": 161,
+     "pos": 55,
+     "neg": 106,
+     "tss_bal_acc": 0.611663807890223,
+     "tss_sites": 25
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 153,
+     "neg": 150,
+     "tss_bal_acc": 0.4923529411764706,
+     "tss_sites": 33
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 207,
+     "neg": 35,
+     "tss_bal_acc": 0.559696342305038,
+     "tss_sites": 30
+    },
+    "PAAD": {
+     "n": 99,
+     "pos": 64,
+     "neg": 35,
+     "tss_bal_acc": 0.45401785714285714,
+     "tss_sites": 24
+    },
+    "PRAD": {
+     "n": 341,
+     "pos": 38,
+     "neg": 303,
+     "tss_bal_acc": 0.5916275838110127,
+     "tss_sites": 28
+    },
+    "SARC": {
+     "n": 191,
+     "pos": 70,
+     "neg": 121,
+     "tss_bal_acc": 0.5850649350649351,
+     "tss_sites": 28
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 138,
+     "neg": 136,
+     "tss_bal_acc": 0.5623401534526854,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 120,
+     "neg": 188,
+     "tss_bal_acc": 0.5535460992907801,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": [
+    "P53"
+   ]
+  },
+  "PIK3CA_mut": {
+   "n": 5377,
+   "pos": 756,
+   "share": 0.14059884694067323,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 74,
+     "neg": 251,
+     "tss_bal_acc": 0.4990847421126306,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 560,
+     "pos": 193,
+     "neg": 367,
+     "tss_bal_acc": 0.44607587073456534,
+     "tss_sites": 35
+    },
+    "CESC": {
+     "n": 151,
+     "pos": 31,
+     "neg": 120,
+     "tss_bal_acc": 0.5227150537634409,
+     "tss_sites": 25
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 70,
+     "neg": 149,
+     "tss_bal_acc": 0.46931927133269413,
+     "tss_sites": 24
+    },
+    "HNSC": {
+     "n": 195,
+     "pos": 35,
+     "neg": 160,
+     "tss_bal_acc": 0.4616071428571429,
+     "tss_sites": 9
+    },
+    "LGG": {
+     "n": 414,
+     "pos": 34,
+     "neg": 380,
+     "tss_bal_acc": 0.4653250773993808,
+     "tss_sites": 24
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 26,
+     "neg": 216,
+     "tss_bal_acc": 0.48717948717948717,
+     "tss_sites": 30
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 50,
+     "neg": 224,
+     "tss_bal_acc": 0.5102678571428572,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 153,
+     "neg": 155,
+     "tss_bal_acc": 0.5456883828800337,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": [
+    "PI3KP110ALPHA"
+   ]
+  },
+  "CDKN2A_del": {
+   "n": 5470,
+   "pos": 588,
+   "share": 0.10749542961608775,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 327,
+     "pos": 109,
+     "neg": 218,
+     "tss_bal_acc": 0.5298165137614679,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 608,
+     "pos": 20,
+     "neg": 588,
+     "tss_bal_acc": 0.5527210884353742,
+     "tss_sites": 37
+    },
+    "ESCA": {
+     "n": 121,
+     "pos": 55,
+     "neg": 66,
+     "tss_bal_acc": 0.6378787878787879,
+     "tss_sites": 15
+    },
+    "HNSC": {
+     "n": 196,
+     "pos": 61,
+     "neg": 135,
+     "tss_bal_acc": 0.5365513054037645,
+     "tss_sites": 9
+    },
+    "LGG": {
+     "n": 417,
+     "pos": 45,
+     "neg": 372,
+     "tss_bal_acc": 0.5313620071684588,
+     "tss_sites": 24
+    },
+    "LUAD": {
+     "n": 305,
+     "pos": 51,
+     "neg": 254,
+     "tss_bal_acc": 0.46970047861664355,
+     "tss_sites": 33
+    },
+    "LUSC": {
+     "n": 247,
+     "pos": 64,
+     "neg": 183,
+     "tss_bal_acc": 0.5454661885245902,
+     "tss_sites": 30
+    },
+    "MESO": {
+     "n": 61,
+     "pos": 32,
+     "neg": 29,
+     "tss_bal_acc": 0.5695043103448276,
+     "tss_sites": 12
+    },
+    "PAAD": {
+     "n": 101,
+     "pos": 31,
+     "neg": 70,
+     "tss_bal_acc": 0.48986175115207375,
+     "tss_sites": 25
+    },
+    "SARC": {
+     "n": 210,
+     "pos": 36,
+     "neg": 174,
+     "tss_bal_acc": 0.489463601532567,
+     "tss_sites": 29
+    },
+    "STAD": {
+     "n": 275,
+     "pos": 32,
+     "neg": 243,
+     "tss_bal_acc": 0.48752572016460904,
+     "tss_sites": 18
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "KRAS_mut": {
+   "n": 5377,
+   "pos": 423,
+   "share": 0.0786684024549005,
+   "passes": true,
+   "cells": {
+    "COAD": {
+     "n": 219,
+     "pos": 99,
+     "neg": 120,
+     "tss_bal_acc": 0.5536616161616161,
+     "tss_sites": 24
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 86,
+     "neg": 217,
+     "tss_bal_acc": 0.4684653306183689,
+     "tss_sites": 33
+    },
+    "PAAD": {
+     "n": 99,
+     "pos": 69,
+     "neg": 30,
+     "tss_bal_acc": 0.5101449275362319,
+     "tss_sites": 24
+    },
+    "READ": {
+     "n": 67,
+     "pos": 27,
+     "neg": 40,
+     "tss_bal_acc": 0.44166666666666665,
+     "tss_sites": 12
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 21,
+     "neg": 253,
+     "tss_bal_acc": 0.505081874647092,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 59,
+     "neg": 249,
+     "tss_bal_acc": 0.6196651010822953,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "PTEN_mut": {
+   "n": 5377,
+   "pos": 402,
+   "share": 0.07476287892877069,
+   "passes": true,
+   "cells": {
+    "BRCA": {
+     "n": 560,
+     "pos": 35,
+     "neg": 525,
+     "tss_bal_acc": 0.5657142857142857,
+     "tss_sites": 35
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 29,
+     "neg": 213,
+     "tss_bal_acc": 0.5065565808644974,
+     "tss_sites": 30
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 193,
+     "neg": 115,
+     "tss_bal_acc": 0.562041000225276,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": [
+    "PTEN"
+   ]
+  },
+  "MYC_amp": {
+   "n": 5470,
+   "pos": 383,
+   "share": 0.070018281535649,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 327,
+     "pos": 22,
+     "neg": 305,
+     "tss_bal_acc": 0.5959016393442622,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 608,
+     "pos": 77,
+     "neg": 531,
+     "tss_bal_acc": 0.48547215496368035,
+     "tss_sites": 37
+    },
+    "ESCA": {
+     "n": 121,
+     "pos": 27,
+     "neg": 94,
+     "tss_bal_acc": 0.5464933018124507,
+     "tss_sites": 15
+    },
+    "LUAD": {
+     "n": 305,
+     "pos": 29,
+     "neg": 276,
+     "tss_bal_acc": 0.5494127936031984,
+     "tss_sites": 33
+    },
+    "PRAD": {
+     "n": 340,
+     "pos": 26,
+     "neg": 314,
+     "tss_bal_acc": 0.5298873101420872,
+     "tss_sites": 28
+    },
+    "STAD": {
+     "n": 275,
+     "pos": 38,
+     "neg": 237,
+     "tss_bal_acc": 0.5079946702198535,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 318,
+     "pos": 32,
+     "neg": 286,
+     "tss_bal_acc": 0.5317963286713286,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": [
+    "CMYC"
+   ]
+  },
+  "ARID1A_mut": {
+   "n": 5377,
+   "pos": 470,
+   "share": 0.08740933606100056,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 80,
+     "neg": 245,
+     "tss_bal_acc": 0.4815051020408163,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 560,
+     "pos": 20,
+     "neg": 540,
+     "tss_bal_acc": 0.5472222222222223,
+     "tss_sites": 35
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 26,
+     "neg": 193,
+     "tss_bal_acc": 0.432542845755281,
+     "tss_sites": 24
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 22,
+     "neg": 281,
+     "tss_bal_acc": 0.43036234228405046,
+     "tss_sites": 33
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 66,
+     "neg": 208,
+     "tss_bal_acc": 0.5909090909090908,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 134,
+     "neg": 174,
+     "tss_bal_acc": 0.5576857093841139,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": [
+    "ARID1A"
+   ]
+  },
+  "KMT2D_mut": {
+   "n": 5377,
+   "pos": 540,
+   "share": 0.1004277478147666,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 94,
+     "neg": 231,
+     "tss_bal_acc": 0.4872202265819287,
+     "tss_sites": 34
+    },
+    "CESC": {
+     "n": 151,
+     "pos": 22,
+     "neg": 129,
+     "tss_bal_acc": 0.5678294573643411,
+     "tss_sites": 25
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 34,
+     "neg": 185,
+     "tss_bal_acc": 0.4170111287758347,
+     "tss_sites": 24
+    },
+    "HNSC": {
+     "n": 195,
+     "pos": 37,
+     "neg": 158,
+     "tss_bal_acc": 0.5030790283954841,
+     "tss_sites": 9
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 25,
+     "neg": 278,
+     "tss_bal_acc": 0.4925179856115108,
+     "tss_sites": 33
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 57,
+     "neg": 185,
+     "tss_bal_acc": 0.6009483167377905,
+     "tss_sites": 30
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 41,
+     "neg": 233,
+     "tss_bal_acc": 0.47602847273107923,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 91,
+     "neg": 217,
+     "tss_bal_acc": 0.5960652250974832,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "CCND1_amp": {
+   "n": 5470,
+   "pos": 326,
+   "share": 0.059597806215722124,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 327,
+     "pos": 40,
+     "neg": 287,
+     "tss_bal_acc": 0.38601916376306616,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 608,
+     "pos": 84,
+     "neg": 524,
+     "tss_bal_acc": 0.5122228280625227,
+     "tss_sites": 37
+    },
+    "ESCA": {
+     "n": 121,
+     "pos": 46,
+     "neg": 75,
+     "tss_bal_acc": 0.6527536231884058,
+     "tss_sites": 15
+    },
+    "HNSC": {
+     "n": 196,
+     "pos": 47,
+     "neg": 149,
+     "tss_bal_acc": 0.4213194345280594,
+     "tss_sites": 9
+    },
+    "LUSC": {
+     "n": 247,
+     "pos": 33,
+     "neg": 214,
+     "tss_bal_acc": 0.5054517133956387,
+     "tss_sites": 30
+    },
+    "STAD": {
+     "n": 275,
+     "pos": 23,
+     "neg": 252,
+     "tss_bal_acc": 0.4518633540372671,
+     "tss_sites": 18
+    }
+   },
+   "rppa_own_antibody": [
+    "CYCLIND1"
+   ]
+  },
+  "KMT2C_mut": {
+   "n": 5377,
+   "pos": 474,
+   "share": 0.0881532453040729,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 65,
+     "neg": 260,
+     "tss_bal_acc": 0.5596153846153846,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 560,
+     "pos": 56,
+     "neg": 504,
+     "tss_bal_acc": 0.5476190476190476,
+     "tss_sites": 35
+    },
+    "CESC": {
+     "n": 151,
+     "pos": 22,
+     "neg": 129,
+     "tss_bal_acc": 0.5972515856236786,
+     "tss_sites": 25
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 29,
+     "neg": 190,
+     "tss_bal_acc": 0.4539927404718693,
+     "tss_sites": 24
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 39,
+     "neg": 264,
+     "tss_bal_acc": 0.5058275058275059,
+     "tss_sites": 33
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 38,
+     "neg": 204,
+     "tss_bal_acc": 0.6426728586171311,
+     "tss_sites": 30
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 36,
+     "neg": 238,
+     "tss_bal_acc": 0.548202614379085,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 68,
+     "neg": 240,
+     "tss_bal_acc": 0.5606617647058824,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "NF1_mut": {
+   "n": 5377,
+   "pos": 293,
+   "share": 0.054491352055049284,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 25,
+     "neg": 300,
+     "tss_bal_acc": 0.5766666666666667,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 560,
+     "pos": 24,
+     "neg": 536,
+     "tss_bal_acc": 0.5121268656716418,
+     "tss_sites": 35
+    },
+    "LGG": {
+     "n": 414,
+     "pos": 24,
+     "neg": 390,
+     "tss_bal_acc": 0.4836538461538461,
+     "tss_sites": 24
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 37,
+     "neg": 266,
+     "tss_bal_acc": 0.5552733184312132,
+     "tss_sites": 33
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 27,
+     "neg": 215,
+     "tss_bal_acc": 0.46881998277347114,
+     "tss_sites": 30
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 43,
+     "neg": 265,
+     "tss_bal_acc": 0.5363317244405441,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "EGFR_amp": {
+   "n": 5470,
+   "pos": 163,
+   "share": 0.029798903107861062,
+   "passes": false,
+   "cells": {
+    "HNSC": {
+     "n": 196,
+     "pos": 22,
+     "neg": 174
+    },
+    "LGG": {
+     "n": 417,
+     "pos": 29,
+     "neg": 388
+    }
+   },
+   "rppa_own_antibody": [
+    "EGFR",
+    "EGFR_pY1068",
+    "EGFR_pY1173"
+   ]
+  },
+  "FAT1_mut": {
+   "n": 5377,
+   "pos": 356,
+   "share": 0.06620792263343872,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 38,
+     "neg": 287,
+     "tss_bal_acc": 0.5995782138272511,
+     "tss_sites": 34
+    },
+    "BRCA": {
+     "n": 560,
+     "pos": 20,
+     "neg": 540,
+     "tss_bal_acc": 0.43425925925925923,
+     "tss_sites": 35
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 24,
+     "neg": 195,
+     "tss_bal_acc": 0.5419871794871794,
+     "tss_sites": 24
+    },
+    "HNSC": {
+     "n": 195,
+     "pos": 46,
+     "neg": 149,
+     "tss_bal_acc": 0.5844762182667056,
+     "tss_sites": 9
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 32,
+     "neg": 271,
+     "tss_bal_acc": 0.5351130073800738,
+     "tss_sites": 33
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 36,
+     "neg": 206,
+     "tss_bal_acc": 0.5333063646170442,
+     "tss_sites": 30
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 61,
+     "neg": 247,
+     "tss_bal_acc": 0.5658392513439968,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "APC_mut": {
+   "n": 5377,
+   "pos": 413,
+   "share": 0.07680862934721965,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 24,
+     "neg": 301,
+     "tss_bal_acc": 0.5215254706533776,
+     "tss_sites": 34
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 162,
+     "neg": 57,
+     "tss_bal_acc": 0.4629629629629629,
+     "tss_sites": 24
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 26,
+     "neg": 248,
+     "tss_bal_acc": 0.5190756823821341,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 47,
+     "neg": 261,
+     "tss_bal_acc": 0.5314257764734654,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "ERBB2_amp": {
+   "n": 5470,
+   "pos": 189,
+   "share": 0.034552102376599635,
+   "passes": false,
+   "cells": {
+    "BRCA": {
+     "n": 608,
+     "pos": 60,
+     "neg": 548
+    },
+    "STAD": {
+     "n": 275,
+     "pos": 35,
+     "neg": 240
+    }
+   },
+   "rppa_own_antibody": [
+    "HER2",
+    "HER2_pY1248"
+   ]
+  },
+  "RB1_mut": {
+   "n": 5377,
+   "pos": 225,
+   "share": 0.04184489492281942,
+   "passes": false,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 64,
+     "neg": 261
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 41,
+     "neg": 267
+    }
+   },
+   "rppa_own_antibody": [
+    "RB_pS807S811"
+   ]
+  },
+  "FBXW7_mut": {
+   "n": 5377,
+   "pos": 236,
+   "share": 0.04389064534126837,
+   "passes": true,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 24,
+     "neg": 301,
+     "tss_bal_acc": 0.6038205980066444,
+     "tss_sites": 34
+    },
+    "CESC": {
+     "n": 151,
+     "pos": 23,
+     "neg": 128,
+     "tss_bal_acc": 0.5008491847826086,
+     "tss_sites": 25
+    },
+    "COAD": {
+     "n": 219,
+     "pos": 33,
+     "neg": 186,
+     "tss_bal_acc": 0.49608993157380255,
+     "tss_sites": 24
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 23,
+     "neg": 251,
+     "tss_bal_acc": 0.37779317512558463,
+     "tss_sites": 18
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 57,
+     "neg": 251,
+     "tss_bal_acc": 0.4020759068987209,
+     "tss_sites": 27
+    },
+    "UCS": {
+     "n": 46,
+     "pos": 20,
+     "neg": 26,
+     "tss_bal_acc": 0.5576923076923077,
+     "tss_sites": 10
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "PTEN_del": {
+   "n": 5470,
+   "pos": 212,
+   "share": 0.038756855575868374,
+   "passes": false,
+   "cells": {
+    "BRCA": {
+     "n": 608,
+     "pos": 31,
+     "neg": 577
+    },
+    "LUSC": {
+     "n": 247,
+     "pos": 23,
+     "neg": 224
+    },
+    "PRAD": {
+     "n": 340,
+     "pos": 64,
+     "neg": 276
+    }
+   },
+   "rppa_own_antibody": [
+    "PTEN"
+   ]
+  },
+  "CDKN2A_mut": {
+   "n": 5377,
+   "pos": 186,
+   "share": 0.03459177980286405,
+   "passes": false,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 24,
+     "neg": 301
+    },
+    "HNSC": {
+     "n": 195,
+     "pos": 49,
+     "neg": 146
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 40,
+     "neg": 202
+    },
+    "PAAD": {
+     "n": 99,
+     "pos": 22,
+     "neg": 77
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "ATRX_mut": {
+   "n": 5377,
+   "pos": 390,
+   "share": 0.07253115119955365,
+   "passes": true,
+   "cells": {
+    "COAD": {
+     "n": 219,
+     "pos": 21,
+     "neg": 198,
+     "tss_bal_acc": 0.54004329004329,
+     "tss_sites": 24
+    },
+    "LGG": {
+     "n": 414,
+     "pos": 158,
+     "neg": 256,
+     "tss_bal_acc": 0.4869214794303797,
+     "tss_sites": 24
+    },
+    "SARC": {
+     "n": 191,
+     "pos": 30,
+     "neg": 161,
+     "tss_bal_acc": 0.4817805383022774,
+     "tss_sites": 28
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 51,
+     "neg": 257,
+     "tss_bal_acc": 0.6419851987487601,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "SOX2_amp": {
+   "n": 5470,
+   "pos": 261,
+   "share": 0.047714808043875685,
+   "passes": true,
+   "cells": {
+    "CESC": {
+     "n": 157,
+     "pos": 20,
+     "neg": 137,
+     "tss_bal_acc": 0.543065693430657,
+     "tss_sites": 25
+    },
+    "ESCA": {
+     "n": 121,
+     "pos": 20,
+     "neg": 101,
+     "tss_bal_acc": 0.6665841584158416,
+     "tss_sites": 15
+    },
+    "HNSC": {
+     "n": 196,
+     "pos": 30,
+     "neg": 166,
+     "tss_bal_acc": 0.42891566265060244,
+     "tss_sites": 9
+    },
+    "LUSC": {
+     "n": 247,
+     "pos": 94,
+     "neg": 153,
+     "tss_bal_acc": 0.4681198720623001,
+     "tss_sites": 30
+    },
+    "UCEC": {
+     "n": 318,
+     "pos": 25,
+     "neg": 293,
+     "tss_bal_acc": 0.4898293515358362,
+     "tss_sites": 27
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "BRAF_mut": {
+   "n": 5377,
+   "pos": 381,
+   "share": 0.07085735540264088,
+   "passes": true,
+   "cells": {
+    "COAD": {
+     "n": 219,
+     "pos": 39,
+     "neg": 180,
+     "tss_bal_acc": 0.4254273504273504,
+     "tss_sites": 24
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 24,
+     "neg": 279,
+     "tss_bal_acc": 0.5255376344086021,
+     "tss_sites": 33
+    },
+    "SKCM": {
+     "n": 85,
+     "pos": 46,
+     "neg": 39,
+     "tss_bal_acc": 0.48885172798216275,
+     "tss_sites": 12
+    },
+    "THCA": {
+     "n": 353,
+     "pos": 200,
+     "neg": 153,
+     "tss_bal_acc": 0.6327941176470588,
+     "tss_sites": 21
+    }
+   },
+   "rppa_own_antibody": [
+    "BRAF"
+   ]
+  },
+  "NFE2L2_mut": {
+   "n": 5377,
+   "pos": 148,
+   "share": 0.027524641993676772,
+   "passes": false,
+   "cells": {
+    "BLCA": {
+     "n": 325,
+     "pos": 20,
+     "neg": 305
+    },
+    "LUSC": {
+     "n": 242,
+     "pos": 39,
+     "neg": 203
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "CCNE1_amp": {
+   "n": 5470,
+   "pos": 185,
+   "share": 0.033820840950639856,
+   "passes": false,
+   "cells": {
+    "BRCA": {
+     "n": 608,
+     "pos": 25,
+     "neg": 583
+    },
+    "STAD": {
+     "n": 275,
+     "pos": 31,
+     "neg": 244
+    },
+    "UCEC": {
+     "n": 318,
+     "pos": 23,
+     "neg": 295
+    },
+    "UCS": {
+     "n": 46,
+     "pos": 23,
+     "neg": 23
+    }
+   },
+   "rppa_own_antibody": [
+    "CYCLINE1"
+   ]
+  },
+  "SMAD4_mut": {
+   "n": 5377,
+   "pos": 158,
+   "share": 0.029384415101357635,
+   "passes": false,
+   "cells": {
+    "COAD": {
+     "n": 219,
+     "pos": 27,
+     "neg": 192
+    },
+    "PAAD": {
+     "n": 99,
+     "pos": 26,
+     "neg": 73
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 22,
+     "neg": 252
+    }
+   },
+   "rppa_own_antibody": [
+    "SMAD4"
+   ]
+  },
+  "CTNNB1_mut": {
+   "n": 5377,
+   "pos": 206,
+   "share": 0.038311326018225775,
+   "passes": false,
+   "cells": {
+    "LIHC": {
+     "n": 161,
+     "pos": 39,
+     "neg": 122
+    },
+    "STAD": {
+     "n": 274,
+     "pos": 20,
+     "neg": 254
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 70,
+     "neg": 238
+    }
+   },
+   "rppa_own_antibody": [
+    "BETACATENIN"
+   ]
+  },
+  "MDM2_amp": {
+   "n": 5470,
+   "pos": 157,
+   "share": 0.02870201096892139,
+   "passes": false,
+   "cells": {
+    "BLCA": {
+     "n": 327,
+     "pos": 27,
+     "neg": 300
+    },
+    "SARC": {
+     "n": 210,
+     "pos": 43,
+     "neg": 167
+    }
+   },
+   "rppa_own_antibody": []
+  },
+  "EGFR_mut": {
+   "n": 5377,
+   "pos": 158,
+   "share": 0.029384415101357635,
+   "passes": false,
+   "cells": {
+    "LGG": {
+     "n": 414,
+     "pos": 25,
+     "neg": 389
+    },
+    "LUAD": {
+     "n": 303,
+     "pos": 37,
+     "neg": 266
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 24,
+     "neg": 284
+    }
+   },
+   "rppa_own_antibody": [
+    "EGFR",
+    "EGFR_pY1068",
+    "EGFR_pY1173"
+   ]
+  },
+  "PIK3R1_mut": {
+   "n": 5377,
+   "pos": 200,
+   "share": 0.037195462153617256,
+   "passes": false,
+   "cells": {
+    "LGG": {
+     "n": 414,
+     "pos": 20,
+     "neg": 394
+    },
+    "UCEC": {
+     "n": 308,
+     "pos": 90,
+     "neg": 218
+    }
+   },
+   "rppa_own_antibody": [
+    "PI3KP85"
+   ]
+  },
+  "RB1_del": {
+   "n": 5470,
+   "pos": 161,
+   "share": 0.02943327239488117,
+   "passes": false,
+   "cells": {
+    "BLCA": {
+     "n": 327,
+     "pos": 27,
+     "neg": 300
+    },
+    "PRAD": {
+     "n": 340,
+     "pos": 33,
+     "neg": 307
+    },
+    "SARC": {
+     "n": 210,
+     "pos": 29,
+     "neg": 181
+    }
+   },
+   "rppa_own_antibody": [
+    "RB_pS807S811"
+   ]
+  }
+ }
+}

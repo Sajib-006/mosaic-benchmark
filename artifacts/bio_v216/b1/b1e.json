@@ -1,0 +1,28 @@
+{
+ "n": 136,
+ "n_MUT": 22,
+ "n_WT": 114,
+ "accuracy": 0.8970588235294118,
+ "balanced_accuracy": 0.8835725677830941,
+ "AUC_PC1": 0.9453748006379585,
+ "var_explained_PC1": 0.2509579206690337,
+ "PASS": false,
+ "by_subgroup_called_mutant": {
+  "false": {
+   "G34": 9,
+   "IDH": 0,
+   "K27": 16,
+   "RTK I 'PDGFRA'": 23,
+   "RTK II 'classic'": 22,
+   "mesenchymal": 36
+  },
+  "true": {
+   "G34": 9,
+   "IDH": 19,
+   "K27": 2,
+   "RTK I 'PDGFRA'": 0,
+   "RTK II 'classic'": 0,
+   "mesenchymal": 0
+  }
+ }
+}

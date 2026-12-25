@@ -1,0 +1,607 @@
+{
+ "kept": [
+  {
+   "task": "r_hnsc_cdkn2a",
+   "cancer": "HNSC",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal hnsc_tcga_pan_can_atlas_2018 gistic CDKN2A",
+   "labelled": 517,
+   "n_all3": 506,
+   "coverage": 0.979,
+   "tier": "A",
+   "classes_all3": {
+    "not": 348,
+    "del": 158
+   },
+   "dropped_lt25": {},
+   "n_final": 506,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 348,
+    "del": 158
+   },
+   "max_V": 0.221,
+   "max_V_with": "m_hnsc_ccnd1",
+   "max_V_nocorr_for_that_pair": 0.226,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_hnsc_sox2",
+   "cancer": "HNSC",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal hnsc_tcga_pan_can_atlas_2018 gistic SOX2",
+   "labelled": 517,
+   "n_all3": 506,
+   "coverage": 0.979,
+   "tier": "A",
+   "classes_all3": {
+    "not": 427,
+    "amp": 79
+   },
+   "dropped_lt25": {},
+   "n_final": 506,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 427,
+    "amp": 79
+   },
+   "max_V": 0.32,
+   "max_V_with": "m_hnsc_meth",
+   "max_V_nocorr_for_that_pair": 0.32,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_blca_ccnd1",
+   "cancer": "BLCA",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal blca_tcga_pan_can_atlas_2018 gistic CCND1",
+   "labelled": 408,
+   "n_all3": 401,
+   "coverage": 0.983,
+   "tier": "A",
+   "classes_all3": {
+    "not": 356,
+    "amp": 45
+   },
+   "dropped_lt25": {},
+   "n_final": 401,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 356,
+    "amp": 45
+   },
+   "max_V": 0.106,
+   "max_V_with": "m_blca_cdkn2a",
+   "max_V_nocorr_for_that_pair": 0.115,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_prad_myc",
+   "cancer": "PRAD",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal prad_tcga_pan_can_atlas_2018 gistic MYC",
+   "labelled": 489,
+   "n_all3": 484,
+   "coverage": 0.99,
+   "tier": "A",
+   "classes_all3": {
+    "not": 445,
+    "amp": 39
+   },
+   "dropped_lt25": {},
+   "n_final": 484,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 445,
+    "amp": 39
+   },
+   "max_V": 0.128,
+   "max_V_with": "prad",
+   "max_V_nocorr_for_that_pair": 0.128,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_cesc_sox2",
+   "cancer": "CESC",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal cesc_tcga_pan_can_atlas_2018 gistic SOX2",
+   "labelled": 293,
+   "n_all3": 290,
+   "coverage": 0.99,
+   "tier": "A",
+   "classes_all3": {
+    "not": 248,
+    "amp": 42
+   },
+   "dropped_lt25": {},
+   "n_final": 290,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 248,
+    "amp": 42
+   },
+   "max_V": 0.089,
+   "max_V_with": "f_cesc_grade",
+   "max_V_nocorr_for_that_pair": 0.1,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_sarc_cdkn2a",
+   "cancer": "SARC",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal sarc_tcga_pan_can_atlas_2018 gistic CDKN2A",
+   "labelled": 253,
+   "n_all3": 250,
+   "coverage": 0.988,
+   "tier": "A",
+   "classes_all3": {
+    "not": 213,
+    "del": 37
+   },
+   "dropped_lt25": {},
+   "n_final": 250,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 213,
+    "del": 37
+   },
+   "max_V": 0.191,
+   "max_V_with": "f_sarc_hist",
+   "max_V_nocorr_for_that_pair": 0.191,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_lgg_cdkn2a",
+   "cancer": "LGG",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal lgg_tcga_pan_can_atlas_2018 gistic CDKN2A",
+   "labelled": 510,
+   "n_all3": 506,
+   "coverage": 0.992,
+   "tier": "A",
+   "classes_all3": {
+    "not": 451,
+    "del": 55
+   },
+   "dropped_lt25": {},
+   "n_final": 506,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 451,
+    "del": 55
+   },
+   "max_V": 0.465,
+   "max_V_with": "m_lgg_idh",
+   "max_V_nocorr_for_that_pair": 0.473,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_esca_cdkn2a",
+   "cancer": "ESCA",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal esca_tcga_pan_can_atlas_2018 gistic CDKN2A",
+   "labelled": 182,
+   "n_all3": 180,
+   "coverage": 0.989,
+   "tier": "A",
+   "classes_all3": {
+    "not": 109,
+    "del": 71
+   },
+   "dropped_lt25": {},
+   "n_final": 180,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 109,
+    "del": 71
+   },
+   "max_V": 0.0,
+   "max_V_with": null,
+   "max_V_nocorr_for_that_pair": 0.0,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_sarc_rb1",
+   "cancer": "SARC",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal sarc_tcga_pan_can_atlas_2018 gistic RB1",
+   "labelled": 253,
+   "n_all3": 250,
+   "coverage": 0.988,
+   "tier": "A",
+   "classes_all3": {
+    "not": 213,
+    "del": 37
+   },
+   "dropped_lt25": {},
+   "n_final": 250,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 213,
+    "del": 37
+   },
+   "max_V": 0.235,
+   "max_V_with": "f_sarc_hist",
+   "max_V_nocorr_for_that_pair": 0.235,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_esca_myc",
+   "cancer": "ESCA",
+   "class": "driver",
+   "kind": "main",
+   "source": "cBioPortal esca_tcga_pan_can_atlas_2018 gistic MYC",
+   "labelled": 182,
+   "n_all3": 180,
+   "coverage": 0.989,
+   "tier": "A",
+   "classes_all3": {
+    "not": 141,
+    "amp": 39
+   },
+   "dropped_lt25": {},
+   "n_final": 180,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "not": 141,
+    "amp": 39
+   },
+   "max_V": 0.024,
+   "max_V_with": "r_esca_cdkn2a",
+   "max_V_nocorr_for_that_pair": 0.038,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_sarc_meth",
+   "cancer": "SARC",
+   "class": "epigenetic",
+   "kind": "main",
+   "source": "cBioPortal sarc_tcga_pub METHYLATION_CLUSTER",
+   "labelled": 206,
+   "n_all3": 206,
+   "coverage": 1.0,
+   "tier": "A",
+   "classes_all3": {
+    "M1": 81,
+    "M3": 45,
+    "M4": 39,
+    "M5": 30,
+    "M2": 11
+   },
+   "dropped_lt25": {
+    "M2": 11
+   },
+   "n_final": 195,
+   "k_final": 4,
+   "size_ok": true,
+   "classes_final": {
+    "M1": 81,
+    "M3": 45,
+    "M4": 39,
+    "M5": 30
+   },
+   "max_V": 0.462,
+   "max_V_with": "f_sarc_hist",
+   "max_V_nocorr_for_that_pair": 0.462,
+   "V_decision_depends_on_correction": false,
+   "circular": true
+  },
+  {
+   "task": "r_luad_meth",
+   "cancer": "LUAD",
+   "class": "epigenetic",
+   "kind": "main",
+   "source": "TCGASubtype Xena Subtype_DNAmeth",
+   "labelled": 181,
+   "n_all3": 179,
+   "coverage": 0.989,
+   "tier": "A",
+   "classes_all3": {
+    "low ": 73,
+    "intermediate ": 69,
+    "high ": 37
+   },
+   "dropped_lt25": {},
+   "n_final": 179,
+   "k_final": 3,
+   "size_ok": true,
+   "classes_final": {
+    "low ": 73,
+    "intermediate ": 69,
+    "high ": 37
+   },
+   "max_V": 0.0,
+   "max_V_with": null,
+   "max_V_nocorr_for_that_pair": 0.0,
+   "V_decision_depends_on_correction": false,
+   "circular": true
+  },
+  {
+   "task": "r_ucec_meth",
+   "cancer": "UCEC",
+   "class": "epigenetic",
+   "kind": "main",
+   "source": "cBioPortal ucec_tcga_pub METHYLATION_CLUSTER",
+   "labelled": 360,
+   "n_all3": 244,
+   "coverage": 0.678,
+   "tier": "B",
+   "classes_all3": {
+    "2": 69,
+    "3": 60,
+    "1": 58,
+    "4": 57
+   },
+   "dropped_lt25": {},
+   "n_final": 244,
+   "k_final": 4,
+   "size_ok": true,
+   "classes_final": {
+    "2": 69,
+    "3": 60,
+    "1": 58,
+    "4": 57
+   },
+   "max_V": 0.499,
+   "max_V_with": "ucec",
+   "max_V_nocorr_for_that_pair": 0.499,
+   "V_decision_depends_on_correction": false,
+   "circular": true
+  },
+  {
+   "task": "r_lihc_mrna",
+   "cancer": "LIHC",
+   "class": "expression",
+   "kind": "main",
+   "source": "task bank v199 LIHC:Subtype_mRNA",
+   "labelled": 186,
+   "n_all3": 182,
+   "coverage": 0.978,
+   "tier": "A",
+   "classes_all3": {
+    "1": 61,
+    "4": 50,
+    "5": 38,
+    "3": 33
+   },
+   "dropped_lt25": {},
+   "n_final": 182,
+   "k_final": 4,
+   "size_ok": true,
+   "classes_final": {
+    "1": 61,
+    "4": 50,
+    "5": 38,
+    "3": 33
+   },
+   "max_V": 0.35,
+   "max_V_with": "m_lihc_meth",
+   "max_V_nocorr_for_that_pair": 0.35,
+   "V_decision_depends_on_correction": false,
+   "circular": true
+  },
+  {
+   "task": "r_cesc_hist",
+   "cancer": "CESC",
+   "class": "expression",
+   "kind": "main",
+   "source": "cBioPortal cesc_tcga_pan_can_atlas_2018 SUBTYPE",
+   "labelled": 272,
+   "n_all3": 272,
+   "coverage": 1.0,
+   "tier": "A",
+   "classes_all3": {
+    "CESC_SquamousCarcinoma": 229,
+    "CESC_AdenoCarcinoma": 43
+   },
+   "dropped_lt25": {},
+   "n_final": 272,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "CESC_SquamousCarcinoma": 229,
+    "CESC_AdenoCarcinoma": 43
+   },
+   "max_V": 0.101,
+   "max_V_with": "f_cesc_grade",
+   "max_V_nocorr_for_that_pair": 0.114,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_paad_hist",
+   "cancer": "PAAD",
+   "class": "expression",
+   "kind": "reserve",
+   "source": "TCGA CDR Xena histological_type",
+   "labelled": 183,
+   "n_all3": 176,
+   "coverage": 0.962,
+   "tier": "A",
+   "classes_all3": {
+    "ductal": 146,
+    "other": 30
+   },
+   "dropped_lt25": {},
+   "n_final": 176,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "ductal": 146,
+    "other": 30
+   },
+   "max_V": 0.218,
+   "max_V_with": "f_paad_grade",
+   "max_V_nocorr_for_that_pair": 0.218,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_stad_lauren",
+   "cancer": "STAD",
+   "class": "expression",
+   "kind": "main",
+   "source": "cBioPortal stad_tcga_pub LAUREN_CLASS",
+   "labelled": 284,
+   "n_all3": 228,
+   "coverage": 0.803,
+   "tier": "B",
+   "classes_all3": {
+    "Intestinal": 151,
+    "Diffuse": 58,
+    "Mixed": 19
+   },
+   "dropped_lt25": {
+    "Mixed": 19
+   },
+   "n_final": 209,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "Intestinal": 151,
+    "Diffuse": 58
+   },
+   "max_V": 0.479,
+   "max_V_with": "stad",
+   "max_V_nocorr_for_that_pair": 0.479,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  },
+  {
+   "task": "r_brca_lobular",
+   "cancer": "BRCA",
+   "class": "expression",
+   "kind": "main",
+   "source": "TCGA CDR Xena histological_type",
+   "labelled": 987,
+   "n_all3": 678,
+   "coverage": 0.687,
+   "tier": "B",
+   "classes_all3": {
+    "Infiltrating Ductal Carcinoma": 502,
+    "Infiltrating Lobular Carcinoma": 176
+   },
+   "dropped_lt25": {},
+   "n_final": 678,
+   "k_final": 2,
+   "size_ok": true,
+   "classes_final": {
+    "Infiltrating Ductal Carcinoma": 502,
+    "Infiltrating Lobular Carcinoma": 176
+   },
+   "max_V": 0.397,
+   "max_V_with": "brca_tcga",
+   "max_V_nocorr_for_that_pair": 0.397,
+   "V_decision_depends_on_correction": false,
+   "circular": false
+  }
+ ],
+ "counts": {
+  "driver": 10,
+  "epigenetic": 3,
+  "expression": 5
+ },
+ "total": 18,
+ "testable": false,
+ "cancers": [
+  "BLCA",
+  "BRCA",
+  "CESC",
+  "ESCA",
+  "HNSC",
+  "LGG",
+  "LIHC",
+  "LUAD",
+  "PAAD",
+  "PRAD",
+  "SARC",
+  "STAD",
+  "UCEC"
+ ],
+ "tierB": [
+  "r_ucec_meth",
+  "r_stad_lauren",
+  "r_brca_lobular"
+ ],
+ "log": [
+  "KEEP  driver      r_hnsc_cdkn2a    tier A n 506 k 2 cov 0.979 maxV 0.221 (m_hnsc_ccnd1)",
+  "KEEP  driver      r_hnsc_sox2      tier A n 506 k 2 cov 0.979 maxV 0.32 (m_hnsc_meth)",
+  "KEEP  driver      r_blca_ccnd1     tier A n 401 k 2 cov 0.983 maxV 0.106 (m_blca_cdkn2a)",
+  "KEEP  driver      r_prad_myc       tier A n 484 k 2 cov 0.99 maxV 0.128 (prad)",
+  "KEEP  driver      r_cesc_sox2      tier A n 290 k 2 cov 0.99 maxV 0.089 (f_cesc_grade)",
+  "KEEP  driver      r_sarc_cdkn2a    tier A n 250 k 2 cov 0.988 maxV 0.191 (f_sarc_hist)",
+  "KEEP  driver      r_lgg_cdkn2a     tier A n 506 k 2 cov 0.992 maxV 0.465 (m_lgg_idh)",
+  "KEEP  driver      r_esca_cdkn2a    tier A n 180 k 2 cov 0.989 maxV 0.0 (None)",
+  "KEEP  driver      r_sarc_rb1       tier A n 250 k 2 cov 0.988 maxV 0.235 (f_sarc_hist)",
+  "KEEP  driver      r_esca_myc       tier A n 180 k 2 cov 0.989 maxV 0.024 (r_esca_cdkn2a)",
+  "DROP  driver      r_blca_mdm2      tier A class already has 10",
+  "DROP  driver      r_hnsc_myc       tier A class already has 10",
+  "DROP  driver      r_blca_rb1       tier A class already has 10",
+  "DROP  driver      r_blca_fgfr1     tier A class already has 10",
+  "DROP  driver      r_hnsc_fgfr1     tier A class already has 10",
+  "DROP  driver      r_lgg_egfr       tier A class already has 10",
+  "DROP  driver      r_sarc_cdk4      tier A class already has 10",
+  "DROP  driver      r_lihc_ccnd1     tier A class already has 10",
+  "DROP  driver      r_thca_tert      tier A class already has 10",
+  "DROP  driver      r_brca_erbb2     tier B class already has 10",
+  "DROP  driver      r_stad_erbb2     tier B class already has 10",
+  "DROP  driver      r_ucec_myc       tier B class already has 10",
+  "DROP  driver      r_lusc_sox2      tier B class already has 10",
+  "DROP  driver      r_lusc_cdkn2a    tier B class already has 10",
+  "KEEP  epigenetic  r_sarc_meth      tier A n 195 k 4 cov 1.0 maxV 0.462 (f_sarc_hist)",
+  "DROP  epigenetic  r_lgg_meth       tier A overlap: V 0.992 with m_lgg_idh",
+  "KEEP  epigenetic  r_luad_meth      tier A n 179 k 3 cov 0.989 maxV 0.0 (None)",
+  "KEEP  epigenetic  r_ucec_meth      tier B n 244 k 4 cov 0.678 maxV 0.499 (ucec)",
+  "DROP  epigenetic  r_stad_cimp      tier B overlap: V 0.827 with stad",
+  "DROP  epigenetic  r_cesc_meth      tier none size: n 0, classes 0",
+  "DROP  epigenetic  r_blca_meth      tier none size: n 0, classes 0",
+  "DROP  epigenetic  r_esca_meth      tier none size: n 0, classes 0",
+  "DROP  epigenetic  r_paad_meth      tier none size: n 0, classes 0",
+  "DROP  epigenetic  r_lusc_meth      tier none size: n 0, classes 0",
+  "DROP  epigenetic  r_brca_meth      tier none coverage 0.603 below 0.65",
+  "KEEP  expression  r_lihc_mrna      tier A n 182 k 4 cov 0.978 maxV 0.35 (m_lihc_meth)",
+  "KEEP  expression  r_cesc_hist      tier A n 272 k 2 cov 1.0 maxV 0.101 (f_cesc_grade)",
+  "DROP  expression  r_lgg_hist       tier A overlap: V 0.604 with d_lgg_codel",
+  "DROP  expression  r_lgg_mrna       tier A overlap: V 0.822 with m_lgg_idh",
+  "DROP  expression  r_blca_mrna      tier A size: n 114, classes 3",
+  "DROP  expression  r_kirp_mrna      tier A size: n 126, classes 2",
+  "KEEP  expression  r_paad_hist      tier A n 176 k 2 cov 0.962 maxV 0.218 (f_paad_grade)",
+  "DROP  expression  r_thca_braf      tier A overlap: V 0.965 with m_thca_mrna",
+  "DROP  expression  r_ucec_hist      tier B overlap: V 0.655 with ucec",
+  "KEEP  expression  r_stad_lauren    tier B n 209 k 2 cov 0.803 maxV 0.479 (stad)",
+  "KEEP  expression  r_brca_lobular   tier B n 678 k 2 cov 0.687 maxV 0.397 (brca_tcga)",
+  "DROP  expression  r_paad_mrna      tier none size: n 0, classes 0",
+  "DROP  expression  r_luad_mrna      tier none size: n 0, classes 0",
+  "DROP  expression  r_lusc_mrna      tier none size: n 26, classes 1"
+ ],
+ "V_correction_sensitive": []
+}

@@ -1,0 +1,581 @@
+{
+ "cptac3_luad": {
+  "cancer": "LUAD",
+  "cdr_patients": 519,
+  "complete_case": 451,
+  "cohort_ok": true,
+  "tasks": {
+   "t_luad_tp53": {
+    "kind": "mut",
+    "gene": "TP53",
+    "labelled_complete_case": 448,
+    "classes": {
+     "mut": 230,
+     "wt": 218
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_luad_kras": {
+    "kind": "mut",
+    "gene": "KRAS",
+    "labelled_complete_case": 448,
+    "classes": {
+     "wt": 316,
+     "mut": 132
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_luad_egfr": {
+    "kind": "mut",
+    "gene": "EGFR",
+    "labelled_complete_case": 448,
+    "classes": {
+     "wt": 391,
+     "mut": 57
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_luad_stk11": {
+    "kind": "mut",
+    "gene": "STK11",
+    "labelled_complete_case": 448,
+    "classes": {
+     "wt": 387,
+     "mut": 61
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_luad_keap1": {
+    "kind": "mut",
+    "gene": "KEAP1",
+    "labelled_complete_case": 448,
+    "classes": {
+     "wt": 369,
+     "mut": 79
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_luad_cdkn2adel": {
+    "kind": "del",
+    "gene": "CDKN2A",
+    "labelled_complete_case": 448,
+    "classes": {
+     "not": 378,
+     "del": 70
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_luad_nkx21amp": {
+    "kind": "amp",
+    "gene": "NKX2-1",
+    "labelled_complete_case": 448,
+    "classes": {
+     "not": 390,
+     "amp": 58
+    },
+    "dropped_classes_lt25": {},
+    "n": 448,
+    "k": 2,
+    "tcga_ok": true
+   }
+  }
+ },
+ "cptac3_lusc": {
+  "cancer": "LUSC",
+  "cdr_patients": 504,
+  "complete_case": 356,
+  "cohort_ok": true,
+  "tasks": {
+   "t_lusc_cdkn2adel": {
+    "kind": "del",
+    "gene": "CDKN2A",
+    "labelled_complete_case": 356,
+    "classes": {
+     "not": 263,
+     "del": 93
+    },
+    "dropped_classes_lt25": {},
+    "n": 356,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_lusc_sox2amp": {
+    "kind": "amp",
+    "gene": "SOX2",
+    "labelled_complete_case": 356,
+    "classes": {
+     "not": 221,
+     "amp": 135
+    },
+    "dropped_classes_lt25": {},
+    "n": 356,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_lusc_nfe2l2": {
+    "kind": "mut",
+    "gene": "NFE2L2",
+    "labelled_complete_case": 346,
+    "classes": {
+     "wt": 292,
+     "mut": 54
+    },
+    "dropped_classes_lt25": {},
+    "n": 346,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_lusc_kmt2d": {
+    "kind": "mut",
+    "gene": "KMT2D",
+    "labelled_complete_case": 346,
+    "classes": {
+     "wt": 270,
+     "mut": 76
+    },
+    "dropped_classes_lt25": {},
+    "n": 346,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_lusc_pik3caamp": {
+    "kind": "amp",
+    "gene": "PIK3CA",
+    "labelled_complete_case": 356,
+    "classes": {
+     "not": 229,
+     "amp": 127
+    },
+    "dropped_classes_lt25": {},
+    "n": 356,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_lusc_tp53": {
+    "kind": "mut",
+    "gene": "TP53",
+    "labelled_complete_case": 346,
+    "classes": {
+     "mut": 289,
+     "wt": 57
+    },
+    "dropped_classes_lt25": {},
+    "n": 346,
+    "k": 2,
+    "tcga_ok": true
+   }
+  }
+ },
+ "cptac3_kirc": {
+  "cancer": "KIRC",
+  "cdr_patients": 536,
+  "complete_case": 308,
+  "cohort_ok": true,
+  "tasks": {
+   "t_kirc_pbrm1": {
+    "kind": "mut",
+    "gene": "PBRM1",
+    "labelled_complete_case": 257,
+    "classes": {
+     "wt": 150,
+     "mut": 107
+    },
+    "dropped_classes_lt25": {},
+    "n": 257,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_kirc_setd2": {
+    "kind": "mut",
+    "gene": "SETD2",
+    "labelled_complete_case": 257,
+    "classes": {
+     "wt": 218,
+     "mut": 39
+    },
+    "dropped_classes_lt25": {},
+    "n": 257,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_kirc_bap1": {
+    "kind": "mut",
+    "gene": "BAP1",
+    "labelled_complete_case": 257,
+    "classes": {
+     "wt": 232,
+     "mut": 25
+    },
+    "dropped_classes_lt25": {},
+    "n": 257,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_kirc_kdm5c": {
+    "kind": "mut",
+    "gene": "KDM5C",
+    "labelled_complete_case": 257,
+    "classes": {
+     "wt": 242,
+     "mut": 15
+    },
+    "dropped_classes_lt25": {
+     "mut": 15
+    },
+    "n": 242,
+    "k": 1,
+    "tcga_ok": false
+   },
+   "t_kirc_cdkn2adel": {
+    "kind": "del",
+    "gene": "CDKN2A",
+    "labelled_complete_case": 306,
+    "classes": {
+     "not": 297,
+     "del": 9
+    },
+    "dropped_classes_lt25": {
+     "del": 9
+    },
+    "n": 297,
+    "k": 1,
+    "tcga_ok": false
+   },
+   "t_kirc_grade": {
+    "kind": "grade",
+    "gene": null,
+    "labelled_complete_case": 304,
+    "classes": {
+     "G2": 126,
+     "G3": 122,
+     "G4": 48,
+     "G1": 8
+    },
+    "dropped_classes_lt25": {
+     "G1": 8
+    },
+    "n": 296,
+    "k": 3,
+    "tcga_ok": true
+   }
+  }
+ },
+ "cptac3_gbm": {
+  "cancer": "GBM",
+  "cdr_patients": 588,
+  "complete_case": 0,
+  "cohort_ok": false,
+  "tasks": {}
+ },
+ "cptac3_skcm": {
+  "cancer": "SKCM",
+  "cdr_patients": 470,
+  "complete_case": 71,
+  "cohort_ok": false,
+  "tasks": {}
+ },
+ "cptac3_laml": {
+  "cancer": "LAML",
+  "cdr_patients": 200,
+  "complete_case": 0,
+  "cohort_ok": false,
+  "tasks": {}
+ },
+ "cptac3_ucec": {
+  "cancer": "UCEC",
+  "cdr_patients": 547,
+  "complete_case": 415,
+  "cohort_ok": true,
+  "tasks": {
+   "t_ucec_pten": {
+    "kind": "mut",
+    "gene": "PTEN",
+    "labelled_complete_case": 400,
+    "classes": {
+     "mut": 250,
+     "wt": 150
+    },
+    "dropped_classes_lt25": {},
+    "n": 400,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_ucec_tp53": {
+    "kind": "mut",
+    "gene": "TP53",
+    "labelled_complete_case": 400,
+    "classes": {
+     "wt": 242,
+     "mut": 158
+    },
+    "dropped_classes_lt25": {},
+    "n": 400,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_ucec_ctnnb1": {
+    "kind": "mut",
+    "gene": "CTNNB1",
+    "labelled_complete_case": 400,
+    "classes": {
+     "wt": 309,
+     "mut": 91
+    },
+    "dropped_classes_lt25": {},
+    "n": 400,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_ucec_arid1a": {
+    "kind": "mut",
+    "gene": "ARID1A",
+    "labelled_complete_case": 400,
+    "classes": {
+     "wt": 227,
+     "mut": 173
+    },
+    "dropped_classes_lt25": {},
+    "n": 400,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_ucec_pik3ca": {
+    "kind": "mut",
+    "gene": "PIK3CA",
+    "labelled_complete_case": 400,
+    "classes": {
+     "wt": 205,
+     "mut": 195
+    },
+    "dropped_classes_lt25": {},
+    "n": 400,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_ucec_kras": {
+    "kind": "mut",
+    "gene": "KRAS",
+    "labelled_complete_case": 400,
+    "classes": {
+     "wt": 327,
+     "mut": 73
+    },
+    "dropped_classes_lt25": {},
+    "n": 400,
+    "k": 2,
+    "tcga_ok": true
+   }
+  }
+ },
+ "cptac3_stad": {
+  "cancer": "STAD",
+  "cdr_patients": 443,
+  "complete_case": 367,
+  "cohort_ok": true,
+  "tasks": {
+   "t_stad_tp53": {
+    "kind": "mut",
+    "gene": "TP53",
+    "labelled_complete_case": 366,
+    "classes": {
+     "wt": 184,
+     "mut": 182
+    },
+    "dropped_classes_lt25": {},
+    "n": 366,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_stad_arid1a": {
+    "kind": "mut",
+    "gene": "ARID1A",
+    "labelled_complete_case": 366,
+    "classes": {
+     "wt": 275,
+     "mut": 91
+    },
+    "dropped_classes_lt25": {},
+    "n": 366,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_stad_pik3ca": {
+    "kind": "mut",
+    "gene": "PIK3CA",
+    "labelled_complete_case": 366,
+    "classes": {
+     "wt": 305,
+     "mut": 61
+    },
+    "dropped_classes_lt25": {},
+    "n": 366,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_stad_cdh1": {
+    "kind": "mut",
+    "gene": "CDH1",
+    "labelled_complete_case": 366,
+    "classes": {
+     "wt": 332,
+     "mut": 34
+    },
+    "dropped_classes_lt25": {},
+    "n": 366,
+    "k": 2,
+    "tcga_ok": true
+   }
+  }
+ },
+ "cptac3_hnsc": {
+  "cancer": "HNSC",
+  "cdr_patients": 528,
+  "complete_case": 511,
+  "cohort_ok": true,
+  "tasks": {
+   "t_hnsc_tp53": {
+    "kind": "mut",
+    "gene": "TP53",
+    "labelled_complete_case": 490,
+    "classes": {
+     "mut": 346,
+     "wt": 144
+    },
+    "dropped_classes_lt25": {},
+    "n": 490,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_hnsc_fat1": {
+    "kind": "mut",
+    "gene": "FAT1",
+    "labelled_complete_case": 490,
+    "classes": {
+     "wt": 382,
+     "mut": 108
+    },
+    "dropped_classes_lt25": {},
+    "n": 490,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_hnsc_pik3ca": {
+    "kind": "mut",
+    "gene": "PIK3CA",
+    "labelled_complete_case": 490,
+    "classes": {
+     "wt": 401,
+     "mut": 89
+    },
+    "dropped_classes_lt25": {},
+    "n": 490,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_hnsc_notch1": {
+    "kind": "mut",
+    "gene": "NOTCH1",
+    "labelled_complete_case": 490,
+    "classes": {
+     "wt": 403,
+     "mut": 87
+    },
+    "dropped_classes_lt25": {},
+    "n": 490,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_hnsc_cdkn2a": {
+    "kind": "mut",
+    "gene": "CDKN2A",
+    "labelled_complete_case": 490,
+    "classes": {
+     "wt": 388,
+     "mut": 102
+    },
+    "dropped_classes_lt25": {},
+    "n": 490,
+    "k": 2,
+    "tcga_ok": true
+   }
+  }
+ },
+ "cptac3_paad": {
+  "cancer": "PAAD",
+  "cdr_patients": 185,
+  "complete_case": 177,
+  "cohort_ok": true,
+  "tasks": {
+   "t_paad_tp53": {
+    "kind": "mut",
+    "gene": "TP53",
+    "labelled_complete_case": 169,
+    "classes": {
+     "mut": 102,
+     "wt": 67
+    },
+    "dropped_classes_lt25": {},
+    "n": 169,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_paad_smad4": {
+    "kind": "mut",
+    "gene": "SMAD4",
+    "labelled_complete_case": 169,
+    "classes": {
+     "wt": 133,
+     "mut": 36
+    },
+    "dropped_classes_lt25": {},
+    "n": 169,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_paad_kras": {
+    "kind": "mut",
+    "gene": "KRAS",
+    "labelled_complete_case": 169,
+    "classes": {
+     "mut": 110,
+     "wt": 59
+    },
+    "dropped_classes_lt25": {},
+    "n": 169,
+    "k": 2,
+    "tcga_ok": true
+   },
+   "t_paad_cdkn2a": {
+    "kind": "mut",
+    "gene": "CDKN2A",
+    "labelled_complete_case": 169,
+    "classes": {
+     "wt": 135,
+     "mut": 34
+    },
+    "dropped_classes_lt25": {},
+    "n": 169,
+    "k": 2,
+    "tcga_ok": true
+   }
+  }
+ }
+}

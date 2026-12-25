@@ -1,0 +1,193 @@
+{
+ "P1_layer_permutations": {
+  "TP53_mut": {
+   "seed": 2026,
+   "sha256": "5fb14e9c84bb5fe6b153e807fac9dc448a1864c50a2225c89e61b3fa3d9a3cc6"
+  },
+  "PIK3CA_mut": {
+   "seed": 2027,
+   "sha256": "3fa10792e8b2c7ac94d78f478d998dbaf6b05c086184fc86116506f91d9068a9"
+  },
+  "CDKN2A_del": {
+   "seed": 2028,
+   "sha256": "42219ad7c070bc04ce75c959b5b5c1107fa7926d548dd9beb45450bbfaa82715"
+  },
+  "KRAS_mut": {
+   "seed": 2029,
+   "sha256": "fae9112d8e3136227e57e1409ee0ba7a0697e1dd48b89bbd095e4db3ea6fc144"
+  },
+  "PTEN_mut": {
+   "seed": 2030,
+   "sha256": "fc37c8c1d9f3b1e29aa62befa7c2b81f76ce5b032f01e862ec5c236395cd406b"
+  },
+  "MYC_amp": {
+   "seed": 2031,
+   "sha256": "dcddc7095c247ca81cc6b3d8b69284aa73db098a41dc97c8d900f692aac4c5e2"
+  },
+  "ARID1A_mut": {
+   "seed": 2032,
+   "sha256": "b126508b5f18c5ab2d26b557dfd468f5c03f2b583c9a7ae5dc224b19356bbed3"
+  },
+  "KMT2D_mut": {
+   "seed": 2033,
+   "sha256": "92e3f111c9386d787bbdd38f99fc76ff94c423fb130a4c07a552f646b41bb788"
+  }
+ },
+ "P3_single_label_permutations": {
+  "single__BLCA__meth_u000_dense_d0__0": {
+   "seed": 2026,
+   "sha256": "5e2d33a2cb67e9d4ea811cb4de4da59621b696a947b2f734a69240ec37655815"
+  },
+  "single__BLCA__meth_u000_dense_d0__1": {
+   "seed": 2027,
+   "sha256": "1ad37d488aa8bd6b3ff39ce1ec2053249200d7d7673d5ae591f1aec12b451fb4"
+  },
+  "single__BLCA__meth_u000_dense_d0__2": {
+   "seed": 2028,
+   "sha256": "c997fdb227546e7ca8306ea16a5121adcc22d41f777c45e81e1d5ac8211e79ba"
+  },
+  "single__BLCA__meth_u000_dense_d0__3": {
+   "seed": 2029,
+   "sha256": "f8ce61451e5ac6974dcaeaef40cdbe0131435907aac2e6b7e3cbf0fdff3be7e7"
+  },
+  "single__BLCA__meth_u000_dense_d0__4": {
+   "seed": 2030,
+   "sha256": "0764fcafbe5ea6867fbb64b9a5213da9a1947aab4f3b1bfd4e3f77ad5ba6c5ac"
+  },
+  "single__BRCA__meth_u000_dense_d0__0": {
+   "seed": 2126,
+   "sha256": "85a904f7abc4941c33fcb06c0266be22edad73da2719ace7fd81ca3610a9c36c"
+  },
+  "single__BRCA__meth_u000_dense_d0__1": {
+   "seed": 2127,
+   "sha256": "9b0f410eab35d7b706f3b3ae76bd0304743bf1c31b58d4815890a33a0fe4cde1"
+  },
+  "single__BRCA__meth_u000_dense_d0__2": {
+   "seed": 2128,
+   "sha256": "7acc8eaa7bb2b482e6bde8fbfc96639a78250b2bedd9f47a22116b2062ee1f36"
+  },
+  "single__BRCA__meth_u000_dense_d0__3": {
+   "seed": 2129,
+   "sha256": "face06bb5532ace97a26e0dd94cd59b3df96b63d793643a87aeadd819a2b10b4"
+  },
+  "single__BRCA__meth_u000_dense_d0__4": {
+   "seed": 2130,
+   "sha256": "5c60cf836bd54731fa0142ee9e9557ec2f761c3f2b9e00c37bf0af1b527b39c7"
+  },
+  "single__LGG__meth_u000_dense_d0__0": {
+   "seed": 2226,
+   "sha256": "fb7e718c3685c9276d2ef12cd306145556febe9d3bcb00c2e5a87665c11f1090"
+  },
+  "single__LGG__meth_u000_dense_d0__1": {
+   "seed": 2227,
+   "sha256": "c020b7272f446a3ec6afd134a7e8466658d09e81424396b249ecd8ed84f78401"
+  },
+  "single__LGG__meth_u000_dense_d0__2": {
+   "seed": 2228,
+   "sha256": "cf8c2c4c3b7a0244f59b793958bc35c0fb33aa33b2d3ce64a6783acb2c33e592"
+  },
+  "single__LGG__meth_u000_dense_d0__3": {
+   "seed": 2229,
+   "sha256": "63227e61ce5e0e3e29924556e6aaeae66bf1d9b2c83b8e1e1c9cc01eb214eebd"
+  },
+  "single__LGG__meth_u000_dense_d0__4": {
+   "seed": 2230,
+   "sha256": "a15d3873a29068872fb954c2f4be6887a6feb59d4a522076a9e40bfc7b374163"
+  },
+  "single__LUAD__meth_u000_dense_d0__0": {
+   "seed": 2326,
+   "sha256": "601036a336dc1071d9cc219468262854993c19347105cb85db172ace23f5dbd4"
+  },
+  "single__LUAD__meth_u000_dense_d0__1": {
+   "seed": 2327,
+   "sha256": "90c7d581e34ff3bd536939ef754e1c471ed7419aabc32b8ab6d545cb02749533"
+  },
+  "single__LUAD__meth_u000_dense_d0__2": {
+   "seed": 2328,
+   "sha256": "2b9098f6522c3d059350f7b5af4d9c4e7fb64042ae16d7667eefb22c3aa2ee9d"
+  },
+  "single__LUAD__meth_u000_dense_d0__3": {
+   "seed": 2329,
+   "sha256": "af0decdf2f5d0aad3b3cdf34099d16c710f19558a2c1efdfd4ed135729b28eee"
+  },
+  "single__LUAD__meth_u000_dense_d0__4": {
+   "seed": 2330,
+   "sha256": "348e5225cf93a0b73d71407ee9f1d6ca8bd97384ceacc78f9affb72248e3532f"
+  },
+  "single__PRAD__meth_u000_dense_d0__0": {
+   "seed": 2426,
+   "sha256": "9f58a769acc2296b6510b4d877960d8236e14f8c2947c333c606e87c93e211a5"
+  },
+  "single__PRAD__meth_u000_dense_d0__1": {
+   "seed": 2427,
+   "sha256": "5afe687e31acc855aa656cc8bbcb739333adc22b1e347cfe1afafbcadfeb0769"
+  },
+  "single__PRAD__meth_u000_dense_d0__2": {
+   "seed": 2428,
+   "sha256": "6631f16c2633cfe5468236e281da532fd90a8e8b3887353abb5cc4dc742ec320"
+  },
+  "single__PRAD__meth_u000_dense_d0__3": {
+   "seed": 2429,
+   "sha256": "210c030a1540281d3777af42e0ff751798dfcda8120e85dfa5a7279e3e982beb"
+  },
+  "single__PRAD__meth_u000_dense_d0__4": {
+   "seed": 2430,
+   "sha256": "d97b0429e14f1dec82743a020004654e3b0a46392ab667f202bf1ebfc74b663d"
+  },
+  "single__THCA__meth_u000_dense_d0__0": {
+   "seed": 2526,
+   "sha256": "58ffc05723efa17dba08fc8d0bfc20c3d1302d474e029bcf49b61204c144e374"
+  },
+  "single__THCA__meth_u000_dense_d0__1": {
+   "seed": 2527,
+   "sha256": "6c7d30de2b596c919ececa76ddd9efead177f1ab503584499bccccdfa85276ae"
+  },
+  "single__THCA__meth_u000_dense_d0__2": {
+   "seed": 2528,
+   "sha256": "b8d80f42d7007f0c804c09e5d36285d9d679c079219b782a3ae652bb2604b1c9"
+  },
+  "single__THCA__meth_u000_dense_d0__3": {
+   "seed": 2529,
+   "sha256": "400c5fda85dd7d6feb9ef313b215caa81f2b5c033a9a9d46818c044b55de5f91"
+  },
+  "single__THCA__meth_u000_dense_d0__4": {
+   "seed": 2530,
+   "sha256": "01ed5cc2d3df052d5f30b5c1cfcf1abc5e812c0db490367b0214caf8848658d3"
+  },
+  "single__UCEC__meth_u000_dense_d0__0": {
+   "seed": 2626,
+   "sha256": "e923821a2b91a0dd67fe92a395d0447e8dea4db552b943abf2408aceff2943b0"
+  },
+  "single__UCEC__meth_u000_dense_d0__1": {
+   "seed": 2627,
+   "sha256": "ae90e28ae5ce370634212325babed9fbc2c8e395bcf7e11dcfbb08e62ecb1a54"
+  },
+  "single__UCEC__meth_u000_dense_d0__2": {
+   "seed": 2628,
+   "sha256": "151b8f538c188dac34e0cde7224600a600c5d08a52f3460403568169cef18ec6"
+  },
+  "single__UCEC__meth_u000_dense_d0__3": {
+   "seed": 2629,
+   "sha256": "90eacd120d8650c6bdda3cd3da4c0b8716f048f72867a46a5b58a7ac1317d206"
+  },
+  "single__UCEC__meth_u000_dense_d0__4": {
+   "seed": 2630,
+   "sha256": "675b22de6c03fe763c640090457a7489a11f32a3226e3ff5b854b2cbad6b70e2"
+  }
+ },
+ "P3_pooled_label_permutations": {
+  "TP53_mut__0": {
+   "seed": 2526,
+   "sha256": "62bd288a74dfcde0d2888d6a6638ce4c860a4d3f7dbd9770fe892a17172ceda6"
+  },
+  "TP53_mut__1": {
+   "seed": 2527,
+   "sha256": "f99e8cd748b7d771e4ee2391da11ce32b25981a116358e2e0aca9ba92fdc52f8"
+  },
+  "TP53_mut__2": {
+   "seed": 2528,
+   "sha256": "61461701abdd117e5f0a561c68bfeafe7657b39a152db1f3f267fb3b63ecf20b"
+  }
+ },
+ "npz_sha256": "3b8277f4a1374625db83964323e824c3b7b6918c26de0ad9574f65f731f6ea2d"
+}

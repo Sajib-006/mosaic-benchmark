@@ -1,0 +1,99 @@
+p_Thyroid Papillary Carcinoma - Classical/usual,p_Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned),p_Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features),dataset,fold,method,idx,truth
+0.95753163,0.03529023,0.0071780803,f_thca_hist,5,mmdynamics,4,Thyroid Papillary Carcinoma - Classical/usual
+0.94745004,0.0006169862,0.05193294,f_thca_hist,5,mmdynamics,8,Thyroid Papillary Carcinoma - Classical/usual
+0.98768175,0.0012916469,0.011026658,f_thca_hist,5,mmdynamics,12,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.0,0.0,1.0,f_thca_hist,5,mmdynamics,16,Thyroid Papillary Carcinoma - Classical/usual
+0.7870629,0.21250752,0.00042962132,f_thca_hist,5,mmdynamics,22,Thyroid Papillary Carcinoma - Classical/usual
+0.61356515,0.018143058,0.36829183,f_thca_hist,5,mmdynamics,23,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.068803884,0.9299281,0.0012680358,f_thca_hist,5,mmdynamics,27,Thyroid Papillary Carcinoma - Classical/usual
+0.004479569,0.99545455,6.583544e-05,f_thca_hist,5,mmdynamics,29,Thyroid Papillary Carcinoma - Classical/usual
+0.9963091,0.0010205191,0.0026703747,f_thca_hist,5,mmdynamics,34,Thyroid Papillary Carcinoma - Classical/usual
+0.18021847,0.81891376,0.00086771714,f_thca_hist,5,mmdynamics,41,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.8944866,0.09858551,0.0069279014,f_thca_hist,5,mmdynamics,48,Thyroid Papillary Carcinoma - Classical/usual
+0.9841834,0.014959628,0.0008570036,f_thca_hist,5,mmdynamics,49,Thyroid Papillary Carcinoma - Classical/usual
+0.06290279,0.93642247,0.00067473867,f_thca_hist,5,mmdynamics,55,Thyroid Papillary Carcinoma - Classical/usual
+0.9731365,0.00116058,0.025702897,f_thca_hist,5,mmdynamics,68,Thyroid Papillary Carcinoma - Classical/usual
+0.5846132,0.41505027,0.00033656057,f_thca_hist,5,mmdynamics,79,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.9774775,0.004775958,0.017746573,f_thca_hist,5,mmdynamics,81,Thyroid Papillary Carcinoma - Classical/usual
+0.80163187,0.0028467828,0.19552135,f_thca_hist,5,mmdynamics,85,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.9977829,0.00050196104,0.0017151526,f_thca_hist,5,mmdynamics,86,Thyroid Papillary Carcinoma - Classical/usual
+0.9943936,2.425635e-05,0.005582103,f_thca_hist,5,mmdynamics,90,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.996536,0.00089992775,0.002564119,f_thca_hist,5,mmdynamics,96,Thyroid Papillary Carcinoma - Classical/usual
+0.4744084,0.024296734,0.5012949,f_thca_hist,5,mmdynamics,104,Thyroid Papillary Carcinoma - Classical/usual
+0.9704304,0.0017730416,0.02779656,f_thca_hist,5,mmdynamics,109,Thyroid Papillary Carcinoma - Classical/usual
+0.9741745,0.0005609768,0.0252644,f_thca_hist,5,mmdynamics,113,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.7299972,0.26426855,0.0057342416,f_thca_hist,5,mmdynamics,116,Thyroid Papillary Carcinoma - Classical/usual
+0.9914629,0.00041260826,0.008124441,f_thca_hist,5,mmdynamics,118,Thyroid Papillary Carcinoma - Classical/usual
+0.97217786,0.005327308,0.022494776,f_thca_hist,5,mmdynamics,126,Thyroid Papillary Carcinoma - Classical/usual
+0.99535537,0.0012896851,0.003354941,f_thca_hist,5,mmdynamics,139,Thyroid Papillary Carcinoma - Classical/usual
+0.57623005,0.0051027155,0.41866723,f_thca_hist,5,mmdynamics,140,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.9804135,0.0039199353,0.015666572,f_thca_hist,5,mmdynamics,152,Thyroid Papillary Carcinoma - Classical/usual
+0.94104797,0.058161482,0.0007905762,f_thca_hist,5,mmdynamics,154,Thyroid Papillary Carcinoma - Classical/usual
+0.6812345,0.08124473,0.2375208,f_thca_hist,5,mmdynamics,156,Thyroid Papillary Carcinoma - Tall Cell (>= 50% tall cell features)
+0.9770372,0.0008590395,0.02210366,f_thca_hist,5,mmdynamics,160,Thyroid Papillary Carcinoma - Classical/usual
+0.8902457,0.024847874,0.084906384,f_thca_hist,5,mmdynamics,170,Thyroid Papillary Carcinoma - Classical/usual
+0.8258271,0.007864414,0.16630854,f_thca_hist,5,mmdynamics,178,Thyroid Papillary Carcinoma - Classical/usual
+0.8557131,0.0044348403,0.13985202,f_thca_hist,5,mmdynamics,183,Thyroid Papillary Carcinoma - Classical/usual
+0.99959093,0.00035429787,5.479949e-05,f_thca_hist,5,mmdynamics,188,Thyroid Papillary Carcinoma - Classical/usual
+0.8940122,0.0472537,0.058734074,f_thca_hist,5,mmdynamics,191,Thyroid Papillary Carcinoma - Classical/usual
+0.9998504,4.3513337e-05,0.00010610829,f_thca_hist,5,mmdynamics,199,Thyroid Papillary Carcinoma - Classical/usual
+0.73218316,0.001640046,0.2661768,f_thca_hist,5,mmdynamics,201,Thyroid Papillary Carcinoma - Classical/usual
+0.9990326,2.5540388e-05,0.0009419627,f_thca_hist,5,mmdynamics,203,Thyroid Papillary Carcinoma - Classical/usual
+0.9993241,0.0004890863,0.000186777,f_thca_hist,5,mmdynamics,204,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.9998252,6.030274e-06,0.00016876723,f_thca_hist,5,mmdynamics,205,Thyroid Papillary Carcinoma - Classical/usual
+0.5178383,0.48205158,0.00011011852,f_thca_hist,5,mmdynamics,209,Thyroid Papillary Carcinoma - Classical/usual
+0.9375157,0.062417563,6.6759996e-05,f_thca_hist,5,mmdynamics,214,Thyroid Papillary Carcinoma - Classical/usual
+0.99149525,0.0032944747,0.0052102585,f_thca_hist,5,mmdynamics,215,Thyroid Papillary Carcinoma - Classical/usual
+0.9498183,0.00341351,0.04676828,f_thca_hist,5,mmdynamics,216,Thyroid Papillary Carcinoma - Classical/usual
+0.9663794,0.0044964585,0.02912421,f_thca_hist,5,mmdynamics,219,Thyroid Papillary Carcinoma - Classical/usual
+0.8911292,0.108200796,0.0006699611,f_thca_hist,5,mmdynamics,220,Thyroid Papillary Carcinoma - Classical/usual
+0.9982836,5.177614e-05,0.0016646105,f_thca_hist,5,mmdynamics,231,Thyroid Papillary Carcinoma - Classical/usual
+0.9986971,0.0004659396,0.00083696865,f_thca_hist,5,mmdynamics,232,Thyroid Papillary Carcinoma - Classical/usual
+0.78446984,0.21008252,0.0054477174,f_thca_hist,5,mmdynamics,236,Thyroid Papillary Carcinoma - Classical/usual
+0.9866384,0.0069102757,0.0064512775,f_thca_hist,5,mmdynamics,239,Thyroid Papillary Carcinoma - Classical/usual
+0.31254113,0.0022751077,0.6851838,f_thca_hist,5,mmdynamics,240,Thyroid Papillary Carcinoma - Classical/usual
+0.98494303,0.014526823,0.0005301557,f_thca_hist,5,mmdynamics,241,Thyroid Papillary Carcinoma - Classical/usual
+0.9964354,0.0019723652,0.0015922012,f_thca_hist,5,mmdynamics,244,Thyroid Papillary Carcinoma - Classical/usual
+0.9986985,0.0004855179,0.00081595813,f_thca_hist,5,mmdynamics,246,Thyroid Papillary Carcinoma - Classical/usual
+0.9991566,9.568357e-05,0.00074778334,f_thca_hist,5,mmdynamics,247,Thyroid Papillary Carcinoma - Classical/usual
+0.07931206,0.9203875,0.00030042863,f_thca_hist,5,mmdynamics,248,Thyroid Papillary Carcinoma - Classical/usual
+0.99958926,1.5278029e-05,0.00039543587,f_thca_hist,5,mmdynamics,252,Thyroid Papillary Carcinoma - Classical/usual
+0.7541587,0.24211782,0.0037234677,f_thca_hist,5,mmdynamics,259,Thyroid Papillary Carcinoma - Classical/usual
+0.32103223,0.6777798,0.0011880139,f_thca_hist,5,mmdynamics,271,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.0015273457,0.99845815,1.4458502e-05,f_thca_hist,5,mmdynamics,278,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.8200683,0.17837402,0.0015576747,f_thca_hist,5,mmdynamics,287,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.0023789092,0.9975712,4.986198e-05,f_thca_hist,5,mmdynamics,290,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.99556774,0.0026008831,0.0018313973,f_thca_hist,5,mmdynamics,296,Thyroid Papillary Carcinoma - Classical/usual
+0.8737475,0.1259909,0.00026155676,f_thca_hist,5,mmdynamics,299,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.12993464,0.8695116,0.000553729,f_thca_hist,5,mmdynamics,304,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.82404494,0.11796236,0.05799268,f_thca_hist,5,mmdynamics,305,Thyroid Papillary Carcinoma - Classical/usual
+0.9372268,0.0001369203,0.06263633,f_thca_hist,5,mmdynamics,319,Thyroid Papillary Carcinoma - Classical/usual
+0.003984162,0.9957866,0.0002291881,f_thca_hist,5,mmdynamics,323,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.07046672,0.92942387,0.00010936375,f_thca_hist,5,mmdynamics,332,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.004614876,0.9953329,5.2269486e-05,f_thca_hist,5,mmdynamics,333,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.9704241,0.01639992,0.013176047,f_thca_hist,5,mmdynamics,336,Thyroid Papillary Carcinoma - Classical/usual
+0.95630425,0.042172257,0.0015235503,f_thca_hist,5,mmdynamics,356,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.091087274,0.9085648,0.00034793437,f_thca_hist,5,mmdynamics,358,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.99868757,0.00030670286,0.0010058117,f_thca_hist,5,mmdynamics,359,Thyroid Papillary Carcinoma - Classical/usual
+0.9992101,0.0004213018,0.00036849597,f_thca_hist,5,mmdynamics,362,Thyroid Papillary Carcinoma - Classical/usual
+0.9926704,0.003026437,0.004303123,f_thca_hist,5,mmdynamics,373,Thyroid Papillary Carcinoma - Classical/usual
+0.99203086,5.810461e-06,0.007963381,f_thca_hist,5,mmdynamics,376,Thyroid Papillary Carcinoma - Classical/usual
+0.9585103,0.041172184,0.00031757317,f_thca_hist,5,mmdynamics,386,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.19397463,0.8053172,0.0007081606,f_thca_hist,5,mmdynamics,394,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.71787965,0.010914084,0.2712063,f_thca_hist,5,mmdynamics,395,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.95358443,0.024897097,0.021518435,f_thca_hist,5,mmdynamics,409,Thyroid Papillary Carcinoma - Classical/usual
+0.84757096,0.14525983,0.007169154,f_thca_hist,5,mmdynamics,411,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.49540037,0.50312245,0.0014772105,f_thca_hist,5,mmdynamics,421,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.9979558,0.00033512092,0.0017090783,f_thca_hist,5,mmdynamics,425,Thyroid Papillary Carcinoma - Classical/usual
+0.98909163,0.008306288,0.0026020217,f_thca_hist,5,mmdynamics,426,Thyroid Papillary Carcinoma - Classical/usual
+0.4133649,0.03344458,0.5531906,f_thca_hist,5,mmdynamics,428,Thyroid Papillary Carcinoma - Classical/usual
+0.36779028,0.6322055,4.2664606e-06,f_thca_hist,5,mmdynamics,429,Thyroid Papillary Carcinoma - Classical/usual
+0.9980813,8.874443e-05,0.0018298645,f_thca_hist,5,mmdynamics,441,Thyroid Papillary Carcinoma - Classical/usual
+0.9329742,0.00039928386,0.066626504,f_thca_hist,5,mmdynamics,444,Thyroid Papillary Carcinoma - Classical/usual
+0.9622135,0.037511263,0.000275315,f_thca_hist,5,mmdynamics,446,Thyroid Papillary Carcinoma - Follicular (>= 99% follicular patterned)
+0.91709566,0.003806434,0.07909792,f_thca_hist,5,mmdynamics,448,Thyroid Papillary Carcinoma - Classical/usual
+0.99956936,2.3949156e-05,0.00040673607,f_thca_hist,5,mmdynamics,451,Thyroid Papillary Carcinoma - Classical/usual
+0.9971648,0.001249905,0.0015852654,f_thca_hist,5,mmdynamics,464,Thyroid Papillary Carcinoma - Classical/usual
+0.9353661,0.025951702,0.038682133,f_thca_hist,5,mmdynamics,473,Thyroid Papillary Carcinoma - Classical/usual
+0.9966877,0.0025170066,0.0007953799,f_thca_hist,5,mmdynamics,481,Thyroid Papillary Carcinoma - Classical/usual
+0.31800884,0.68158126,0.00040990062,f_thca_hist,5,mmdynamics,488,Thyroid Papillary Carcinoma - Classical/usual

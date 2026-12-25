@@ -1,0 +1,234 @@
+{
+ "acrg__r_stad_grade": {
+  "mrna": {
+   "tcga_features": 19076,
+   "shared": 15565,
+   "max_corr_scaled_literal": 0.9616361856460571,
+   "max_corr_outside_vs_tcga": 0.7356736660003662
+  }
+ },
+ "acrg__r_stad_lauren": {
+  "mrna": {
+   "tcga_features": 19076,
+   "shared": 15565,
+   "max_corr_scaled_literal": 0.9633129835128784,
+   "max_corr_outside_vs_tcga": 0.7232646346092224
+  }
+ },
+ "acrg__stad": {
+  "mrna": {
+   "tcga_features": 19076,
+   "shared": 15565,
+   "max_corr_scaled_literal": 0.9620741009712219,
+   "max_corr_outside_vs_tcga": 0.732698917388916
+  }
+ },
+ "cgga__d_lgg_codel": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 15725,
+   "max_corr_scaled_literal": 0.9828513264656067,
+   "max_corr_outside_vs_tcga": 0.8101740479469299
+  }
+ },
+ "cgga__lgg": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 15725,
+   "max_corr_scaled_literal": 0.9828625917434692,
+   "max_corr_outside_vs_tcga": 0.809756338596344
+  }
+ },
+ "cgga__m_lgg_idh": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 15725,
+   "max_corr_scaled_literal": 0.9828526377677917,
+   "max_corr_outside_vs_tcga": 0.8096485137939453
+  }
+ },
+ "cptac2_colon__coadread": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9799801111221313,
+   "max_corr_outside_vs_tcga": 0.5981471538543701
+  }
+ },
+ "cptac3_hnsc__m_hnsc_ccnd1": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9804313778877258,
+   "max_corr_outside_vs_tcga": 0.5810438394546509
+  },
+  "meth": {
+   "tcga_features": 395466,
+   "shared": 320529
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 629
+  }
+ },
+ "cptac3_hnsc__m_hnsc_grade": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9806035161018372,
+   "max_corr_outside_vs_tcga": 0.581341564655304
+  },
+  "meth": {
+   "tcga_features": 395450,
+   "shared": 320528
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 629
+  }
+ },
+ "cptac3_hnsc__r_hnsc_cdkn2a": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9804313778877258,
+   "max_corr_outside_vs_tcga": 0.5810438394546509
+  },
+  "meth": {
+   "tcga_features": 395466,
+   "shared": 320529
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 629
+  }
+ },
+ "cptac3_hnsc__r_hnsc_sox2": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9804313778877258,
+   "max_corr_outside_vs_tcga": 0.5810438394546509
+  },
+  "meth": {
+   "tcga_features": 395466,
+   "shared": 320529
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 629
+  }
+ },
+ "cptac3_paad__d_paad_cdkn2a": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9791088700294495,
+   "max_corr_outside_vs_tcga": 0.6347319483757019
+  },
+  "meth": {
+   "tcga_features": 393948,
+   "shared": 282715
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 629
+  }
+ },
+ "cptac3_paad__f_paad_grade": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 17407,
+   "max_corr_scaled_literal": 0.9794402718544006,
+   "max_corr_outside_vs_tcga": 0.6359243392944336
+  },
+  "meth": {
+   "tcga_features": 394017,
+   "shared": 282715
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 629
+  }
+ },
+ "cptac3_stad__r_stad_grade": {
+  "mrna": {
+   "tcga_features": 19076,
+   "shared": 16180,
+   "max_corr_scaled_literal": 0.9678134918212891,
+   "max_corr_outside_vs_tcga": 0.76496821641922
+  },
+  "meth": {
+   "tcga_features": 394699,
+   "shared": 327769
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 636
+  }
+ },
+ "cptac3_stad__stad": {
+  "mrna": {
+   "tcga_features": 19076,
+   "shared": 16180,
+   "max_corr_scaled_literal": 0.9705358147621155,
+   "max_corr_outside_vs_tcga": 0.7941609025001526
+  },
+  "meth": {
+   "tcga_features": 394662,
+   "shared": 327765
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 636
+  }
+ },
+ "cptac3_ucec__r_ucec_grade": {
+  "mrna": {
+   "tcga_features": 17507,
+   "shared": 14951,
+   "max_corr_scaled_literal": 0.9603286981582642,
+   "max_corr_outside_vs_tcga": 0.6138728260993958
+  },
+  "meth": {
+   "tcga_features": 395563,
+   "shared": 315656
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 631
+  }
+ },
+ "cptac3_ucec__ucec": {
+  "mrna": {
+   "tcga_features": 17507,
+   "shared": 14951,
+   "max_corr_scaled_literal": 0.9601228833198547,
+   "max_corr_outside_vs_tcga": 0.605302095413208
+  },
+  "meth": {
+   "tcga_features": 395558,
+   "shared": 315655
+  },
+  "mirna": {
+   "tcga_features": 743,
+   "shared": 631
+  }
+ },
+ "gse39582__coadread": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 16041,
+   "max_corr_scaled_literal": 0.9763678908348083,
+   "max_corr_outside_vs_tcga": 0.6466312408447266
+  }
+ },
+ "metabric__r_brca_lobular": {
+  "mrna": {
+   "tcga_features": 20531,
+   "shared": 16885,
+   "max_corr_scaled_literal": 0.9722340703010559,
+   "max_corr_outside_vs_tcga": 0.6401189565658569
+  }
+ }
+}

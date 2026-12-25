@@ -1,0 +1,25 @@
+{
+ "arm": "cptac",
+ "size": 300,
+ "label": "cptac__all__prot_u000_dense_d0",
+ "train": 300,
+ "test": 205,
+ "cpus": 16,
+ "rows": {
+  "prefilter": 1.9,
+  "MRNA": 8.6,
+  "ENET_M": 7.5,
+  "L2C_M": 2.0,
+  "total_M": 21.1,
+  "LE+late_stack": 5.4,
+  "ENET": 21.3,
+  "L2C": 3.7,
+  "total_F": 32.3,
+  "XGB_M": 23.7,
+  "total_M_xgb": 25.4,
+  "XGB": 78.0,
+  "total_F_xgb": 79.8
+ },
+ "peak_rss_gb": 1.7,
+ "wall_s": 158.6
+}

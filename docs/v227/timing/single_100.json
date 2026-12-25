@@ -1,0 +1,25 @@
+{
+ "arm": "single",
+ "size": 100,
+ "label": "single__BRCA__meth_u000_dense_d0",
+ "train": 100,
+ "test": 122,
+ "cpus": 16,
+ "rows": {
+  "prefilter": 0.6,
+  "MRNA": 14.9,
+  "ENET_M": 8.6,
+  "L2C_M": 1.4,
+  "total_M": 25.6,
+  "LE+late_stack": 3.6,
+  "ENET": 9.5,
+  "L2C": 2.3,
+  "total_F": 16.1,
+  "XGB_M": 2.8,
+  "total_M_xgb": 3.5,
+  "XGB": 8.7,
+  "total_F_xgb": 9.4
+ },
+ "peak_rss_gb": 2.2,
+ "wall_s": 57.7
+}

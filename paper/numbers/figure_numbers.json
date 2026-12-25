@@ -1,0 +1,21 @@
+{
+ "inner_cv_pick": "0.0107",
+ "outside_p": "0.44",
+ "rho_mr": "$-$0.82",
+ "rho_rp": "0.76",
+ "rho_mp": "$-$0.72",
+ "well_n": 22,
+ "cohort_counts": {
+  "cptac3_luad": 6,
+  "cptac3_ucec": 6,
+  "cptac3_lusc": 4,
+  "cptac3_kirc": 4,
+  "cptac3_paad": 4,
+  "cptac3_stad": 3,
+  "cptac3_hnsc": 3
+ },
+ "ten_n": 10,
+ "tier_n": 9,
+ "tier_coh": 5,
+ "wd_tasks": 16
+}

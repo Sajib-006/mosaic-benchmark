@@ -1,0 +1,10 @@
+# v227 step 0 input files. sha256, path under data/raw, bytes. Same value on Deepmed2 and on ARC unless noted.
+a00532ec86af8c07630c618f10f6277f09c484d0a9c17db5901edf95c7714b38  bench_v192/xena/EB++AdjustPANCAN_IlluminaHiSeq_RNASeqV2.geneExp.xena.gz  331000731  both match the stored value
+9708a1d64be61267373077df5bfcb350757e4cd4291fafe04b97a2b4e8fc45c6  bench_v192/xena/pancanMiRs_EBadjOnProtocolPlatformWithoutRepsWithUnCorrectMiRs_08_04_16.xena.gz  10944889  both match the stored value
+f7561ba9b9f9d2ef7abc4f2dcc4f13304ef5b76659dc9809db81dac2dd32d9f1  bench_v192/xena/pancan_meth450.xena.gz  14176577895  both servers, md5 bcbea2d0b8fe6b61504fcc2eec00ce38 (no earlier stored value)
+06246573836865589134bd9424189f81b0d9fb436fcbf5e72024225442c400de  v223/tcga/TCGA-RPPA-pancan-clean.txt  18901234  both match the stored value, md5 matches the GDC
+cb0caa0e3a80a24cc4ccaaacc95c690a4032cc87c8ac78519a5b33f3aa3f6b81  v223/tcga/mc3.v0.2.8.PUBLIC.maf.gz  753339089  both match the stored value, md5 639ad8f8386e98dacc22e439188aa8fa matches the GDC (ARC copy downloaded again in step 0)
+e3190253ccb55f9f5ccc558b7f994577b2e90c2ee306814231b7d5f077364deb  v223/tcga/merged_sample_quality_annotations.tsv  8463670  both servers, md5 05ddd2270fb1fb24fbdc2fe9bf7384e5 matches the GDC
+ea594c0fbb6731477c7ac511fab449ca9c38b0d42d269591ed9f5c4090e75a5a  v223/tcga/TCGA-CDR-SupplementalTableS1.xlsx  2945129  both servers, md5 a4591b2dcee39591f59e5e25a6ce75fa matches the GDC
+2385dbf568458ae943c51b6f29b1e933ebb5b83acb03e783cb89ccaf241abfb1  v227/all_thresholded.by_genes_whitelisted.tsv (Deepmed2) and v223/tcga/all_thresholded.by_genes_whitelisted.tsv (ARC)  588903032  md5 6d983890c5693a556621142eead3d3bb matches the GDC. Downloaded again in step 0
+3544b829efd41aa468705bbde5c740f562980ea0c11e44c2c321c116c78a66cc  v223/tcga/all_thresholded.by_genes_whitelisted.tsv (Deepmed2, OLD, DO NOT USE)  569424512  md5 a534aa34307069a3dba02e1b8752159a. Cut off in the middle of a row

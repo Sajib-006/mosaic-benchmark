@@ -1,0 +1,9 @@
+design,round,rule_that_stopped_it,detail
+P3-X ensemble,v208,safety rule,3 of 11 held-out sets more than 0.015 below late fusion
+PaD,v210,safety rule,3 of 10 sets more than 0.030 below late fusion
+ARB-LST,v211,screen rule at stage 1,stopped on the 10 old sets
+QAGG,v211,safety rule,coadread more than 0.010 below late fusion
+EBSEL,v211,safety rule,coadread more than 0.015 below late fusion
+DFF,v213,safety rule,brca_tcga and stad more than 0.010 below late fusion
+BRM,v214,safety rule,failed on 2 tasks
+DoseSplit,v215,gain rule,ahead on 2 of 7 tasks and 6 of 10 were needed

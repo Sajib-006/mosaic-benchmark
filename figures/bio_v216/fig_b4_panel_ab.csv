@@ -1,0 +1,33 @@
+task,n_methods,methods,n_tumors,n_shared,table,status,odds_ratio,p,flag_rate_shared,flag_rate_other,pass_task
+d_blca_e2f3,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,401,15,"[[12, 3], [181, 205]]",tested,4.530386740331492,0.0158193367505797,0.8,0.4689119170984456,False
+d_hnsc_egfr,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,506,10,"[[4, 6], [302, 194]]",tested,0.4282560706401766,0.2037663189823828,0.4,0.6088709677419355,False
+d_lgg_codel,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,502,4,"[[4, 0], [164, 334]]",NOT TESTABLE (fewer than 8 shared errors),,,,,
+d_lihc_8p,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,301,6,"[[4, 2], [131, 164]]",NOT TESTABLE (fewer than 8 shared errors),,,,,
+d_paad_cdkn2a,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,176,18,"[[16, 2], [69, 89]]",tested,10.318840579710145,0.000272718097235,0.8888888888888888,0.4367088607594936,True
+d_prad_rb1,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,484,27,"[[22, 5], [226, 231]]",tested,4.497345132743363,0.0012233796275715,0.8148148148148148,0.4945295404814004,True
+f_blca_tp53,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,402,35,"[[28, 7], [159, 208]]",tested,5.232704402515723,2.977978894175197e-05,0.8,0.4332425068119891,True
+f_cesc_grade,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,244,62,"[[53, 9], [57, 125]]",tested,12.914230019493177,8.313336400464608e-14,0.8548387096774194,0.3131868131868132,True
+f_cesc_pik3ca,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,278,41,"[[32, 9], [98, 139]]",tested,5.043083900226757,1.4469505065164282e-05,0.7804878048780488,0.4135021097046413,True
+f_lihc_cna,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,167,30,"[[24, 6], [44, 93]]",tested,8.454545454545455,2.2210140712715417e-06,0.8,0.3211678832116788,True
+f_lihc_grade,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,346,107,"[[94, 13], [110, 129]]",tested,8.47972027972028,2.3777407673490172e-14,0.8785046728971962,0.4602510460251046,True
+f_paad_grade,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,173,55,"[[44, 11], [57, 61]]",tested,4.280701754385965,6.918400283407973e-05,0.8,0.4830508474576271,True
+f_paad_tp53,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,169,19,"[[19, 0], [54, 96]]",tested,inf,2.591558739031629e-08,1.0,0.36,True
+f_sarc_hist,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,230,34,"[[30, 4], [55, 141]]",tested,19.227272727272727,3.0046191360609027e-11,0.8823529411764706,0.2806122448979591,True
+f_sarc_tp53,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,231,37,"[[36, 1], [62, 132]]",tested,76.64516129032258,1.107010680158635e-14,0.972972972972973,0.3195876288659793,True
+f_thca_cna,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,470,49,"[[44, 5], [183, 238]]",tested,11.444808743169398,1.6102422869612727e-10,0.8979591836734694,0.4346793349168646,True
+f_thca_hist,9,cmgl;enet_concat;l2_concat;late_equal;late_stack;mmdynamics;mrna_only_lr;svm_rbf;xgboost,489,62,"[[44, 18], [223, 204]]",tested,2.2361733931240657,0.0061567580822305,0.7096774193548387,0.522248243559719,True
+m_blca_cdkn2a,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,401,15,"[[13, 2], [163, 223]]",tested,8.892638036809815,0.0008167172363583,0.8666666666666667,0.422279792746114,True
+m_blca_pap,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,399,73,"[[60, 13], [117, 209]]",tested,8.24457593688363,4.752071873793506e-13,0.821917808219178,0.3588957055214724,True
+m_hnsc_ccnd1,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,506,14,"[[11, 3], [235, 257]]",tested,4.009929078014184,0.0289479186719513,0.7857142857142857,0.4776422764227642,False
+m_hnsc_grade,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,483,111,"[[85, 26], [230, 142]]",tested,2.0183946488294318,0.0044348818587656,0.7657657657657657,0.6182795698924731,True
+m_hnsc_meth,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,276,18,"[[12, 6], [118, 140]]",tested,2.3728813559322037,0.0936579634560179,0.6666666666666666,0.4573643410852713,False
+m_kirp_type,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,152,29,"[[27, 2], [26, 97]]",tested,50.36538461538461,3.9413603147852925e-13,0.9310344827586208,0.2113821138211382,True
+m_lgg_idh,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,506,0,"[[0, 0], [159, 347]]",NOT TESTABLE (fewer than 8 shared errors),,,,,
+m_lgg_tert,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,291,12,"[[11, 1], [79, 200]]",tested,27.848101265822784,1.4118203568184109e-05,0.9166666666666666,0.2831541218637993,True
+m_lihc_meth,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,189,13,"[[11, 2], [64, 112]]",tested,9.625,0.0008382099512657,0.8461538461538461,0.3636363636363636,True
+m_lihc_myc,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,357,22,"[[18, 4], [171, 164]]",tested,4.315789473684211,0.0068980645795644,0.8181818181818182,0.5104477611940299,True
+m_pcpg_meth,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,173,11,"[[10, 1], [41, 121]]",tested,29.51219512195122,2.1354174130050523e-05,0.9090909090909092,0.2530864197530864,True
+m_prad_gleason,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,489,98,"[[83, 15], [162, 229]]",tested,7.821810699588477,3.979039645133921e-15,0.8469387755102041,0.4143222506393862,True
+m_prad_pten,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,484,27,"[[24, 3], [196, 261]]",tested,10.653061224489797,2.842267936643399e-06,0.8888888888888888,0.4288840262582057,True
+m_thca_meth,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,489,27,"[[25, 2], [175, 287]]",tested,20.5,1.0914410458220281e-08,0.925925925925926,0.3787878787878788,True
+m_thca_mrna,7,enet_concat;l2_concat;late_equal;late_stack;mrna_only_lr;svm_rbf;xgboost,477,33,"[[32, 1], [99, 345]]",tested,111.51515151515152,1.3189487790868004e-18,0.9696969696969696,0.2229729729729729,True

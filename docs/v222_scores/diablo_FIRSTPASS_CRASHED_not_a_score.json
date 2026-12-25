@@ -1,0 +1,10 @@
+{
+ "n_tasks": 42,
+ "mean_ratio_best_simple": 0.3285756520310451,
+ "mean_ratio_le": 0.3319073008990013,
+ "best_on": 0,
+ "max_fold_sec": 96.21466255187988,
+ "failed_folds": 359,
+ "verdict": "DIABLO ADDS NOTHING",
+ "kill_note": "a fold took more than 30 minutes or failed: the plan kill rule applies (drop DIABLO, one supplement line)"
+}

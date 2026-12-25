@@ -1,0 +1,511 @@
+{
+ "set_sizes": {
+  "mrna_depmap": 1673,
+  "cn_depmap": 1929,
+  "crispr_depmap": 1178,
+  "mrna_sanger": 410,
+  "rrbs_ccle2019": 843,
+  "mirna_ccle2019": 954,
+  "rppa_ccle2019": 899,
+  "metabolomics_ccle2019": 927,
+  "ms_nusinow": 375,
+  "ms_sanger": 946,
+  "rnai_demeter2": 706,
+  "prism_24q2": 919,
+  "gdsc1": 968,
+  "gdsc2": 967
+ },
+ "lines_mrna_and_crispr": 1103,
+ "lines_mrna_crispr_sangerRNA": 137,
+ "lines_mrna_and_sangerRNA": 173,
+ "layer_overlap": {
+  "copy_number": {
+   "layer_lines": 1929,
+   "with_mrna_crispr": 1103,
+   "with_mrna_crispr_sangerRNA": 137
+  },
+  "rrbs": {
+   "layer_lines": 843,
+   "with_mrna_crispr": 571,
+   "with_mrna_crispr_sangerRNA": 52
+  },
+  "mirna": {
+   "layer_lines": 954,
+   "with_mrna_crispr": 648,
+   "with_mrna_crispr_sangerRNA": 58
+  },
+  "rppa": {
+   "layer_lines": 899,
+   "with_mrna_crispr": 628,
+   "with_mrna_crispr_sangerRNA": 55
+  },
+  "ms_sanger": {
+   "layer_lines": 946,
+   "with_mrna_crispr": 530,
+   "with_mrna_crispr_sangerRNA": 128
+  },
+  "ms_nusinow": {
+   "layer_lines": 375,
+   "with_mrna_crispr": 308,
+   "with_mrna_crispr_sangerRNA": 29
+  }
+ },
+ "labels_cell_lines": {
+  "crispr_dependency_on_mrna_crispr": 3661,
+  "crispr_dependency_on_mrna_crispr_sangerRNA": 1434,
+  "rnai_dependency_on_mrna_lines": 2594,
+  "rnai_dependency_also_crispr_label": 486,
+  "rnai_lines_with_mrna": 662,
+  "prism_compounds_on_mrna": 2698,
+  "prism_compounds_ge300_lines_on_mrna": 6790,
+  "prism_compounds_on_mrna_sangerRNA": 0,
+  "prism_compounds_ge300_lines_on_mrna_sangerRNA": 0,
+  "gdsc1_compounds_on_mrna": 300,
+  "gdsc1_compounds_on_mrna_sangerRNA": 0,
+  "gdsc2_compounds_on_mrna": 196,
+  "gdsc2_compounds_on_mrna_sangerRNA": 0,
+  "metabolites_on_mrna": 225,
+  "metabolites_on_mrna_sangerRNA": 0,
+  "per_layer_pilot_sets": {
+   "copy_number": {
+    "lines": 137,
+    "crispr_labels": 1434
+   },
+   "rrbs": {
+    "lines": 52,
+    "crispr_labels": 439
+   },
+   "mirna": {
+    "lines": 58,
+    "crispr_labels": 581
+   },
+   "rppa": {
+    "lines": 55,
+    "crispr_labels": 505
+   },
+   "ms_sanger": {
+    "lines": 128,
+    "crispr_labels": 1364
+   },
+   "ms_nusinow": {
+    "lines": 29,
+    "crispr_labels": 0
+   }
+  }
+ },
+ "lineages_in_base": {
+  "Bowel": 22,
+  "Lymphoid": 11,
+  "Esophagus/Stomach": 11,
+  "Lung": 11,
+  "Cervix": 10,
+  "Head and Neck": 10,
+  "Skin": 7,
+  "CNS/Brain": 7,
+  "Bone": 6,
+  "Myeloid": 6,
+  "Peripheral Nervous System": 6,
+  "Breast": 5,
+  "Uterus": 4,
+  "Ovary/Fallopian Tube": 4,
+  "Thyroid": 3,
+  "Pancreas": 2,
+  "Testis": 2,
+  "Prostate": 2,
+  "Vulva/Vagina": 2,
+  "Soft Tissue": 2,
+  "Pleura": 1,
+  "Kidney": 1,
+  "Adrenal Gland": 1,
+  "Biliary Tract": 1
+ },
+ "tcga_antibodies": 198,
+ "tcga_overlap_main": [
+  {
+   "cohort": "BRCA",
+   "rnaseq": 1095,
+   "meth450": 776,
+   "mirna": 1065,
+   "cn": 1067,
+   "rppa": 884,
+   "agilent_array": 528,
+   "rnaseq_and_array_and_meth": 214,
+   "rnaseq_and_array_and_mirna": 506,
+   "rnaseq_and_array_and_cn": 509,
+   "rnaseq_and_array_and_rppa": 421
+  },
+  {
+   "cohort": "OV",
+   "rnaseq": 304,
+   "meth450": 9,
+   "mirna": 300,
+   "cn": 295,
+   "rppa": 239,
+   "agilent_array": 295,
+   "rnaseq_and_array_and_meth": 0,
+   "rnaseq_and_array_and_mirna": 291,
+   "rnaseq_and_array_and_cn": 286,
+   "rnaseq_and_array_and_rppa": 230
+  },
+  {
+   "cohort": "GBM",
+   "rnaseq": 153,
+   "meth450": 50,
+   "mirna": 0,
+   "cn": 147,
+   "rppa": 72,
+   "agilent_array": 149,
+   "rnaseq_and_array_and_meth": 47,
+   "rnaseq_and_array_and_mirna": 0,
+   "rnaseq_and_array_and_cn": 144,
+   "rnaseq_and_array_and_rppa": 69
+  },
+  {
+   "cohort": "COADREAD",
+   "rnaseq": 608,
+   "meth450": 376,
+   "mirna": 570,
+   "cn": 587,
+   "rppa": 475,
+   "agilent_array": 208,
+   "rnaseq_and_array_and_meth": 4,
+   "rnaseq_and_array_and_mirna": 181,
+   "rnaseq_and_array_and_cn": 202,
+   "rnaseq_and_array_and_rppa": 144
+  },
+  {
+   "cohort": "LUSC",
+   "rnaseq": 501,
+   "meth450": 361,
+   "mirna": 464,
+   "cn": 484,
+   "rppa": 325,
+   "agilent_array": 151,
+   "rnaseq_and_array_and_meth": 20,
+   "rnaseq_and_array_and_mirna": 123,
+   "rnaseq_and_array_and_cn": 143,
+   "rnaseq_and_array_and_rppa": 82
+  },
+  {
+   "cohort": "UCEC",
+   "rnaseq": 532,
+   "meth450": 415,
+   "mirna": 521,
+   "cn": 521,
+   "rppa": 427,
+   "agilent_array": 53,
+   "rnaseq_and_array_and_meth": 1,
+   "rnaseq_and_array_and_mirna": 46,
+   "rnaseq_and_array_and_cn": 52,
+   "rnaseq_and_array_and_rppa": 48
+  }
+ ],
+ "tcga_array_by_cohort_all": [
+  {
+   "cohort": "ACC",
+   "rnaseq": 79,
+   "array": 0
+  },
+  {
+   "cohort": "BLCA",
+   "rnaseq": 408,
+   "array": 0
+  },
+  {
+   "cohort": "BRCA",
+   "rnaseq": 1095,
+   "array": 528
+  },
+  {
+   "cohort": "CESC",
+   "rnaseq": 304,
+   "array": 0
+  },
+  {
+   "cohort": "CHOL",
+   "rnaseq": 36,
+   "array": 0
+  },
+  {
+   "cohort": "COAD",
+   "rnaseq": 449,
+   "array": 146
+  },
+  {
+   "cohort": "DLBC",
+   "rnaseq": 48,
+   "array": 0
+  },
+  {
+   "cohort": "ESCA",
+   "rnaseq": 184,
+   "array": 0
+  },
+  {
+   "cohort": "GBM",
+   "rnaseq": 153,
+   "array": 149
+  },
+  {
+   "cohort": "HNSC",
+   "rnaseq": 520,
+   "array": 0
+  },
+  {
+   "cohort": "KICH",
+   "rnaseq": 66,
+   "array": 0
+  },
+  {
+   "cohort": "KIRC",
+   "rnaseq": 533,
+   "array": 0
+  },
+  {
+   "cohort": "KIRP",
+   "rnaseq": 290,
+   "array": 0
+  },
+  {
+   "cohort": "LAML",
+   "rnaseq": 0,
+   "array": 0
+  },
+  {
+   "cohort": "LGG",
+   "rnaseq": 515,
+   "array": 0
+  },
+  {
+   "cohort": "LIHC",
+   "rnaseq": 371,
+   "array": 0
+  },
+  {
+   "cohort": "LUAD",
+   "rnaseq": 515,
+   "array": 0
+  },
+  {
+   "cohort": "LUSC",
+   "rnaseq": 501,
+   "array": 151
+  },
+  {
+   "cohort": "MESO",
+   "rnaseq": 87,
+   "array": 0
+  },
+  {
+   "cohort": "OV",
+   "rnaseq": 304,
+   "array": 295
+  },
+  {
+   "cohort": "PAAD",
+   "rnaseq": 178,
+   "array": 0
+  },
+  {
+   "cohort": "PCPG",
+   "rnaseq": 179,
+   "array": 0
+  },
+  {
+   "cohort": "PRAD",
+   "rnaseq": 497,
+   "array": 0
+  },
+  {
+   "cohort": "READ",
+   "rnaseq": 159,
+   "array": 62
+  },
+  {
+   "cohort": "SARC",
+   "rnaseq": 259,
+   "array": 0
+  },
+  {
+   "cohort": "SKCM",
+   "rnaseq": 103,
+   "array": 0
+  },
+  {
+   "cohort": "STAD",
+   "rnaseq": 415,
+   "array": 0
+  },
+  {
+   "cohort": "TGCT",
+   "rnaseq": 134,
+   "array": 0
+  },
+  {
+   "cohort": "THCA",
+   "rnaseq": 505,
+   "array": 0
+  },
+  {
+   "cohort": "THYM",
+   "rnaseq": 120,
+   "array": 0
+  },
+  {
+   "cohort": "UCEC",
+   "rnaseq": 532,
+   "array": 53
+  },
+  {
+   "cohort": "UCS",
+   "rnaseq": 57,
+   "array": 0
+  },
+  {
+   "cohort": "UVM",
+   "rnaseq": 80,
+   "array": 0
+  }
+ ],
+ "tcga_total_rnaseq_tumors_01": 9706,
+ "driver_list_rows": 791,
+ "tcga_mutation_labels_all_genes_all_cohorts": 11149,
+ "tcga_mutation_labels_driver_list_all_cohorts": 1167,
+ "tcga_mutation_labels_by_cohort": {
+  "ACC": 0,
+  "BLCA": 350,
+  "BRCA": 108,
+  "CESC": 43,
+  "COAD": 685,
+  "ESCA": 17,
+  "GBM": 5,
+  "HNSC": 244,
+  "KICH": 1,
+  "KIRC": 7,
+  "KIRP": 4,
+  "LGG": 18,
+  "LIHC": 39,
+  "LUAD": 1187,
+  "LUSC": 954,
+  "MESO": 0,
+  "PAAD": 5,
+  "PCPG": 0,
+  "PRAD": 11,
+  "READ": 3,
+  "SARC": 5,
+  "SKCM": 45,
+  "STAD": 963,
+  "TGCT": 1,
+  "THCA": 3,
+  "THYM": 1,
+  "UCEC": 6446,
+  "UCS": 2,
+  "UVM": 2
+ },
+ "tcga_mutation_labels_main_cohorts": {
+  "BRCA": 108,
+  "OV": 0,
+  "GBM": 5,
+  "COADREAD": 688,
+  "LUSC": 954,
+  "UCEC": 6446
+ },
+ "tcga_arm_event_labels_all_cohorts": 949,
+ "tcga_arm_event_labels_by_cohort": {
+  "ACC": 28,
+  "BLCA": 56,
+  "BRCA": 65,
+  "CESC": 45,
+  "COAD": 53,
+  "DLBC": 0,
+  "ESCA": 42,
+  "GBM": 9,
+  "HNSC": 60,
+  "KICH": 0,
+  "KIRC": 39,
+  "KIRP": 25,
+  "LGG": 26,
+  "LIHC": 47,
+  "LUAD": 62,
+  "LUSC": 58,
+  "MESO": 4,
+  "OV": 46,
+  "PAAD": 21,
+  "PCPG": 7,
+  "PRAD": 12,
+  "READ": 28,
+  "SARC": 51,
+  "SKCM": 18,
+  "STAD": 53,
+  "TGCT": 29,
+  "THCA": 1,
+  "THYM": 1,
+  "UCEC": 48,
+  "UCS": 11,
+  "UVM": 4
+ },
+ "tcga_purity_labels_n_ge_100": {
+  "BLCA": 397,
+  "BRCA": 1046,
+  "CESC": 291,
+  "COAD": 435,
+  "ESCA": 161,
+  "GBM": 144,
+  "HNSC": 507,
+  "KIRC": 498,
+  "KIRP": 285,
+  "LGG": 508,
+  "LIHC": 358,
+  "LUAD": 502,
+  "LUSC": 493,
+  "OV": 294,
+  "PAAD": 158,
+  "PCPG": 161,
+  "PRAD": 472,
+  "READ": 156,
+  "SARC": 242,
+  "SKCM": 103,
+  "STAD": 403,
+  "TGCT": 133,
+  "THCA": 463,
+  "THYM": 103,
+  "UCEC": 517
+ },
+ "tcga_history_clinical_labels_cdr": 128,
+ "tcga_history_clinical_labels_by_cohort": {
+  "ACC": 4,
+  "BLCA": 5,
+  "BRCA": 4,
+  "CESC": 4,
+  "CHOL": 0,
+  "COAD": 5,
+  "DLBC": 1,
+  "ESCA": 6,
+  "GBM": 4,
+  "HNSC": 6,
+  "KICH": 2,
+  "KIRC": 6,
+  "KIRP": 5,
+  "LAML": 0,
+  "LGG": 5,
+  "LIHC": 6,
+  "LUAD": 5,
+  "LUSC": 5,
+  "MESO": 2,
+  "OV": 4,
+  "PAAD": 5,
+  "PCPG": 3,
+  "PRAD": 2,
+  "READ": 5,
+  "SARC": 4,
+  "SKCM": 5,
+  "STAD": 6,
+  "TGCT": 2,
+  "THCA": 4,
+  "THYM": 3,
+  "UCEC": 4,
+  "UCS": 2,
+  "UVM": 4
+ },
+ "tcga_rppa_protein_targets": 198
+}

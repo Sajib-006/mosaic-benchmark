@@ -1,0 +1,173 @@
+{
+ "events": 6,
+ "cells": 17,
+ "cohorts": 8,
+ "s13_verdict_allowed": true,
+ "detail": {
+  "CCND1_amp": {
+   "share": 0.333,
+   "cohorts": [
+    "hnsc"
+   ],
+   "passes": false
+  },
+  "EGFR_amp": {
+   "share": 0.475,
+   "cohorts": [
+    "gbm"
+   ],
+   "passes": false
+  },
+  "MYC_amp": {
+   "share": 0.247,
+   "cohorts": [
+    "brca",
+    "ov"
+   ],
+   "passes": true
+  },
+  "NKX2-1_amp": {
+   "share": 0.19,
+   "cohorts": [
+    "luad"
+   ],
+   "passes": false
+  },
+  "PIK3CA_amp": {
+   "share": 0.324,
+   "cohorts": [
+    "lusc"
+   ],
+   "passes": false
+  },
+  "SOX2_amp": {
+   "share": 0.37,
+   "cohorts": [
+    "lusc"
+   ],
+   "passes": false
+  },
+  "CDKN2A_del": {
+   "share": 0.475,
+   "cohorts": [
+    "gbm"
+   ],
+   "passes": false
+  },
+  "APC_mut": {
+   "share": 0.76,
+   "cohorts": [
+    "coad"
+   ],
+   "passes": false
+  },
+  "ARID1A_mut": {
+   "share": 0.495,
+   "cohorts": [
+    "ucec"
+   ],
+   "passes": false
+  },
+  "CDKN2A_mut": {
+   "share": 0.245,
+   "cohorts": [
+    "hnsc",
+    "paad"
+   ],
+   "passes": true
+  },
+  "CTNNB1_mut": {
+   "share": 0.337,
+   "cohorts": [
+    "ucec"
+   ],
+   "passes": false
+  },
+  "EGFR_mut": {
+   "share": 0.356,
+   "cohorts": [
+    "luad"
+   ],
+   "passes": false
+  },
+  "FAT1_mut": {
+   "share": 0.252,
+   "cohorts": [
+    "hnsc"
+   ],
+   "passes": false
+  },
+  "KMT2D_mut": {
+   "share": 0.231,
+   "cohorts": [
+    "lusc"
+   ],
+   "passes": false
+  },
+  "KRAS_mut": {
+   "share": 0.349,
+   "cohorts": [
+    "luad",
+    "ucec",
+    "coad"
+   ],
+   "passes": true
+  },
+  "NOTCH1_mut": {
+   "share": 0.262,
+   "cohorts": [
+    "hnsc"
+   ],
+   "passes": false
+  },
+  "PBRM1_mut": {
+   "share": 0.456,
+   "cohorts": [
+    "kirc"
+   ],
+   "passes": false
+  },
+  "PIK3CA_mut": {
+   "share": 0.369,
+   "cohorts": [
+    "ucec",
+    "brca",
+    "coad"
+   ],
+   "passes": true
+  },
+  "PTEN_mut": {
+   "share": 0.552,
+   "cohorts": [
+    "gbm",
+    "ucec"
+   ],
+   "passes": true
+  },
+  "SMAD4_mut": {
+   "share": 0.19,
+   "cohorts": [
+    "paad"
+   ],
+   "passes": false
+  },
+  "TP53_mut": {
+   "share": 0.449,
+   "cohorts": [
+    "luad",
+    "gbm",
+    "ucec",
+    "brca",
+    "coad"
+   ],
+   "passes": true
+  },
+  "VHL_mut": {
+   "share": 0.786,
+   "cohorts": [
+    "kirc"
+   ],
+   "passes": false
+  }
+ }
+}

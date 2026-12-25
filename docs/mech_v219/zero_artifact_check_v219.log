@@ -1,0 +1,5 @@
+parent: frac exact zero in planted genes 0.10897233201581027 frac of genes with any zero 0.325
+parent: frac exact zero all genes 0.14270592065252527
+planted: n genes with zero indicator 63 max zero-indicator AUC 0.9986842105263158 mean 0.6735380116959065
+planted genes min value after plant -0.1958705186843872 frac negative 0.008517786561264822 parent min 0.0
+unplanted control max zero-indicator AUC 0.5582289055973266

@@ -1,0 +1,8 @@
+{
+ "n_epigenetic": 13,
+ "n_other": 42,
+ "mean_share_epigenetic": 0.8928510403154533,
+ "mean_share_driver_expression": 0.9968069771240833,
+ "p_one_sided": 1.2781071256431831e-05,
+ "pass": true
+}

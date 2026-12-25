@@ -1,0 +1,435 @@
+{
+ "x_ucec_sub": {
+  "raw_labelled": 95,
+  "in_universe": 94,
+  "before_rule5": {
+   "MSI-H": 24,
+   "CNV_low": 43,
+   "CNV_high": 20,
+   "POLE": 7
+  },
+  "after_rule5": {
+   "MSI": 24,
+   "CN_LOW": 43,
+   "CN_HIGH": 20,
+   "POLE": 7
+  },
+  "dropped_small": [
+   "POLE"
+  ],
+  "final": {
+   "MSI": 24,
+   "CN_LOW": 43,
+   "CN_HIGH": 20
+  },
+  "n": 87,
+  "status": "ok"
+ },
+ "x_stad_msi": {
+  "raw_labelled": 165,
+  "in_universe": 149,
+  "before_rule5": {
+   "MSS": 119,
+   "MSI": 30
+  },
+  "after_rule5": {
+   "MSS": 119,
+   "MSI": 30
+  },
+  "dropped_small": [],
+  "final": {
+   "MSS": 119,
+   "MSI": 30
+  },
+  "n": 149,
+  "status": "ok"
+ },
+ "s5_ucec_msi": {
+  "raw_labelled": 241,
+  "in_universe": 238,
+  "before_rule5": {
+   "MSS": 166,
+   "MSI": 72
+  },
+  "after_rule5": {
+   "MSS": 166,
+   "MSI": 72
+  },
+  "dropped_small": [],
+  "final": {
+   "MSS": 166,
+   "MSI": 72
+  },
+  "n": 238,
+  "status": "ok"
+ },
+ "x_ucec_grade": {
+  "raw_labelled": 233,
+  "in_universe": 233,
+  "before_rule5": {
+   "G1": 72,
+   "G2": 107,
+   "G3": 54
+  },
+  "after_rule5": {
+   "G1": 72,
+   "G2": 107,
+   "G3": 54
+  },
+  "dropped_small": [],
+  "final": {
+   "G1": 72,
+   "G2": 107,
+   "G3": 54
+  },
+  "n": 233,
+  "status": "ok"
+ },
+ "x_stad_grade": {
+  "raw_labelled": 141,
+  "in_universe": 141,
+  "before_rule5": {
+   "G3": 88,
+   "G1": 10,
+   "G2": 43
+  },
+  "after_rule5": {
+   "G3": 88,
+   "G2": 43
+  },
+  "dropped_small": [],
+  "final": {
+   "G3": 88,
+   "G2": 43
+  },
+  "n": 131,
+  "status": "ok"
+ },
+ "x_hnsc_grade": {
+  "raw_labelled": 109,
+  "in_universe": 109,
+  "before_rule5": {
+   "G1": 19,
+   "G2": 79,
+   "G3": 11
+  },
+  "after_rule5": {
+   "G1": 19,
+   "G2": 79,
+   "G3": 11
+  },
+  "dropped_small": [],
+  "final": {
+   "G1": 19,
+   "G2": 79,
+   "G3": 11
+  },
+  "n": 109,
+  "status": "ok"
+ },
+ "x_paad_grade": {
+  "raw_labelled": 140,
+  "in_universe": 140,
+  "before_rule5": {
+   "G2": 98,
+   "G3": 33,
+   "G1": 9
+  },
+  "after_rule5": {
+   "G2": 98,
+   "G3": 33,
+   "G1": 9
+  },
+  "dropped_small": [
+   "G1"
+  ],
+  "final": {
+   "G2": 98,
+   "G3": 33
+  },
+  "n": 131,
+  "status": "ok"
+ },
+ "x_hnsc_cdkn2a": {
+  "raw_labelled": 108,
+  "in_universe": 107,
+  "before_rule5": {
+   "del": 26,
+   "not": 81
+  },
+  "after_rule5": {
+   "del": 26,
+   "not": 81
+  },
+  "dropped_small": [],
+  "final": {
+   "del": 26,
+   "not": 81
+  },
+  "n": 107,
+  "status": "ok"
+ },
+ "x_hnsc_sox2": {
+  "raw_labelled": 108,
+  "in_universe": 107,
+  "before_rule5": {
+   "not": 96,
+   "amp": 11
+  },
+  "after_rule5": {
+   "not": 96,
+   "amp": 11
+  },
+  "dropped_small": [],
+  "final": {
+   "not": 96,
+   "amp": 11
+  },
+  "n": 107,
+  "status": "ok"
+ },
+ "x_hnsc_ccnd1": {
+  "raw_labelled": 108,
+  "in_universe": 107,
+  "before_rule5": {
+   "amp": 30,
+   "not": 77
+  },
+  "after_rule5": {
+   "amp": 30,
+   "not": 77
+  },
+  "dropped_small": [],
+  "final": {
+   "amp": 30,
+   "not": 77
+  },
+  "n": 107,
+  "status": "ok"
+ },
+ "x_paad_cdkn2a": {
+  "raw_labelled": 147,
+  "in_universe": 140,
+  "before_rule5": {
+   "not": 118,
+   "del": 22
+  },
+  "after_rule5": {
+   "not": 118,
+   "del": 22
+  },
+  "dropped_small": [],
+  "final": {
+   "not": 118,
+   "del": 22
+  },
+  "n": 140,
+  "status": "ok"
+ },
+ "y_coad_cptac2": {
+  "raw_labelled": 105,
+  "in_universe": 105,
+  "before_rule5": {
+   "MSS": 81,
+   "MSI": 24
+  },
+  "after_rule5": {
+   "MSS": 81,
+   "MSI": 24
+  },
+  "dropped_small": [],
+  "final": {
+   "MSS": 81,
+   "MSI": 24
+  },
+  "n": 105,
+  "status": "ok"
+ },
+ "y_coad_cit": {
+  "raw_labelled": 422,
+  "in_universe": 422,
+  "before_rule5": {
+   "CIN": 295,
+   "GS": 52,
+   "MSI": 75
+  },
+  "after_rule5": {
+   "CIN": 295,
+   "GS": 52,
+   "MSI": 75
+  },
+  "dropped_small": [],
+  "final": {
+   "CIN": 295,
+   "GS": 52,
+   "MSI": 75
+  },
+  "n": 422,
+  "status": "ok"
+ },
+ "y_stad_lauren_acrg": {
+  "raw_labelled": 292,
+  "in_universe": 292,
+  "before_rule5": {
+   "Diffuse": 142,
+   "Intestinal": 150
+  },
+  "after_rule5": {
+   "Diffuse": 142,
+   "Intestinal": 150
+  },
+  "dropped_small": [],
+  "final": {
+   "Diffuse": 142,
+   "Intestinal": 150
+  },
+  "n": 292,
+  "status": "ok"
+ },
+ "y_stad_grade_acrg": {
+  "raw_labelled": 233,
+  "in_universe": 233,
+  "before_rule5": {
+   "G3": 122,
+   "G2": 111
+  },
+  "after_rule5": {
+   "G3": 122,
+   "G2": 111
+  },
+  "dropped_small": [],
+  "final": {
+   "G3": 122,
+   "G2": 111
+  },
+  "n": 233,
+  "status": "ok"
+ },
+ "y_stad_acrg": {
+  "raw_labelled": 191,
+  "in_universe": 191,
+  "before_rule5": {
+   "other": 148,
+   "MSI": 31,
+   "EBV": 12
+  },
+  "after_rule5": {
+   "other": 148,
+   "MSI": 31,
+   "EBV": 12
+  },
+  "dropped_small": [],
+  "final": {
+   "other": 148,
+   "MSI": 31,
+   "EBV": 12
+  },
+  "n": 191,
+  "status": "ok"
+ },
+ "y_brca_lob_metabric": {
+  "raw_labelled": 1683,
+  "in_universe": 1683,
+  "before_rule5": {
+   "Infiltrating Ductal Carcinoma": 1537,
+   "Infiltrating Lobular Carcinoma": 146
+  },
+  "after_rule5": {
+   "Infiltrating Ductal Carcinoma": 1537,
+   "Infiltrating Lobular Carcinoma": 146
+  },
+  "dropped_small": [],
+  "final": {
+   "Infiltrating Ductal Carcinoma": 1537,
+   "Infiltrating Lobular Carcinoma": 146
+  },
+  "n": 1683,
+  "status": "ok"
+ },
+ "y_lgg_cgga_grade": {
+  "raw_labelled": 426,
+  "in_universe": 426,
+  "before_rule5": {
+   "G3": 194,
+   "G2": 232
+  },
+  "after_rule5": {
+   "G3": 194,
+   "G2": 232
+  },
+  "dropped_small": [],
+  "final": {
+   "G3": 194,
+   "G2": 232
+  },
+  "n": 426,
+  "status": "ok"
+ },
+ "y_lgg_idh_cgga": {
+  "raw_labelled": 393,
+  "in_universe": 393,
+  "before_rule5": {
+   "WT": 104,
+   "Mutant": 289
+  },
+  "after_rule5": {
+   "WT": 104,
+   "Mutant": 289
+  },
+  "dropped_small": [],
+  "final": {
+   "WT": 104,
+   "Mutant": 289
+  },
+  "n": 393,
+  "status": "ok"
+ },
+ "y_lgg_codel_cgga": {
+  "raw_labelled": 391,
+  "in_universe": 391,
+  "before_rule5": {
+   "noncodel": 254,
+   "codel": 137
+  },
+  "after_rule5": {
+   "noncodel": 254,
+   "codel": 137
+  },
+  "dropped_small": [],
+  "final": {
+   "noncodel": 254,
+   "codel": 137
+  },
+  "n": 391,
+  "status": "ok"
+ },
+ "_gdc_msi_vs_dou": {
+  "MSI-H|MSI": 25,
+  "CNV_low|MSS": 42,
+  "CNV_high|MSS": 20,
+  "POLE|MSS": 7,
+  "CNV_low|MSI": 1
+ },
+ "_manifest": {
+  "cptac3_ucec": {
+   "patients": 238,
+   "bytes": 6586702807
+  },
+  "cptac3_stad": {
+   "patients": 149,
+   "bytes": 4614782867
+  },
+  "cptac3_hnsc": {
+   "patients": 109,
+   "bytes": 3026319328
+  },
+  "cptac3_paad": {
+   "patients": 141,
+   "bytes": 3693104328
+  },
+  "cptac2_colon": {
+   "patients": 105,
+   "bytes": 440591896
+  }
+ }
+}

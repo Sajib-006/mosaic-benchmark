@@ -1,0 +1,24 @@
+task,class,cancer,map row,LE,ENET,XGB,MRNA,L2C,best,map regret,circular,tier
+r_hnsc_cdkn2a,driver,HNSC,ENET,0.821,0.887,0.879,0.87,0.792,ENET,0.0,0,A
+r_hnsc_sox2,driver,HNSC,ENET,0.706,0.76,0.695,0.757,0.721,ENET,0.0,0,A
+r_blca_ccnd1,driver,BLCA,ENET,0.745,0.848,0.865,0.813,0.725,XGB,0.017,0,A
+r_prad_myc,driver,PRAD,ENET,0.679,0.658,0.586,0.685,0.683,MRNA,0.027,0,A
+r_cesc_sox2,driver,CESC,ENET,0.62,0.637,0.621,0.668,0.616,MRNA,0.03,0,A
+r_sarc_cdkn2a,driver,SARC,ENET,0.711,0.8,0.689,0.741,0.703,ENET,0.0,0,A
+r_lgg_cdkn2a,driver,LGG,ENET,0.844,0.849,0.834,0.856,0.82,MRNA,0.007,0,A
+r_esca_cdkn2a,driver,ESCA,ENET,0.821,0.88,0.9,0.828,0.777,XGB,0.02,0,A
+r_sarc_rb1,driver,SARC,ENET,0.652,0.686,0.57,0.644,0.643,ENET,0.0,0,A
+r_esca_myc,driver,ESCA,ENET,0.575,0.61,0.539,0.643,0.547,MRNA,0.034,0,A
+r_sarc_meth,epigenetic,SARC,L2C,0.861,0.858,0.863,0.834,0.896,L2C,0.0,1,A
+r_luad_meth,epigenetic,LUAD,L2C,0.695,0.827,0.79,0.576,0.849,L2C,0.0,1,A
+r_ucec_meth,epigenetic,UCEC,L2C,0.743,0.759,0.795,0.649,0.799,L2C,0.0,1,B
+r_lihc_mrna,expression,LIHC,MRNA,0.91,0.931,0.917,0.946,0.938,MRNA,0.0,1,A
+r_cesc_hist,expression,CESC,MRNA,0.896,0.884,0.893,0.891,0.875,LE,0.005,0,A
+r_paad_hist,expression,PAAD,MRNA,0.69,0.674,0.697,0.652,0.692,XGB,0.045,0,A
+r_stad_lauren,expression,STAD,MRNA,0.847,0.829,0.831,0.824,0.828,LE,0.022,0,B
+r_brca_lobular,expression,BRCA,MRNA,0.872,0.884,0.901,0.857,0.872,XGB,0.044,0,B
+r_blca_hyper,epigenetic,BLCA,L2C,0.726,0.755,0.782,0.567,0.815,L2C,0.0,1,A
+r_blca_hypo,epigenetic,BLCA,L2C,0.768,0.818,0.806,0.635,0.828,L2C,0.0,1,A
+r_ucec_mrna,expression,UCEC,MRNA,0.873,0.916,0.906,0.924,0.926,L2C,0.003,1,B
+r_ucec_grade,expression,UCEC,MRNA,0.581,0.541,0.591,0.563,0.558,XGB,0.028,0,B
+r_stad_grade,expression,STAD,MRNA,0.679,0.688,0.685,0.696,0.694,MRNA,0.0,0,B

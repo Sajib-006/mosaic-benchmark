@@ -1,0 +1,83 @@
+{
+ "n_patients": 5576,
+ "features": {
+  "mrna": 20531,
+  "mirna": 743,
+  "rppa": 198,
+  "meth": 396065
+ },
+ "files": {
+  "cancer.npy": {
+   "bytes": 89344,
+   "sha256": "99c6b121e3c98d055c1755ec375b57456eb428609b2fbd02c373ce895312fd1d"
+  },
+  "cptac_cohort.npy": {
+   "bytes": 16496,
+   "sha256": "cbd6df04b6bc99ed5b3716c9bdbc4af8c7aa91e0e5aea07fb41161f1d2ecc23b"
+  },
+  "cptac_mrna.npy": {
+   "bytes": 248257676,
+   "sha256": "923c746444cd8c212c819bd820e5393f18ac291f4c18cd163004837a8e1485f0"
+  },
+  "cptac_mrna_features.npy": {
+   "bytes": 5824352,
+   "sha256": "48b10c45a09178bfd514a021ac92aadf63913b882c99746d59135e438b0f9c58"
+  },
+  "cptac_patients.npy": {
+   "bytes": 36956,
+   "sha256": "4ff2972e37ce651ac5c5153ea02a979a5b510b229763cc37b4d771da3d852437"
+  },
+  "cptac_phos.npy": {
+   "bytes": 518301032,
+   "sha256": "a4870960a8bdb2cc3f8baaf512d17920318c34982a19b1939af21ad5a0cc3f25"
+  },
+  "cptac_phos_features.npy": {
+   "bytes": 32932248,
+   "sha256": "e6847e362cdd05c087d7a290ae194c43099c372f0e66308a5e2cbf576d8ebded"
+  },
+  "cptac_prot.npy": {
+   "bytes": 61764776,
+   "sha256": "f5ac887fa6e8703f6070cce96cf93cc429bd5921e32653fce8cd27a415328687"
+  },
+  "cptac_prot_features.npy": {
+   "bytes": 1086896,
+   "sha256": "75e1ad75414bcb174e6e1dbe71f41a2739acba5526452481d00cf3b932804439"
+  },
+  "meth.npy": {
+   "bytes": 8833833888,
+   "sha256": "61b0609aae66c174e2b89643e69750a07e8c917aa1ef1f59e2ad5432144fb894"
+  },
+  "meth_features.npy": {
+   "bytes": 25348288,
+   "sha256": "3e4bb7c390ec0f6091a398f186e8a6a8dee56c6067f0d237b8770cfb813b7da3"
+  },
+  "mirna.npy": {
+   "bytes": 16572000,
+   "sha256": "b55fbe2c950c673cae8a3776d262682493e8782e11b8eb6e1b4f607631be9345"
+  },
+  "mirna_features.npy": {
+   "bytes": 50652,
+   "sha256": "a52d8b0934a896c2149bb364c272243e3fe527a3bcf3cd6991a860d11b84c900"
+  },
+  "mrna.npy": {
+   "bytes": 457923552,
+   "sha256": "f1b24b3469acbc93e593e381689d5858bf97aaf28e4918b54a1080e54e8f6a52"
+  },
+  "mrna_features.npy": {
+   "bytes": 1231988,
+   "sha256": "53d816067173a27ccff3d5b8db4d7d7c8d31c243c637ae9ef3b228ecbd7f998f"
+  },
+  "patients.npy": {
+   "bytes": 267776,
+   "sha256": "87317d860825adaefd6f0796655de58c3eab59d257ec9c9d6bf0c72f9ef1f890"
+  },
+  "rppa.npy": {
+   "bytes": 4416320,
+   "sha256": "c1271fbdd28c33a40579ad0d5640303e1ecf318f322f0e4895f100e9303229d4"
+  },
+  "rppa_features.npy": {
+   "bytes": 2297,
+   "sha256": "31b4c7ce6dfb844ef4c170e8defc68d290c514840778d68cf262f2cef62c92d9"
+  }
+ }
+}

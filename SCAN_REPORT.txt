@@ -1,0 +1,84 @@
+SCAN REPORT, version 1.0
+
+Files scanned: 3307 (before this report was added).
+
+Checks over all file contents:
+  API keys, access tokens, private keys: none found
+  Password or token assignments: none found
+  The Zenodo token: not present
+  .env, key and hidden files: none
+  IP addresses: none found
+  Email addresses: none found
+  Journal or conference names: none found
+
+Changes made to the released copies:
+  45 files had absolute paths, host or account names, or a target journal name
+  replaced. See PATH_CHANGES.csv. docs/GIT_LOG.txt had two commit subjects edited
+  to remove journal names.
+
+The experiment ledger (docs/EXPERIMENT_LEDGER.md) was trimmed to one row for each
+test in the paper's table. Internal working notes were removed. Hashes in the kept
+entries are unchanged.
+
+Left as they were:
+  49 files still hold absolute server paths. Their hashes are recorded in
+  freeze or result files, so they are kept byte for byte (one of them also holds a
+  local path with the author's user name).
+
+  README.md
+  docs/PREREG_v220_transfer.md
+  scripts/arc_a1_v227.slurm
+  scripts/arc_build_v222.slurm
+  scripts/arc_cache_v227.slurm
+  scripts/arc_cpu_v228.slurm
+  scripts/arc_deep_v222.slurm
+  scripts/arc_dl_v227.sh
+  scripts/arc_folds_a1_v227.slurm
+  scripts/arc_harm_v220.slurm
+  scripts/arc_harm_v222.slurm
+  scripts/arc_hash_v227.slurm
+  scripts/arc_install_mixomics_v222.slurm
+  scripts/arc_mech_v217.slurm
+  scripts/arc_pilot_cpu_v227.slurm
+  scripts/arc_pilot_xgb_v227.slurm
+  scripts/arc_planted_v227.slurm
+  scripts/arc_prep_v228.slurm
+  scripts/arc_probe_gpu_v227.slurm
+  scripts/arc_probe_v227.slurm
+  scripts/arc_repro_v220.slurm
+  scripts/arc_repro_v222.slurm
+  scripts/arc_smoke_v227.slurm
+  scripts/arc_spike_v219.slurm
+  scripts/arc_spike_v221.slurm
+  scripts/arc_t1_v220.slurm
+  scripts/arc_tcga10_v222.slurm
+  scripts/arc_test_v227.slurm
+  scripts/arc_transfer_v220.slurm
+  scripts/arc_transfer_v222.slurm
+  scripts/arc_xgb_v228.slurm
+  scripts/bench_data_v193.py
+  scripts/build_mech_v217.py
+  scripts/build_tcga_sets_v222.py
+  scripts/check_labels_v217.py
+  scripts/check_labels_v217_a1.py
+  scripts/check_labels_v219.py
+  scripts/dl_public_v222.sh
+  scripts/fake_smoke_v220.py
+  scripts/fit_v227.py
+  scripts/launch_pilot_v227.sh
+  scripts/map_v217.py
+  scripts/pad_features_v210.py
+  scripts/pilot_harness_v204.py
+  scripts/power_v220.py
+  scripts/run_simple_baselines_v193.py
+  scripts/score_transfer_v220.py
+  scripts/score_transfer_v222.py
+  scripts/v222_common.py
+
+Left out on purpose:
+  raw and processed omics data, model checkpoints, per-patient label tables,
+  per-patient ROSMAP predictions.
+
+Still in the release:
+  public patient identifiers, class labels and predictions for TCGA and outside
+  cohorts, and single-gene values in some figure source files.

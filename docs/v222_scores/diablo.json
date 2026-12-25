@@ -1,0 +1,9 @@
+{
+ "n_tasks": 42,
+ "mean_ratio_best_simple": 0.8248104646325612,
+ "mean_ratio_le": 0.8398118096764288,
+ "best_on": 0,
+ "max_fold_sec": 107.94640612602234,
+ "failed_folds": 0,
+ "verdict": "DIABLO ADDS NOTHING"
+}

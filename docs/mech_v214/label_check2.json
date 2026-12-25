@@ -1,0 +1,507 @@
+[
+ {
+  "task": "THCA:thca_tcga_pub:FUSION_OTHER",
+  "labelled": 67,
+  "n_all3": 66,
+  "coverage": 0.985,
+  "classes": {
+   "CCDC6_RET": 18,
+   "ETV6_NTRK3": 4,
+   "NCOA4_RET": 3,
+   "PAX8_PPARG,PPARG_PAX8": 2,
+   "BRAF_SND1,SND1_BRAF": 2,
+   "FGFR2_OFD1": 1,
+   "CCDC6_RET,RET_M1,RET_TAF3": 1,
+   "NTRK1_SSBP2,SSBP2_NTRK1": 1,
+   "RET_TRIM27,TRIM27_RET": 1,
+   "LRP8_PAX8,PAX8_GLIS1": 1,
+   "RET_SPECC1L,SPECC1L_RET": 1,
+   "BRAF_MACF1,MACF1_BRAF": 1,
+   "RPS2P32_THADA,TG_THADA": 1,
+   "LOC100133308_RET,NCOA4_RET": 1,
+   "AGK_BRAF,BRAF_AGK": 1,
+   "ALK_STRN,STRN_ALK": 1,
+   "CCDC6_RET,CCDC6_RETIRF2BP2_NTRK1": 1,
+   "ALK_MALAT1,MALAT1_ALK": 1,
+   "ALK_EML4,EML4_ALK": 1,
+   "CCDC6_RET,RET_ANK3": 1,
+   "AP3B1_BRAF,BRAF_AP3B1": 1,
+   "C12orf12_RET,ERC1_RET": 1,
+   "GTF2IRD1_ALK": 1,
+   "PAX8_PPARG,PAX8_PPARGPAX8_PPARG,PPARG_PAX8": 1,
+   "NTRK1_TFG,TFG_NTRK1": 1,
+   "VCL_FGFR2": 1,
+   "CLRN3_RET,ERC1_RET": 1,
+   "BCL2L11_BRAF": 1,
+   "NTRK3_RBPMS,RBPMS_NTRK3": 1,
+   "PAX8_PPARGPAX8_PPARG": 1,
+   "BRAF_FAM114A2,FAM114A2_BRAF": 1,
+   "FKBP15_RET": 1,
+   "RET_RP11_335L9_1,RET_TBL1XR1,TBL1XR1_RET": 1,
+   "NTRK1_SQSTM1,SQSTM1_NTRK1": 1,
+   "ETV6_NTRK3,NKAIN2_NTRK3": 1,
+   "MET_TFG,TFG_MET": 1,
+   "AKAP13_RET": 1,
+   "UACA_LTK": 1,
+   "BRAF_C7orf10,SND1_BRAF": 1,
+   "BRAF_MKRN1,MKRN1_BRAF": 1,
+   "ZC3HAV1_BRAF": 1,
+   "IRF2BP2_NTRK1": 1
+  }
+ },
+ {
+  "task": "THCA:thca_tcga_pub:MUT_DRIVER_PROTEIN_CHANGE",
+  "labelled": 296,
+  "n_all3": 294,
+  "coverage": 0.993,
+  "classes": {
+   "BRAF:p.V600E:25": 13,
+   "BRAF:p.V600E:23": 11,
+   "BRAF:p.V600E:24": 10,
+   "BRAF:p.V600E:27": 10,
+   "BRAF:p.V600E:18": 8,
+   "BRAF:p.V600E:35": 8,
+   "BRAF:p.V600E:22": 8,
+   "BRAF:p.V600E:29": 7,
+   "BRAF:p.V600E:30": 7,
+   "BRAF:p.V600E:20": 7,
+   "BRAF:p.V600E:37": 7,
+   "BRAF:p.V600E:26": 7,
+   "BRAF:p.V600E:10": 6,
+   "BRAF:p.V600E:14": 6,
+   "BRAF:p.V600E:19": 6,
+   "BRAF:p.V600E:16": 6,
+   "BRAF:p.V600E:38": 6,
+   "BRAF:p.V600E:34": 6,
+   "BRAF:p.V600E:13": 5,
+   "BRAF:p.V600E:33": 5,
+   "BRAF:p.V600E:15": 5,
+   "BRAF:p.V600E:28": 5,
+   "BRAF:p.V600E:39": 4,
+   "BRAF:p.V600E:12": 4,
+   "BRAF:p.V600E:31": 4,
+   "BRAF:p.V600E:17": 4,
+   "BRAF:p.V600E:41": 4,
+   "BRAF:p.V600E:36": 4,
+   "BRAF:p.V600E:42": 3,
+   "BRAF:p.V600E:21": 3,
+   "BRAF:p.V600E:8": 3,
+   "BRAF:p.V600E:32": 3,
+   "BRAF:p.V600E:49": 3,
+   "BRAF:p.V600E:9": 3,
+   "BRAF:p.V600E:40": 3,
+   "BRAF:p.V600E:11": 3,
+   "BRAF:p.V600E:43": 3,
+   "BRAF:p.V600E:45": 2,
+   "BRAF:p.V600E:3": 2,
+   "BRAF:p.V600E:44": 2,
+   "NRAS:p.Q61R:95": 2,
+   "NRAS:p.Q61R:60": 2,
+   "NRAS:p.Q61R:55": 2,
+   "BRAF:p.V600E:6": 2,
+   "HRAS:p.Q61R:32": 2,
+   "BRAF:p.V600E:46": 2,
+   "BRAF:p.V600E:5": 2,
+   "NRAS:p.Q61R:62": 2,
+   "NRAS:p.Q61R:124": 1,
+   "NRAS:p.Q61R:85": 1,
+   "NRAS:p.Q61R:31": 1,
+   "BRAF:p.V600E:7": 1,
+   "NRAS:p.Q61R:52": 1,
+   "BRAF:p.V600E:58": 1,
+   "HRAS:p.Q61R:33": 1,
+   "KRAS:p.Q61R:34": 1,
+   "HRAS:p.Q61R:61": 1,
+   "NRAS:p.Q61R:102": 1,
+   "HRAS:p.Q61K:49": 1,
+   "EIF1AX:p.G9D:63": 1,
+   "BRAF:p.598_599insNIFLHEDLTVKIGDFGLA:35": 1,
+   "NRAS:p.Q61R:56": 1,
+   "NRAS:p.Q61R:72": 1,
+   "HRAS:p.Q61R:62": 1,
+   "BRAF:p.PTPQQ490del:4": 1,
+   "HRAS:p.Q61K:73": 1,
+   "NRAS:p.Q61R:88": 1,
+   "HRAS:p.Q61R:15": 1,
+   "NRAS:p.Q61R:96": 1,
+   "BRAF:p.V600E:2": 1,
+   "NRAS:p.Q61R:80": 1,
+   "EIF1AX:p.G9D:15": 1,
+   "NRAS:p.Q61R:69": 1,
+   "NRAS:p.Q61R:57": 1,
+   "HRAS:p.Q61R:29": 1,
+   "HRAS:p.Q61R:80": 1,
+   "NRAS:p.Q61R:67": 1,
+   "BRAF:p.V600E:48": 1,
+   "NRAS:p.Q61K:84": 1,
+   "\"EIF1AX:p.A113V:22,EIF1AX:p.A113_splice:21\"": 1,
+   "NRAS:p.Q61K:64": 1,
+   "HRAS:p.Q61K:47": 1,
+   "HRAS:p.Q61R:52": 1,
+   "EIF1AX:p.G9R:62": 1,
+   "NRAS:p.Q61R:116": 1,
+   "NRAS:p.Q61K:55": 1,
+   "KRAS:p.G12V:7": 1,
+   "BRAF:p.TAPTP488del:19": 1,
+   "NRAS:p.Q61K:90": 1,
+   "EIF1AX:p.G8R:30": 1,
+   "BRAF:p.V600E:54": 1,
+   "BRAF:p.K601E:43": 1,
+   "NRAS:p.Q61K:99": 1,
+   "NRAS:p.Q61R:66": 1,
+   "\"EIF1AX:p.A113_splice:7,KRAS:p.Q61K:10,BRAF:p.V600E:5\"": 1,
+   "NRAS:p.Q61R:36": 1,
+   "NRAS:p.Q61K:56": 1,
+   "BRAF:p.V600E:63": 1,
+   "HRAS:p.Q61R:38": 1,
+   "HRAS:p.Q61R:39": 1,
+   "BRAF:p.V600E:51": 1,
+   "BRAF:p.V600E:55": 1,
+   "NRAS:p.Q61R:39": 1,
+   "NRAS:p.Q61K:83": 1,
+   "BRAF:p.V600E:68": 1,
+   "NRAS:p.Q61R:81": 1,
+   "NRAS:p.Q61R:59": 1,
+   "KRAS:p.Q61K:24": 1,
+   "BRAF:p.V600E:52": 1,
+   "BRAF:p.598_599insKIGDFGLA:13": 1
+  }
+ },
+ {
+  "task": "THCA:thca_tcga_pub:TERT_PROMOTER_MUTATION",
+  "labelled": 36,
+  "n_all3": 36,
+  "coverage": 1.0,
+  "classes": {
+   "C228T": 27,
+   "C250T": 8,
+   "C228A": 1
+  }
+ },
+ {
+  "task": "THCA:thca_tcga_pub:METHYLATION_CLUSTER",
+  "labelled": 496,
+  "n_all3": 489,
+  "coverage": 0.986,
+  "classes": {
+   "classical 2": 305,
+   "follicular": 113,
+   "classical 1": 39,
+   "CpG island methylated": 32
+  }
+ },
+ {
+  "task": "THCA:thca_tcga_pub:MRNA_CLUSTER",
+  "labelled": 482,
+  "n_all3": 477,
+  "coverage": 0.99,
+  "classes": {
+   "1": 133,
+   "5": 105,
+   "4": 90,
+   "3": 82,
+   "2": 67
+  }
+ },
+ {
+  "task": "THCA:thca_tcga_pub:FOCAL_DRIVER_CN",
+  "labelled": 9,
+  "n_all3": 8,
+  "coverage": 0.889,
+  "classes": {
+   "PTEN:1.032": 1,
+   "PTEN:1.426": 1,
+   "PTEN:1.311": 1,
+   "BRAF:1.723": 1,
+   "PTEN:1.506": 1,
+   "BRAF:1.738": 1,
+   "PTEN:1.608": 1,
+   "BRAF:1.734": 1
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga_pub:REVIEWED_GLEASON_CATEGORY",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "3+4": 102,
+   ">=8": 87,
+   "4+3": 77,
+   "3+3": 64
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga_pub:CLINICAL_GLEASON_SUM",
+  "labelled": 279,
+  "n_all3": 276,
+  "coverage": 0.989,
+  "classes": {
+   "7": 149,
+   "9": 63,
+   "8": 40,
+   "6": 23,
+   "10": 1
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga_pub:REVIEWED_GLEASON_SUM",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "7": 179,
+   "6": 64,
+   "8": 44,
+   "9": 42,
+   "10": 1
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga_pub:METHYLATION_CLUSTER",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "2": 109,
+   "3": 101,
+   "4": 80,
+   "1": 40
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga_pub:MRNA_EXPRESSION_CLUSTER",
+  "labelled": 333,
+  "n_all3": 330,
+  "coverage": 0.991,
+  "classes": {
+   "3": 115,
+   "1": 112,
+   "2": 103
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga:GLEASON_SCORE",
+  "labelled": 498,
+  "n_all3": 489,
+  "coverage": 0.982,
+  "classes": {
+   "7": 243,
+   "9": 136,
+   "8": 62,
+   "6": 45,
+   "10": 3
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga:GLEASON_PATTERN_PRIMARY",
+  "labelled": 498,
+  "n_all3": 489,
+  "coverage": 0.982,
+  "classes": {
+   "4": 244,
+   "3": 196,
+   "5": 48,
+   "2": 1
+  }
+ },
+ {
+  "task": "PRAD:prad_tcga:GLEASON_PATTERN_SECONDARY",
+  "labelled": 498,
+  "n_all3": 489,
+  "coverage": 0.982,
+  "classes": {
+   "4": 232,
+   "3": 149,
+   "5": 108
+  }
+ },
+ {
+  "task": "COAD:coadread_tcga_pub:HISTOLOGICAL_SUBTYPE",
+  "labelled": 188,
+  "n_all3": 32,
+  "coverage": 0.17,
+  "classes": {
+   "Sigmoid Colon": 9,
+   "Cecum": 8,
+   "Ascending Colon": 6,
+   "Hepatic Flexure": 4,
+   "Transverse Colon": 4,
+   "Descending Colon": 1
+  }
+ },
+ {
+  "task": "READ:coadread_tcga_pub:HISTOLOGICAL_SUBTYPE",
+  "labelled": 67,
+  "n_all3": 5,
+  "coverage": 0.075,
+  "classes": {
+   "Rectum": 5
+  }
+ },
+ {
+  "task": "COAD:coadread_tcga_pub:METHYLATION_SUBTYPE",
+  "labelled": 158,
+  "n_all3": 3,
+  "coverage": 0.019,
+  "classes": {
+   "Cluster3": 1,
+   "CIMP.H": 1,
+   "Cluster4": 1
+  }
+ },
+ {
+  "task": "READ:coadread_tcga_pub:METHYLATION_SUBTYPE",
+  "labelled": 63,
+  "n_all3": 1,
+  "coverage": 0.016,
+  "classes": {
+   "Cluster3": 1
+  }
+ },
+ {
+  "task": "COAD:coadread_tcga_pub:EXPRESSION_SUBTYPE",
+  "labelled": 143,
+  "n_all3": 3,
+  "coverage": 0.021,
+  "classes": {
+   "MSI/CIMP": 2,
+   "CIN": 1
+  }
+ },
+ {
+  "task": "READ:coadread_tcga_pub:EXPRESSION_SUBTYPE",
+  "labelled": 62,
+  "n_all3": 0,
+  "coverage": 0.0,
+  "classes": {}
+ },
+ {
+  "task": "UCEC:ucec_tcga_pub:HISTOLOGICAL_SUBTYPE",
+  "labelled": 360,
+  "n_all3": 244,
+  "coverage": 0.678,
+  "classes": {
+   "Endometrioid": 198,
+   "Serous": 35,
+   "Mixed": 11
+  }
+ },
+ {
+  "task": "UCEC:ucec_tcga_pub:METHYLATION_CLUSTER",
+  "labelled": 360,
+  "n_all3": 244,
+  "coverage": 0.678,
+  "classes": {
+   "2": 69,
+   "3": 60,
+   "1": 58,
+   "4": 57
+  }
+ },
+ {
+  "task": "BLCA:blca_tcga:HISTOLOGICAL_SUBTYPE",
+  "labelled": 407,
+  "n_all3": 399,
+  "coverage": 0.98,
+  "classes": {
+   "Non-Papillary": 269,
+   "Papillary": 130
+  }
+ },
+ {
+  "task": "KIRP:kirp_tcga:TUMOR_TYPE",
+  "labelled": 162,
+  "n_all3": 152,
+  "coverage": 0.938,
+  "classes": {
+   "Type 2": 81,
+   "Type 1": 71
+  }
+ },
+ {
+  "task": "PCPG:Subtype_DNAmeth",
+  "labelled": 173,
+  "n_all3": 173,
+  "coverage": 1.0,
+  "classes": {
+   "low-methylated": 103,
+   "intermediate": 41,
+   "hyper-methylated": 29
+  }
+ },
+ {
+  "task": "PCPG:Subtype_mRNA",
+  "labelled": 173,
+  "n_all3": 173,
+  "coverage": 1.0,
+  "classes": {
+   "Kinase signaling": 68,
+   "Pseudohypoxia": 61,
+   "Wnt-altered": 22,
+   "Cortical admixture": 22
+  }
+ },
+ {
+  "task": "LIHC:Subtype_DNAmeth",
+  "labelled": 196,
+  "n_all3": 189,
+  "coverage": 0.964,
+  "classes": {
+   "2": 77,
+   "4": 55,
+   "3": 30,
+   "1": 27
+  }
+ },
+ {
+  "task": "LIHC:Subtype_mRNA",
+  "labelled": 186,
+  "n_all3": 182,
+  "coverage": 0.978,
+  "classes": {
+   "1": 61,
+   "4": 50,
+   "5": 38,
+   "3": 33
+  }
+ },
+ {
+  "task": "THCA:Subtype_DNAmeth",
+  "labelled": 496,
+  "n_all3": 489,
+  "coverage": 0.986,
+  "classes": {
+   "classical 2": 305,
+   "follicular": 113,
+   "classical 1": 39,
+   "CpG island methylated": 32
+  }
+ },
+ {
+  "task": "THCA:Subtype_mRNA",
+  "labelled": 482,
+  "n_all3": 477,
+  "coverage": 0.99,
+  "classes": {
+   "1": 133,
+   "4": 105,
+   "5": 90,
+   "3": 82,
+   "2": 67
+  }
+ },
+ {
+  "task": "PCPG:Subtype_CNA",
+  "labelled": 173,
+  "n_all3": 173,
+  "coverage": 1.0,
+  "classes": {
+   "2": 64,
+   "3": 42,
+   "1": 24,
+   "5": 23,
+   "4": 20
+  }
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "verdict": "CONFIRMED (PASS)",
+ "p": 0.0003599964000359996,
+ "T": 0.012286661690403034,
+ "T_shuffled_mean": 0.036550952583175055,
+ "n_tasks": 23,
+ "counts": {
+  "driver": 10,
+  "epigenetic": 5,
+  "expression": 8
+ },
+ "map": {
+  "driver": "ENET",
+  "epigenetic": "L2C",
+  "expression": "MRNA"
+ },
+ "p_noncircular": null,
+ "loco_p_range": [
+  9.99950002499875e-05,
+  0.004749762511874406
+ ],
+ "S3_p": 0.015149848501514985,
+ "v214map_new_p": 0.10443895561044389,
+ "S5_p": 0.00014999850001499985,
+ "non_circular_p": null
+}

@@ -1,0 +1,7 @@
+cohort,rnaseq,meth450,mirna,cn,rppa,agilent_array,rnaseq_and_array_and_meth,rnaseq_and_array_and_mirna,rnaseq_and_array_and_cn,rnaseq_and_array_and_rppa
+BRCA,1095,776,1065,1067,884,528,214,506,509,421
+OV,304,9,300,295,239,295,0,291,286,230
+GBM,153,50,0,147,72,149,47,0,144,69
+COADREAD,608,376,570,587,475,208,4,181,202,144
+LUSC,501,361,464,484,325,151,20,123,143,82
+UCEC,532,415,521,521,427,53,1,46,52,48

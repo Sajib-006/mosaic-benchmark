@@ -1,0 +1,726 @@
+{
+ "tasks": [
+  {
+   "task": "z_luad_tp53",
+   "tcga_set": "t_luad_tp53",
+   "cohort": "cptac3_luad",
+   "kind": "mut",
+   "gene": "TP53",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 448,
+   "tcga_classes": {
+    "mut": 230,
+    "wt": 218
+   },
+   "n_out": 227,
+   "out_classes": {
+    "mut": 109,
+    "wt": 118
+   }
+  },
+  {
+   "task": "z_luad_kras",
+   "tcga_set": "t_luad_kras",
+   "cohort": "cptac3_luad",
+   "kind": "mut",
+   "gene": "KRAS",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 448,
+   "tcga_classes": {
+    "wt": 316,
+    "mut": 132
+   },
+   "n_out": 227,
+   "out_classes": {
+    "mut": 68,
+    "wt": 159
+   }
+  },
+  {
+   "task": "z_luad_egfr",
+   "tcga_set": "t_luad_egfr",
+   "cohort": "cptac3_luad",
+   "kind": "mut",
+   "gene": "EGFR",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 448,
+   "tcga_classes": {
+    "wt": 391,
+    "mut": 57
+   },
+   "n_out": 227,
+   "out_classes": {
+    "mut": 68,
+    "wt": 159
+   }
+  },
+  {
+   "task": "z_luad_stk11",
+   "tcga_set": "t_luad_stk11",
+   "cohort": "cptac3_luad",
+   "kind": "mut",
+   "gene": "STK11",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 448,
+   "tcga_classes": {
+    "wt": 387,
+    "mut": 61
+   },
+   "n_out": 227,
+   "out_classes": {
+    "mut": 33,
+    "wt": 194
+   }
+  },
+  {
+   "task": "z_luad_keap1",
+   "tcga_set": "t_luad_keap1",
+   "cohort": "cptac3_luad",
+   "kind": "mut",
+   "gene": "KEAP1",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 448,
+   "tcga_classes": {
+    "wt": 369,
+    "mut": 79
+   },
+   "n_out": 227,
+   "out_classes": {
+    "mut": 24,
+    "wt": 203
+   }
+  },
+  {
+   "task": "z_luad_cdkn2adel",
+   "tcga_set": "t_luad_cdkn2adel",
+   "cohort": "cptac3_luad",
+   "kind": "del",
+   "gene": "CDKN2A",
+   "class": "driver",
+   "classes_scored": [
+    "del",
+    "not"
+   ],
+   "n_tcga": 448,
+   "tcga_classes": {
+    "not": 378,
+    "del": 70
+   },
+   "n_out": 226,
+   "out_classes": {
+    "del": 34,
+    "not": 192
+   }
+  },
+  {
+   "task": "z_lusc_cdkn2adel",
+   "tcga_set": "t_lusc_cdkn2adel",
+   "cohort": "cptac3_lusc",
+   "kind": "del",
+   "gene": "CDKN2A",
+   "class": "driver",
+   "classes_scored": [
+    "del",
+    "not"
+   ],
+   "n_tcga": 356,
+   "tcga_classes": {
+    "not": 263,
+    "del": 93
+   },
+   "n_out": 107,
+   "out_classes": {
+    "del": 23,
+    "not": 84
+   }
+  },
+  {
+   "task": "z_lusc_sox2amp",
+   "tcga_set": "t_lusc_sox2amp",
+   "cohort": "cptac3_lusc",
+   "kind": "amp",
+   "gene": "SOX2",
+   "class": "driver",
+   "classes_scored": [
+    "amp",
+    "not"
+   ],
+   "n_tcga": 356,
+   "tcga_classes": {
+    "not": 221,
+    "amp": 135
+   },
+   "n_out": 107,
+   "out_classes": {
+    "amp": 30,
+    "not": 77
+   }
+  },
+  {
+   "task": "z_lusc_kmt2d",
+   "tcga_set": "t_lusc_kmt2d",
+   "cohort": "cptac3_lusc",
+   "kind": "mut",
+   "gene": "KMT2D",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 346,
+   "tcga_classes": {
+    "wt": 270,
+    "mut": 76
+   },
+   "n_out": 107,
+   "out_classes": {
+    "mut": 23,
+    "wt": 84
+   }
+  },
+  {
+   "task": "z_lusc_pik3caamp",
+   "tcga_set": "t_lusc_pik3caamp",
+   "cohort": "cptac3_lusc",
+   "kind": "amp",
+   "gene": "PIK3CA",
+   "class": "driver",
+   "classes_scored": [
+    "amp",
+    "not"
+   ],
+   "n_tcga": 356,
+   "tcga_classes": {
+    "not": 229,
+    "amp": 127
+   },
+   "n_out": 107,
+   "out_classes": {
+    "amp": 26,
+    "not": 81
+   }
+  },
+  {
+   "task": "z_kirc_pbrm1",
+   "tcga_set": "t_kirc_pbrm1",
+   "cohort": "cptac3_kirc",
+   "kind": "mut",
+   "gene": "PBRM1",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 257,
+   "tcga_classes": {
+    "wt": 150,
+    "mut": 107
+   },
+   "n_out": 221,
+   "out_classes": {
+    "mut": 69,
+    "wt": 152
+   }
+  },
+  {
+   "task": "z_kirc_setd2",
+   "tcga_set": "t_kirc_setd2",
+   "cohort": "cptac3_kirc",
+   "kind": "mut",
+   "gene": "SETD2",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 257,
+   "tcga_classes": {
+    "wt": 218,
+    "mut": 39
+   },
+   "n_out": 221,
+   "out_classes": {
+    "mut": 28,
+    "wt": 193
+   }
+  },
+  {
+   "task": "z_kirc_bap1",
+   "tcga_set": "t_kirc_bap1",
+   "cohort": "cptac3_kirc",
+   "kind": "mut",
+   "gene": "BAP1",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 257,
+   "tcga_classes": {
+    "wt": 232,
+    "mut": 25
+   },
+   "n_out": 221,
+   "out_classes": {
+    "mut": 29,
+    "wt": 192
+   }
+  },
+  {
+   "task": "z_kirc_grade",
+   "tcga_set": "t_kirc_grade",
+   "cohort": "cptac3_kirc",
+   "kind": "grade",
+   "gene": null,
+   "class": "expression",
+   "classes_scored": [
+    "G2",
+    "G3",
+    "G4"
+   ],
+   "n_tcga": 296,
+   "tcga_classes": {
+    "G2": 126,
+    "G3": 122,
+    "G4": 48,
+    "G1": 8
+   },
+   "n_out": 203,
+   "out_classes": {
+    "G2": 114,
+    "G3": 68,
+    "G4": 21
+   }
+  },
+  {
+   "task": "z_ucec_pten",
+   "tcga_set": "t_ucec_pten",
+   "cohort": "cptac3_ucec",
+   "kind": "mut",
+   "gene": "PTEN",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 400,
+   "tcga_classes": {
+    "mut": 250,
+    "wt": 150
+   },
+   "n_out": 238,
+   "out_classes": {
+    "mut": 186,
+    "wt": 52
+   }
+  },
+  {
+   "task": "z_ucec_tp53",
+   "tcga_set": "t_ucec_tp53",
+   "cohort": "cptac3_ucec",
+   "kind": "mut",
+   "gene": "TP53",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 400,
+   "tcga_classes": {
+    "wt": 242,
+    "mut": 158
+   },
+   "n_out": 238,
+   "out_classes": {
+    "mut": 60,
+    "wt": 178
+   }
+  },
+  {
+   "task": "z_ucec_ctnnb1",
+   "tcga_set": "t_ucec_ctnnb1",
+   "cohort": "cptac3_ucec",
+   "kind": "mut",
+   "gene": "CTNNB1",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 400,
+   "tcga_classes": {
+    "wt": 309,
+    "mut": 91
+   },
+   "n_out": 238,
+   "out_classes": {
+    "mut": 65,
+    "wt": 173
+   }
+  },
+  {
+   "task": "z_ucec_arid1a",
+   "tcga_set": "t_ucec_arid1a",
+   "cohort": "cptac3_ucec",
+   "kind": "mut",
+   "gene": "ARID1A",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 400,
+   "tcga_classes": {
+    "wt": 227,
+    "mut": 173
+   },
+   "n_out": 238,
+   "out_classes": {
+    "mut": 128,
+    "wt": 110
+   }
+  },
+  {
+   "task": "z_ucec_pik3ca",
+   "tcga_set": "t_ucec_pik3ca",
+   "cohort": "cptac3_ucec",
+   "kind": "mut",
+   "gene": "PIK3CA",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 400,
+   "tcga_classes": {
+    "wt": 205,
+    "mut": 195
+   },
+   "n_out": 238,
+   "out_classes": {
+    "mut": 101,
+    "wt": 137
+   }
+  },
+  {
+   "task": "z_ucec_kras",
+   "tcga_set": "t_ucec_kras",
+   "cohort": "cptac3_ucec",
+   "kind": "mut",
+   "gene": "KRAS",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 400,
+   "tcga_classes": {
+    "wt": 327,
+    "mut": 73
+   },
+   "n_out": 238,
+   "out_classes": {
+    "mut": 64,
+    "wt": 174
+   }
+  },
+  {
+   "task": "z_stad_tp53",
+   "tcga_set": "t_stad_tp53",
+   "cohort": "cptac3_stad",
+   "kind": "mut",
+   "gene": "TP53",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 366,
+   "tcga_classes": {
+    "wt": 184,
+    "mut": 182
+   },
+   "n_out": 147,
+   "out_classes": {
+    "mut": 65,
+    "wt": 82
+   }
+  },
+  {
+   "task": "z_stad_arid1a",
+   "tcga_set": "t_stad_arid1a",
+   "cohort": "cptac3_stad",
+   "kind": "mut",
+   "gene": "ARID1A",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 366,
+   "tcga_classes": {
+    "wt": 275,
+    "mut": 91
+   },
+   "n_out": 147,
+   "out_classes": {
+    "mut": 36,
+    "wt": 111
+   }
+  },
+  {
+   "task": "z_stad_pik3ca",
+   "tcga_set": "t_stad_pik3ca",
+   "cohort": "cptac3_stad",
+   "kind": "mut",
+   "gene": "PIK3CA",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 366,
+   "tcga_classes": {
+    "wt": 305,
+    "mut": 61
+   },
+   "n_out": 147,
+   "out_classes": {
+    "mut": 29,
+    "wt": 118
+   }
+  },
+  {
+   "task": "z_hnsc_fat1",
+   "tcga_set": "t_hnsc_fat1",
+   "cohort": "cptac3_hnsc",
+   "kind": "mut",
+   "gene": "FAT1",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 490,
+   "tcga_classes": {
+    "wt": 382,
+    "mut": 108
+   },
+   "n_out": 105,
+   "out_classes": {
+    "mut": 24,
+    "wt": 81
+   }
+  },
+  {
+   "task": "z_hnsc_notch1",
+   "tcga_set": "t_hnsc_notch1",
+   "cohort": "cptac3_hnsc",
+   "kind": "mut",
+   "gene": "NOTCH1",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 490,
+   "tcga_classes": {
+    "wt": 403,
+    "mut": 87
+   },
+   "n_out": 105,
+   "out_classes": {
+    "mut": 27,
+    "wt": 78
+   }
+  },
+  {
+   "task": "z_hnsc_cdkn2a",
+   "tcga_set": "t_hnsc_cdkn2a",
+   "cohort": "cptac3_hnsc",
+   "kind": "mut",
+   "gene": "CDKN2A",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 490,
+   "tcga_classes": {
+    "wt": 388,
+    "mut": 102
+   },
+   "n_out": 105,
+   "out_classes": {
+    "mut": 26,
+    "wt": 79
+   }
+  },
+  {
+   "task": "z_paad_tp53",
+   "tcga_set": "t_paad_tp53",
+   "cohort": "cptac3_paad",
+   "kind": "mut",
+   "gene": "TP53",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 169,
+   "tcga_classes": {
+    "mut": 102,
+    "wt": 67
+   },
+   "n_out": 140,
+   "out_classes": {
+    "mut": 95,
+    "wt": 45
+   }
+  },
+  {
+   "task": "z_paad_smad4",
+   "tcga_set": "t_paad_smad4",
+   "cohort": "cptac3_paad",
+   "kind": "mut",
+   "gene": "SMAD4",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 169,
+   "tcga_classes": {
+    "wt": 133,
+    "mut": 36
+   },
+   "n_out": 140,
+   "out_classes": {
+    "mut": 22,
+    "wt": 118
+   }
+  },
+  {
+   "task": "z_paad_kras",
+   "tcga_set": "t_paad_kras",
+   "cohort": "cptac3_paad",
+   "kind": "mut",
+   "gene": "KRAS",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 169,
+   "tcga_classes": {
+    "mut": 110,
+    "wt": 59
+   },
+   "n_out": 140,
+   "out_classes": {
+    "mut": 116,
+    "wt": 24
+   }
+  },
+  {
+   "task": "z_paad_cdkn2a",
+   "tcga_set": "t_paad_cdkn2a",
+   "cohort": "cptac3_paad",
+   "kind": "mut",
+   "gene": "CDKN2A",
+   "class": "driver",
+   "classes_scored": [
+    "mut",
+    "wt"
+   ],
+   "n_tcga": 169,
+   "tcga_classes": {
+    "wt": 135,
+    "mut": 34
+   },
+   "n_out": 140,
+   "out_classes": {
+    "mut": 29,
+    "wt": 111
+   }
+  }
+ ],
+ "n_tasks": 30,
+ "n_cohorts": 7,
+ "cohorts": [
+  "cptac3_hnsc",
+  "cptac3_kirc",
+  "cptac3_luad",
+  "cptac3_lusc",
+  "cptac3_paad",
+  "cptac3_stad",
+  "cptac3_ucec"
+ ],
+ "testable_K0": true,
+ "rejected": [
+  [
+   "z_luad_nkx21amp",
+   "cohort already has 6 tasks"
+  ],
+  [
+   "z_lusc_nfe2l2",
+   "outside rule failed: classes kept ['wt'], outside counts {'wt': 98, 'mut': 9}"
+  ],
+  [
+   "z_lusc_tp53",
+   "outside rule failed: classes kept ['mut'], outside counts {'mut': 99, 'wt': 8}"
+  ],
+  [
+   "z_kirc_kdm5c",
+   "TCGA rule failed (n 242, k 1, dropped {'mut': 15})"
+  ],
+  [
+   "z_kirc_cdkn2adel",
+   "TCGA rule failed (n 297, k 1, dropped {'del': 9})"
+  ],
+  [
+   "cptac3_gbm",
+   "cohort dropped: TCGA complete case 0 < 150"
+  ],
+  [
+   "cptac3_skcm",
+   "cohort dropped: TCGA complete case 71 < 150"
+  ],
+  [
+   "cptac3_laml",
+   "cohort dropped: TCGA complete case 0 < 150"
+  ],
+  [
+   "z_stad_cdh1",
+   "outside rule failed: classes kept ['wt'], outside counts {'wt': 138, 'mut': 9}"
+  ],
+  [
+   "z_hnsc_tp53",
+   "outside rule failed: classes kept ['mut'], outside counts {'mut': 91, 'wt': 14}"
+  ],
+  [
+   "z_hnsc_pik3ca",
+   "outside rule failed: classes kept ['wt'], outside counts {'wt': 95, 'mut': 10}"
+  ]
+ ]
+}

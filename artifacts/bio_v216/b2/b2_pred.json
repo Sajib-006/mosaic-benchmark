@@ -1,0 +1,6 @@
+{
+ "n_classes": 63,
+ "n_flag": 21,
+ "AUC_core_for_flag": 0.4988662131519274,
+ "PASS": false
+}

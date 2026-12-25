@@ -1,0 +1,15 @@
+name,value,se,n_tasks,status
+meth_loss_epigenetic_all,0.8928510403154533,0.02363919713447061,13,"post hoc, descriptive"
+meth_loss_epigenetic_methylation_defined,0.8591433162984369,0.027019714341023734,9,"post hoc, descriptive"
+meth_loss_epigenetic_other_definition,0.9686934193537401,0.010707384219298609,4,"post hoc, descriptive"
+meth_loss_other_labels,0.9993043777700423,0.005319448419544662,50,"post hoc, descriptive"
+outside_tie_f1_0.65_ratio,1.0053314032411225,,22,"post hoc, descriptive"
+outside_tie_f1_0.65_lo,0.9931750757454694,,22,"post hoc, descriptive"
+outside_tie_f1_0.65_hi,1.0176365225276598,,22,"post hoc, descriptive"
+outside_tie_f1_0.65_p,0.0003103002102466752,,22,"post hoc, descriptive"
+outside_tie_f1_0.65_n,22.0,,22,"post hoc, descriptive"
+outside_tie_f1_0.65_cohorts,6.0,,22,"post hoc, descriptive"
+outside_ratio_min,0.9370337029804802,,30,file value
+outside_ratio_max,1.171474176262684,,30,file value
+v217_noncircular_map_regret,0.01750000000000001,0.004039389392800188,16,"post hoc, descriptive"
+v217_noncircular_always_enet_regret,0.0164375,0.003561330217301767,16,"post hoc, descriptive"

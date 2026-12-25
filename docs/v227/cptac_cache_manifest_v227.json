@@ -1,0 +1,63 @@
+{
+ "n_patients": 1023,
+ "shapes": {
+  "mrna": [
+   1023,
+   60669
+  ],
+  "prot": [
+   1023,
+   15094
+  ],
+  "phos": [
+   1023,
+   126662
+  ]
+ },
+ "cohort_counts": {
+  "luad": 106,
+  "lusc": 108,
+  "kirc": 103,
+  "gbm": 99,
+  "ucec": 95,
+  "hnsc": 108,
+  "paad": 105,
+  "brca": 121,
+  "coad": 96,
+  "ov": 82
+ },
+ "files": {
+  "cptac_cohort.npy": {
+   "bytes": 16496,
+   "sha256": "cbd6df04b6bc99ed5b3716c9bdbc4af8c7aa91e0e5aea07fb41161f1d2ecc23b"
+  },
+  "cptac_mrna.npy": {
+   "bytes": 248257676,
+   "sha256": "923c746444cd8c212c819bd820e5393f18ac291f4c18cd163004837a8e1485f0"
+  },
+  "cptac_mrna_features.npy": {
+   "bytes": 5824352,
+   "sha256": "48b10c45a09178bfd514a021ac92aadf63913b882c99746d59135e438b0f9c58"
+  },
+  "cptac_patients.npy": {
+   "bytes": 36956,
+   "sha256": "4ff2972e37ce651ac5c5153ea02a979a5b510b229763cc37b4d771da3d852437"
+  },
+  "cptac_phos.npy": {
+   "bytes": 518301032,
+   "sha256": "a4870960a8bdb2cc3f8baaf512d17920318c34982a19b1939af21ad5a0cc3f25"
+  },
+  "cptac_phos_features.npy": {
+   "bytes": 32932248,
+   "sha256": "e6847e362cdd05c087d7a290ae194c43099c372f0e66308a5e2cbf576d8ebded"
+  },
+  "cptac_prot.npy": {
+   "bytes": 61764776,
+   "sha256": "f5ac887fa6e8703f6070cce96cf93cc429bd5921e32653fce8cd27a415328687"
+  },
+  "cptac_prot_features.npy": {
+   "bytes": 1086896,
+   "sha256": "75e1ad75414bcb174e6e1dbe71f41a2739acba5526452481d00cf3b932804439"
+  }
+ }
+}

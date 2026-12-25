@@ -1,0 +1,16 @@
+{
+ "arm": "cptac",
+ "size": 300,
+ "label": "cptac__all__prot_u000_dense_d0",
+ "train": 300,
+ "test": 205,
+ "rows": {
+  "prefilter": 1.3,
+  "XGB_M": 19.8,
+  "total_M_xgb": 21.2,
+  "XGB": 34.8,
+  "total_F_xgb": 36.1
+ },
+ "nvidia_smi_peak_mib": 829,
+ "wall_s": 57.3
+}

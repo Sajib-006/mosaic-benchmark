@@ -1,0 +1,16 @@
+{
+ "arm": "tcga",
+ "size": 500,
+ "label": "pooled__all__meth_u000_dense_d0",
+ "train": 500,
+ "test": 1116,
+ "rows": {
+  "prefilter": 5.0,
+  "XGB_M": 25.7,
+  "total_M_xgb": 31.0,
+  "XGB": 46.8,
+  "total_F_xgb": 51.8
+ },
+ "nvidia_smi_peak_mib": 837,
+ "wall_s": 82.9
+}

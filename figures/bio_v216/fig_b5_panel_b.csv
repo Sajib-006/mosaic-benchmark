@@ -1,0 +1,9 @@
+task,endpoint,n,events,n_disagree,events_disagree,powered,df,LR,p,p_holm
+brca_tcga,PFI,765,106,63,7,False,,,,
+coadread,PFI,344,89,14,1,False,,,,
+hnsc,PFI,276,109,28,12,True,3.0,1.173016293833825,0.759483124855915,0.759483124855915
+kipan,PFI,636,165,7,2,False,,,,
+lgg,PFI,507,191,62,23,True,1.0,21.03746127687145,4.503906018075559e-06,9.007812036151115e-06
+prad,PFI,314,55,22,2,False,,,,
+stad,PFI,332,114,15,7,False,,,,
+ucec,PFI,395,93,30,5,False,,,,

@@ -1,0 +1,1672 @@
+{
+ "summary": {
+  "n": 198,
+  "mean_r2": -0.17579775116850946,
+  "max_r2": 0.14653414527684794,
+  "min_r2": -0.47229145594668553,
+  "K6_fires": false,
+  "by_group": {
+   "pooled_meth_dense": {
+    "n": 4,
+    "mean": 0.03429994456822491,
+    "max": 0.07098529542113896
+   },
+   "pooled_meth_sparse": {
+    "n": 4,
+    "mean": -0.017068512098442623,
+    "max": -0.011733495047128173
+   },
+   "pooled_mirna_dense": {
+    "n": 4,
+    "mean": 0.02347507700462445,
+    "max": 0.14653414527684794
+   },
+   "pooled_mirna_sparse": {
+    "n": 4,
+    "mean": -0.031218452057016233,
+    "max": 0.03514519370157165
+   },
+   "pooled_rppa_dense": {
+    "n": 4,
+    "mean": -0.0867251954135716,
+    "max": -0.07693027930026197
+   },
+   "pooled_rppa_sparse": {
+    "n": 4,
+    "mean": -0.09841694744228319,
+    "max": -0.09035866700775297
+   },
+   "pooled_extra_meth_dense_per_cancer": {
+    "n": 2,
+    "mean": -0.005564620504432072,
+    "max": -0.003801933454641304
+   },
+   "pooled_extra_mirna_dense_per_cancer": {
+    "n": 2,
+    "mean": -0.05499530596020574,
+    "max": -0.04719688733098848
+   },
+   "pooled_extra_rppa_dense_per_cancer": {
+    "n": 2,
+    "mean": -0.06917290081655203,
+    "max": -0.06215472123185406
+   },
+   "single_meth_dense": {
+    "n": 28,
+    "mean": -0.2192833426150482,
+    "max": 0.09364392903211427
+   },
+   "single_meth_sparse": {
+    "n": 28,
+    "mean": -0.1793952804699181,
+    "max": -0.07630011838646955
+   },
+   "single_mirna_dense": {
+    "n": 28,
+    "mean": -0.24426160277693107,
+    "max": 0.0038973713258354525
+   },
+   "single_mirna_sparse": {
+    "n": 28,
+    "mean": -0.22738758170737303,
+    "max": -0.07639105117020017
+   },
+   "single_rppa_dense": {
+    "n": 28,
+    "mean": -0.15607293390807295,
+    "max": -0.023439429309115134
+   },
+   "single_rppa_sparse": {
+    "n": 28,
+    "mean": -0.18238042763153622,
+    "max": -0.052629971792531816
+   }
+  }
+ },
+ "labels": [
+  {
+   "name": "pooled__all__meth_u025_dense_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.25,
+   "r2": 0.03430175684937109
+  },
+  {
+   "name": "pooled__all__meth_u025_sparse_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.25,
+   "r2": -0.01761626561682572
+  },
+  {
+   "name": "pooled__all__meth_u050_dense_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": 0.018988596879891295
+  },
+  {
+   "name": "pooled__all__meth_u050_sparse_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.011733495047128173
+  },
+  {
+   "name": "pooled__all__meth_u075_dense_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.75,
+   "r2": 0.012924129122498296
+  },
+  {
+   "name": "pooled__all__meth_u075_sparse_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.75,
+   "r2": -0.02341850863762107
+  },
+  {
+   "name": "pooled__all__meth_u100_dense_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": 0.07098529542113896
+  },
+  {
+   "name": "pooled__all__meth_u100_sparse_d0",
+   "arm": "pooled",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.015505779092195526
+  },
+  {
+   "name": "pooled__all__mirna_u025_dense_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.25,
+   "r2": -0.03969005533846204
+  },
+  {
+   "name": "pooled__all__mirna_u025_sparse_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.25,
+   "r2": -0.06510302490794784
+  },
+  {
+   "name": "pooled__all__mirna_u050_dense_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.042558437899467894
+  },
+  {
+   "name": "pooled__all__mirna_u050_sparse_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": 0.03514519370157165
+  },
+  {
+   "name": "pooled__all__mirna_u075_dense_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.75,
+   "r2": 0.029614655979579796
+  },
+  {
+   "name": "pooled__all__mirna_u075_sparse_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.75,
+   "r2": -0.05008052675913888
+  },
+  {
+   "name": "pooled__all__mirna_u100_dense_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": 0.14653414527684794
+  },
+  {
+   "name": "pooled__all__mirna_u100_sparse_d0",
+   "arm": "pooled",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.04483545026254987
+  },
+  {
+   "name": "pooled__all__rppa_u025_dense_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.25,
+   "r2": -0.10127775918638693
+  },
+  {
+   "name": "pooled__all__rppa_u025_sparse_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.25,
+   "r2": -0.09171198992150753
+  },
+  {
+   "name": "pooled__all__rppa_u050_dense_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.07914295487936474
+  },
+  {
+   "name": "pooled__all__rppa_u050_sparse_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.09249106016919018
+  },
+  {
+   "name": "pooled__all__rppa_u075_dense_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.75,
+   "r2": -0.07693027930026197
+  },
+  {
+   "name": "pooled__all__rppa_u075_sparse_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.75,
+   "r2": -0.11910607267068207
+  },
+  {
+   "name": "pooled__all__rppa_u100_dense_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.08954978828827276
+  },
+  {
+   "name": "pooled__all__rppa_u100_sparse_d0",
+   "arm": "pooled",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.09035866700775297
+  },
+  {
+   "name": "pooled_extra__all__meth_u050_dense_per_cancer_d0",
+   "arm": "pooled_extra",
+   "layer": "meth",
+   "kind": "dense_per_cancer",
+   "u": 0.5,
+   "r2": -0.007327307554222839
+  },
+  {
+   "name": "pooled_extra__all__meth_u100_dense_per_cancer_d0",
+   "arm": "pooled_extra",
+   "layer": "meth",
+   "kind": "dense_per_cancer",
+   "u": 1.0,
+   "r2": -0.003801933454641304
+  },
+  {
+   "name": "pooled_extra__all__mirna_u050_dense_per_cancer_d0",
+   "arm": "pooled_extra",
+   "layer": "mirna",
+   "kind": "dense_per_cancer",
+   "u": 0.5,
+   "r2": -0.062793724589423
+  },
+  {
+   "name": "pooled_extra__all__mirna_u100_dense_per_cancer_d0",
+   "arm": "pooled_extra",
+   "layer": "mirna",
+   "kind": "dense_per_cancer",
+   "u": 1.0,
+   "r2": -0.04719688733098848
+  },
+  {
+   "name": "pooled_extra__all__rppa_u050_dense_per_cancer_d0",
+   "arm": "pooled_extra",
+   "layer": "rppa",
+   "kind": "dense_per_cancer",
+   "u": 0.5,
+   "r2": -0.07619108040125
+  },
+  {
+   "name": "pooled_extra__all__rppa_u100_dense_per_cancer_d0",
+   "arm": "pooled_extra",
+   "layer": "rppa",
+   "kind": "dense_per_cancer",
+   "u": 1.0,
+   "r2": -0.06215472123185406
+  },
+  {
+   "name": "single__BRCA__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.12903844487013294
+  },
+  {
+   "name": "single__BRCA__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.07186421945205201
+  },
+  {
+   "name": "single__BRCA__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.3206948509193519
+  },
+  {
+   "name": "single__BRCA__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.18271888844398432
+  },
+  {
+   "name": "single__BRCA__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.21020129828426604
+  },
+  {
+   "name": "single__BRCA__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.21190618770088743
+  },
+  {
+   "name": "single__BRCA__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1514850138513244
+  },
+  {
+   "name": "single__BRCA__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.17984242055755173
+  },
+  {
+   "name": "single__BRCA__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.0880051414381362
+  },
+  {
+   "name": "single__BRCA__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.07639105117020017
+  },
+  {
+   "name": "single__BRCA__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.13013912309892683
+  },
+  {
+   "name": "single__BRCA__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.12915297561774053
+  },
+  {
+   "name": "single__BRCA__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.20423611694162136
+  },
+  {
+   "name": "single__BRCA__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.13271987294114962
+  },
+  {
+   "name": "single__BRCA__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1312253028464816
+  },
+  {
+   "name": "single__BRCA__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.23028220153105305
+  },
+  {
+   "name": "single__BRCA__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.23322373171419652
+  },
+  {
+   "name": "single__BRCA__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.23990298322813963
+  },
+  {
+   "name": "single__BRCA__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.16898616946576905
+  },
+  {
+   "name": "single__BRCA__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.2197726493348089
+  },
+  {
+   "name": "single__BRCA__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.14136803058206926
+  },
+  {
+   "name": "single__BRCA__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.12750912553458105
+  },
+  {
+   "name": "single__BRCA__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.16597131309551605
+  },
+  {
+   "name": "single__BRCA__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.21930051225444336
+  },
+  {
+   "name": "single__LGG__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2372587483794888
+  },
+  {
+   "name": "single__LGG__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2588021252414858
+  },
+  {
+   "name": "single__LGG__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.19164729958229731
+  },
+  {
+   "name": "single__LGG__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.25296845357567865
+  },
+  {
+   "name": "single__LGG__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.24744200401179905
+  },
+  {
+   "name": "single__LGG__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.19196708976653554
+  },
+  {
+   "name": "single__LGG__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.23548416424670382
+  },
+  {
+   "name": "single__LGG__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2623706882433017
+  },
+  {
+   "name": "single__LGG__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.3055315101358298
+  },
+  {
+   "name": "single__LGG__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.27214346493371755
+  },
+  {
+   "name": "single__LGG__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.21241844345719452
+  },
+  {
+   "name": "single__LGG__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.26161210782050737
+  },
+  {
+   "name": "single__LGG__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.16901145712291687
+  },
+  {
+   "name": "single__LGG__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.023439429309115134
+  },
+  {
+   "name": "single__LGG__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2731355911202018
+  },
+  {
+   "name": "single__LGG__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.18566435904154321
+  },
+  {
+   "name": "single__LGG__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.052629971792531816
+  },
+  {
+   "name": "single__LGG__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2349616684979967
+  },
+  {
+   "name": "single__LGG__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.3156730478131362
+  },
+  {
+   "name": "single__LGG__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.2857250575265857
+  },
+  {
+   "name": "single__LGG__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.28743424055686306
+  },
+  {
+   "name": "single__LGG__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.33439404019036245
+  },
+  {
+   "name": "single__LGG__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.06961325218264158
+  },
+  {
+   "name": "single__LGG__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.15690220406022326
+  },
+  {
+   "name": "single__THCA__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.08390645200208513
+  },
+  {
+   "name": "single__THCA__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.15305411273310532
+  },
+  {
+   "name": "single__THCA__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": 0.09364392903211427
+  },
+  {
+   "name": "single__THCA__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1781295485699539
+  },
+  {
+   "name": "single__THCA__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.07630011838646955
+  },
+  {
+   "name": "single__THCA__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.17344108447601791
+  },
+  {
+   "name": "single__THCA__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.32967424301357307
+  },
+  {
+   "name": "single__THCA__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.32457423764686855
+  },
+  {
+   "name": "single__THCA__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2211513413903241
+  },
+  {
+   "name": "single__THCA__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.31967300742000004
+  },
+  {
+   "name": "single__THCA__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2687764200345526
+  },
+  {
+   "name": "single__THCA__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.29493513304960106
+  },
+  {
+   "name": "single__THCA__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.10090146472258099
+  },
+  {
+   "name": "single__THCA__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.12577578079271312
+  },
+  {
+   "name": "single__THCA__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1483980961423279
+  },
+  {
+   "name": "single__THCA__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1469396999721273
+  },
+  {
+   "name": "single__THCA__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.13632598536950713
+  },
+  {
+   "name": "single__THCA__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.16482365245395636
+  },
+  {
+   "name": "single__THCA__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.11940937034628107
+  },
+  {
+   "name": "single__THCA__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.10051916252237403
+  },
+  {
+   "name": "single__THCA__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.29111684702910123
+  },
+  {
+   "name": "single__THCA__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.28913782059207027
+  },
+  {
+   "name": "single__THCA__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.14933225947913376
+  },
+  {
+   "name": "single__THCA__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.149336074767628
+  },
+  {
+   "name": "single__PRAD__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.22773868263824903
+  },
+  {
+   "name": "single__PRAD__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.22698979390543572
+  },
+  {
+   "name": "single__PRAD__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.185232427865494
+  },
+  {
+   "name": "single__PRAD__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2134081322742012
+  },
+  {
+   "name": "single__PRAD__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1439966372964394
+  },
+  {
+   "name": "single__PRAD__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.16243478904872366
+  },
+  {
+   "name": "single__PRAD__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": 0.0038973713258354525
+  },
+  {
+   "name": "single__PRAD__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1321114302850397
+  },
+  {
+   "name": "single__PRAD__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.09905838530774935
+  },
+  {
+   "name": "single__PRAD__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.12680141013317625
+  },
+  {
+   "name": "single__PRAD__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.12915867923006608
+  },
+  {
+   "name": "single__PRAD__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.14685418785018034
+  },
+  {
+   "name": "single__PRAD__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.22852703245129669
+  },
+  {
+   "name": "single__PRAD__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1981845347461737
+  },
+  {
+   "name": "single__PRAD__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.16178322932915656
+  },
+  {
+   "name": "single__PRAD__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.13440531925911925
+  },
+  {
+   "name": "single__PRAD__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.12637911247042322
+  },
+  {
+   "name": "single__PRAD__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.220312630868307
+  },
+  {
+   "name": "single__PRAD__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.12799618158508785
+  },
+  {
+   "name": "single__PRAD__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.17878030340224638
+  },
+  {
+   "name": "single__PRAD__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.20029291113052206
+  },
+  {
+   "name": "single__PRAD__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.11200156571182274
+  },
+  {
+   "name": "single__PRAD__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.1281286559081476
+  },
+  {
+   "name": "single__PRAD__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.1583476378301012
+  },
+  {
+   "name": "single__BLCA__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.18884848572790824
+  },
+  {
+   "name": "single__BLCA__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.34973019060515753
+  },
+  {
+   "name": "single__BLCA__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.24693550628045657
+  },
+  {
+   "name": "single__BLCA__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.17600039433243642
+  },
+  {
+   "name": "single__BLCA__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1184046136046637
+  },
+  {
+   "name": "single__BLCA__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.19235658251911802
+  },
+  {
+   "name": "single__BLCA__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.286903165540054
+  },
+  {
+   "name": "single__BLCA__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2247293538296129
+  },
+  {
+   "name": "single__BLCA__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.26274623817265774
+  },
+  {
+   "name": "single__BLCA__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2563040555537728
+  },
+  {
+   "name": "single__BLCA__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.3435465080666278
+  },
+  {
+   "name": "single__BLCA__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.3190189610608749
+  },
+  {
+   "name": "single__BLCA__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.22435797653518508
+  },
+  {
+   "name": "single__BLCA__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.18554961692330463
+  },
+  {
+   "name": "single__BLCA__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.16698760747801966
+  },
+  {
+   "name": "single__BLCA__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.18014239001068288
+  },
+  {
+   "name": "single__BLCA__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.15690227096806475
+  },
+  {
+   "name": "single__BLCA__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2037655042396913
+  },
+  {
+   "name": "single__BLCA__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.23480118822111806
+  },
+  {
+   "name": "single__BLCA__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.13704917845915854
+  },
+  {
+   "name": "single__BLCA__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.36666941200558023
+  },
+  {
+   "name": "single__BLCA__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.28993465644826655
+  },
+  {
+   "name": "single__BLCA__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.1317524094657625
+  },
+  {
+   "name": "single__BLCA__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.17523345814159286
+  },
+  {
+   "name": "single__UCEC__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.3575119627709762
+  },
+  {
+   "name": "single__UCEC__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2897526421558445
+  },
+  {
+   "name": "single__UCEC__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2742936735904822
+  },
+  {
+   "name": "single__UCEC__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.09894773754936326
+  },
+  {
+   "name": "single__UCEC__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1791542549860088
+  },
+  {
+   "name": "single__UCEC__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.14444627491242024
+  },
+  {
+   "name": "single__UCEC__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.31387270837535586
+  },
+  {
+   "name": "single__UCEC__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.2824454772271128
+  },
+  {
+   "name": "single__UCEC__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.47229145594668553
+  },
+  {
+   "name": "single__UCEC__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.3913841302709893
+  },
+  {
+   "name": "single__UCEC__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2518970688977691
+  },
+  {
+   "name": "single__UCEC__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.20502687394569663
+  },
+  {
+   "name": "single__UCEC__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1330527012951337
+  },
+  {
+   "name": "single__UCEC__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.12262953548911004
+  },
+  {
+   "name": "single__UCEC__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1417683826808973
+  },
+  {
+   "name": "single__UCEC__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.14052976557583263
+  },
+  {
+   "name": "single__UCEC__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1605734869531803
+  },
+  {
+   "name": "single__UCEC__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.20112243352876735
+  },
+  {
+   "name": "single__UCEC__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.19292152991412181
+  },
+  {
+   "name": "single__UCEC__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.17375381062866602
+  },
+  {
+   "name": "single__UCEC__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.3056714837778025
+  },
+  {
+   "name": "single__UCEC__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.192574130251834
+  },
+  {
+   "name": "single__UCEC__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.1911159341049411
+  },
+  {
+   "name": "single__UCEC__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.20143849905222067
+  },
+  {
+   "name": "single__LUAD__meth_u050_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.37384751218114354
+  },
+  {
+   "name": "single__LUAD__meth_u050_dense_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.17037428433182256
+  },
+  {
+   "name": "single__LUAD__meth_u050_dense_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.33027136265361423
+  },
+  {
+   "name": "single__LUAD__meth_u050_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2051296345722753
+  },
+  {
+   "name": "single__LUAD__meth_u050_sparse_d1",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.20003228065670475
+  },
+  {
+   "name": "single__LUAD__meth_u050_sparse_d2",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.15644233725279744
+  },
+  {
+   "name": "single__LUAD__mirna_u050_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.1908323560021279
+  },
+  {
+   "name": "single__LUAD__mirna_u050_dense_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.24785202466265654
+  },
+  {
+   "name": "single__LUAD__mirna_u050_dense_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.26951176650111286
+  },
+  {
+   "name": "single__LUAD__mirna_u050_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.21248952451131053
+  },
+  {
+   "name": "single__LUAD__mirna_u050_sparse_d1",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.1979751315451026
+  },
+  {
+   "name": "single__LUAD__mirna_u050_sparse_d2",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.30562108944599564
+  },
+  {
+   "name": "single__LUAD__rppa_u050_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.24641772064345902
+  },
+  {
+   "name": "single__LUAD__rppa_u050_dense_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.16225886274477874
+  },
+  {
+   "name": "single__LUAD__rppa_u050_dense_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 0.5,
+   "r2": -0.09289895555006167
+  },
+  {
+   "name": "single__LUAD__rppa_u050_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.2819781215777897
+  },
+  {
+   "name": "single__LUAD__rppa_u050_sparse_d1",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.17306739581137642
+  },
+  {
+   "name": "single__LUAD__rppa_u050_sparse_d2",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 0.5,
+   "r2": -0.23971171473633834
+  },
+  {
+   "name": "single__LUAD__meth_u100_dense_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.40599725702136613
+  },
+  {
+   "name": "single__LUAD__meth_u100_sparse_d0",
+   "arm": "single",
+   "layer": "meth",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.21163934906312298
+  },
+  {
+   "name": "single__LUAD__mirna_u100_dense_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.370196201624188
+  },
+  {
+   "name": "single__LUAD__mirna_u100_sparse_d0",
+   "arm": "single",
+   "layer": "mirna",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.1699816019635061
+  },
+  {
+   "name": "single__LUAD__rppa_u100_dense_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "dense",
+   "u": 1.0,
+   "r2": -0.1608690573842142
+  },
+  {
+   "name": "single__LUAD__rppa_u100_sparse_d0",
+   "arm": "single",
+   "layer": "rppa",
+   "kind": "sparse",
+   "u": 1.0,
+   "r2": -0.2024491879761814
+  }
+ ]
+}

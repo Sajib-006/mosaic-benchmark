@@ -1,0 +1,467 @@
+{
+ "n_tasks": 24,
+ "tasks": {
+  "prad": {
+   "class": "driver",
+   "scores": {
+    "LE": 0.8294,
+    "ENET": 0.9331,
+    "XGB": 0.9269,
+    "MRNA": 0.8737,
+    "L2C": 0.7688
+   },
+   "regret": {
+    "LE": 0.1037,
+    "ENET": 0.0,
+    "XGB": 0.0062,
+    "MRNA": 0.0595,
+    "L2C": 0.1644
+   }
+  },
+  "hnsc": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.8457,
+    "ENET": 0.8463,
+    "XGB": 0.8421,
+    "MRNA": 0.9088,
+    "L2C": 0.8698
+   },
+   "regret": {
+    "LE": 0.0632,
+    "ENET": 0.0625,
+    "XGB": 0.0667,
+    "MRNA": 0.0,
+    "L2C": 0.039
+   }
+  },
+  "ucec": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.8078,
+    "ENET": 0.8036,
+    "XGB": 0.7688,
+    "MRNA": 0.7827,
+    "L2C": 0.795
+   },
+   "regret": {
+    "LE": 0.0,
+    "ENET": 0.0043,
+    "XGB": 0.039,
+    "MRNA": 0.0251,
+    "L2C": 0.0128
+   }
+  },
+  "stad": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.8785,
+    "ENET": 0.8686,
+    "XGB": 0.8483,
+    "MRNA": 0.8644,
+    "L2C": 0.8772
+   },
+   "regret": {
+    "LE": 0.0,
+    "ENET": 0.0098,
+    "XGB": 0.0302,
+    "MRNA": 0.0141,
+    "L2C": 0.0013
+   }
+  },
+  "coadread": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.8354,
+    "ENET": 0.8203,
+    "XGB": 0.8158,
+    "MRNA": 0.8373,
+    "L2C": 0.8324
+   },
+   "regret": {
+    "LE": 0.0019,
+    "ENET": 0.0171,
+    "XGB": 0.0215,
+    "MRNA": 0.0,
+    "L2C": 0.0049
+   }
+  },
+  "kipan": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.9485,
+    "ENET": 0.9734,
+    "XGB": 0.9759,
+    "MRNA": 0.9428,
+    "L2C": 0.9671
+   },
+   "regret": {
+    "LE": 0.0274,
+    "ENET": 0.0025,
+    "XGB": 0.0,
+    "MRNA": 0.0331,
+    "L2C": 0.0088
+   }
+  },
+  "lgg": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.7083,
+    "ENET": 0.709,
+    "XGB": 0.7206,
+    "MRNA": 0.6926,
+    "L2C": 0.6945
+   },
+   "regret": {
+    "LE": 0.0123,
+    "ENET": 0.0117,
+    "XGB": 0.0,
+    "MRNA": 0.0281,
+    "L2C": 0.0261
+   }
+  },
+  "brca": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.749,
+    "ENET": 0.7422,
+    "XGB": 0.6751,
+    "MRNA": 0.7673,
+    "L2C": 0.7593
+   },
+   "regret": {
+    "LE": 0.0183,
+    "ENET": 0.0251,
+    "XGB": 0.0921,
+    "MRNA": 0.0,
+    "L2C": 0.008
+   }
+  },
+  "brca_tcga": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.8479,
+    "ENET": 0.835,
+    "XGB": 0.8452,
+    "MRNA": 0.86,
+    "L2C": 0.845
+   },
+   "regret": {
+    "LE": 0.0121,
+    "ENET": 0.025,
+    "XGB": 0.0148,
+    "MRNA": 0.0,
+    "L2C": 0.015
+   }
+  },
+  "m_hnsc_ccnd1": {
+   "class": "driver",
+   "scores": {
+    "LE": 0.8672,
+    "ENET": 0.9273,
+    "XGB": 0.9422,
+    "MRNA": 0.9042,
+    "L2C": 0.8865
+   },
+   "regret": {
+    "LE": 0.075,
+    "ENET": 0.0149,
+    "XGB": 0.0,
+    "MRNA": 0.038,
+    "L2C": 0.0557
+   }
+  },
+  "m_blca_cdkn2a": {
+   "class": "driver",
+   "scores": {
+    "LE": 0.8593,
+    "ENET": 0.9183,
+    "XGB": 0.9234,
+    "MRNA": 0.8738,
+    "L2C": 0.8611
+   },
+   "regret": {
+    "LE": 0.0641,
+    "ENET": 0.005,
+    "XGB": 0.0,
+    "MRNA": 0.0496,
+    "L2C": 0.0623
+   }
+  },
+  "m_prad_pten": {
+   "class": "driver",
+   "scores": {
+    "LE": 0.8384,
+    "ENET": 0.8582,
+    "XGB": 0.8614,
+    "MRNA": 0.8519,
+    "L2C": 0.8106
+   },
+   "regret": {
+    "LE": 0.023,
+    "ENET": 0.0032,
+    "XGB": 0.0,
+    "MRNA": 0.0095,
+    "L2C": 0.0508
+   }
+  },
+  "m_lihc_myc": {
+   "class": "driver",
+   "scores": {
+    "LE": 0.6236,
+    "ENET": 0.6143,
+    "XGB": 0.5544,
+    "MRNA": 0.6256,
+    "L2C": 0.6423
+   },
+   "regret": {
+    "LE": 0.0187,
+    "ENET": 0.028,
+    "XGB": 0.0878,
+    "MRNA": 0.0167,
+    "L2C": 0.0
+   }
+  },
+  "m_lgg_tert": {
+   "class": "driver",
+   "scores": {
+    "LE": 0.9424,
+    "ENET": 0.9493,
+    "XGB": 0.949,
+    "MRNA": 0.9267,
+    "L2C": 0.9441
+   },
+   "regret": {
+    "LE": 0.0069,
+    "ENET": 0.0,
+    "XGB": 0.0003,
+    "MRNA": 0.0226,
+    "L2C": 0.0052
+   }
+  },
+  "m_lgg_idh": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.9935,
+    "ENET": 0.9968,
+    "XGB": 0.9919,
+    "MRNA": 0.9888,
+    "L2C": 0.9968
+   },
+   "regret": {
+    "LE": 0.0034,
+    "ENET": 0.0,
+    "XGB": 0.005,
+    "MRNA": 0.0081,
+    "L2C": 0.0001
+   }
+  },
+  "m_pcpg_meth": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.8789,
+    "ENET": 0.8978,
+    "XGB": 0.8767,
+    "MRNA": 0.8356,
+    "L2C": 0.896
+   },
+   "regret": {
+    "LE": 0.019,
+    "ENET": 0.0,
+    "XGB": 0.0211,
+    "MRNA": 0.0622,
+    "L2C": 0.0018
+   }
+  },
+  "m_thca_meth": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.8518,
+    "ENET": 0.8359,
+    "XGB": 0.8446,
+    "MRNA": 0.7948,
+    "L2C": 0.8527
+   },
+   "regret": {
+    "LE": 0.0008,
+    "ENET": 0.0167,
+    "XGB": 0.008,
+    "MRNA": 0.0579,
+    "L2C": 0.0
+   }
+  },
+  "m_lihc_meth": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.811,
+    "ENET": 0.8495,
+    "XGB": 0.8586,
+    "MRNA": 0.7112,
+    "L2C": 0.864
+   },
+   "regret": {
+    "LE": 0.053,
+    "ENET": 0.0144,
+    "XGB": 0.0054,
+    "MRNA": 0.1528,
+    "L2C": 0.0
+   }
+  },
+  "m_hnsc_meth": {
+   "class": "epigenetic",
+   "scores": {
+    "LE": 0.8187,
+    "ENET": 0.8452,
+    "XGB": 0.869,
+    "MRNA": 0.6989,
+    "L2C": 0.8956
+   },
+   "regret": {
+    "LE": 0.0768,
+    "ENET": 0.0504,
+    "XGB": 0.0265,
+    "MRNA": 0.1967,
+    "L2C": 0.0
+   }
+  },
+  "m_blca_pap": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.6999,
+    "ENET": 0.6669,
+    "XGB": 0.6803,
+    "MRNA": 0.6977,
+    "L2C": 0.6728
+   },
+   "regret": {
+    "LE": 0.0,
+    "ENET": 0.033,
+    "XGB": 0.0196,
+    "MRNA": 0.0022,
+    "L2C": 0.0271
+   }
+  },
+  "m_prad_gleason": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.5917,
+    "ENET": 0.5684,
+    "XGB": 0.5144,
+    "MRNA": 0.5693,
+    "L2C": 0.5662
+   },
+   "regret": {
+    "LE": 0.0,
+    "ENET": 0.0233,
+    "XGB": 0.0773,
+    "MRNA": 0.0224,
+    "L2C": 0.0255
+   }
+  },
+  "m_kirp_type": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.7615,
+    "ENET": 0.7653,
+    "XGB": 0.778,
+    "MRNA": 0.7537,
+    "L2C": 0.772
+   },
+   "regret": {
+    "LE": 0.0165,
+    "ENET": 0.0127,
+    "XGB": 0.0,
+    "MRNA": 0.0243,
+    "L2C": 0.006
+   }
+  },
+  "m_hnsc_grade": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.5137,
+    "ENET": 0.4836,
+    "XGB": 0.4584,
+    "MRNA": 0.5239,
+    "L2C": 0.5156
+   },
+   "regret": {
+    "LE": 0.0101,
+    "ENET": 0.0403,
+    "XGB": 0.0655,
+    "MRNA": 0.0,
+    "L2C": 0.0083
+   }
+  },
+  "m_thca_mrna": {
+   "class": "expression",
+   "scores": {
+    "LE": 0.8927,
+    "ENET": 0.8826,
+    "XGB": 0.8842,
+    "MRNA": 0.8841,
+    "L2C": 0.8828
+   },
+   "regret": {
+    "LE": 0.0,
+    "ENET": 0.0101,
+    "XGB": 0.0085,
+    "MRNA": 0.0086,
+    "L2C": 0.0099
+   }
+  }
+ },
+ "class_mean_regret": {
+  "driver": {
+   "n": 6,
+   "LE": 0.0486,
+   "ENET": 0.0085,
+   "XGB": 0.0157,
+   "MRNA": 0.0326,
+   "L2C": 0.0564
+  },
+  "epigenetic": {
+   "n": 8,
+   "LE": 0.0194,
+   "ENET": 0.0141,
+   "XGB": 0.0196,
+   "MRNA": 0.0646,
+   "L2C": 0.0026
+  },
+  "expression": {
+   "n": 10,
+   "LE": 0.016,
+   "ENET": 0.0246,
+   "XGB": 0.0345,
+   "MRNA": 0.0119,
+   "L2C": 0.0174
+  }
+ },
+ "map": {
+  "driver": "ENET",
+  "epigenetic": "L2C",
+  "expression": "MRNA"
+ },
+ "v214_alone": {
+  "driver": {
+   "LE": 0.0375,
+   "ENET": 0.0102,
+   "XGB": 0.0176,
+   "MRNA": 0.0273,
+   "L2C": 0.0348
+  },
+  "epigenetic": {
+   "LE": 0.0306,
+   "ENET": 0.0163,
+   "XGB": 0.0132,
+   "MRNA": 0.0955,
+   "L2C": 0.0004
+  },
+  "expression": {
+   "LE": 0.0053,
+   "ENET": 0.0239,
+   "XGB": 0.0342,
+   "MRNA": 0.0115,
+   "L2C": 0.0154
+  }
+ }
+}

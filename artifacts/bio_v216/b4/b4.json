@@ -1,0 +1,712 @@
+{
+ "n_tasks": 32,
+ "n_tested": 29,
+ "n_pass": 25,
+ "PASS": true,
+ "rows": [
+  {
+   "task": "d_blca_e2f3",
+   "n_methods": 7,
+   "n_tumors": 401,
+   "n_shared": 15,
+   "table": [
+    [
+     12,
+     3
+    ],
+    [
+     181,
+     205
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 4.530386740331492,
+   "p": 0.015819336750579747,
+   "flag_rate_shared": 0.8,
+   "flag_rate_other": 0.4689119170984456,
+   "pass_task": false
+  },
+  {
+   "task": "d_hnsc_egfr",
+   "n_methods": 7,
+   "n_tumors": 506,
+   "n_shared": 10,
+   "table": [
+    [
+     4,
+     6
+    ],
+    [
+     302,
+     194
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 0.4282560706401766,
+   "p": 0.2037663189823828,
+   "flag_rate_shared": 0.4,
+   "flag_rate_other": 0.6088709677419355,
+   "pass_task": false
+  },
+  {
+   "task": "d_lgg_codel",
+   "n_methods": 7,
+   "n_tumors": 502,
+   "n_shared": 4,
+   "table": [
+    [
+     4,
+     0
+    ],
+    [
+     164,
+     334
+    ]
+   ],
+   "status": "NOT TESTABLE (fewer than 8 shared errors)",
+   "odds_ratio": NaN,
+   "p": NaN,
+   "flag_rate_shared": NaN,
+   "flag_rate_other": NaN,
+   "pass_task": NaN
+  },
+  {
+   "task": "d_lihc_8p",
+   "n_methods": 7,
+   "n_tumors": 301,
+   "n_shared": 6,
+   "table": [
+    [
+     4,
+     2
+    ],
+    [
+     131,
+     164
+    ]
+   ],
+   "status": "NOT TESTABLE (fewer than 8 shared errors)",
+   "odds_ratio": NaN,
+   "p": NaN,
+   "flag_rate_shared": NaN,
+   "flag_rate_other": NaN,
+   "pass_task": NaN
+  },
+  {
+   "task": "d_paad_cdkn2a",
+   "n_methods": 7,
+   "n_tumors": 176,
+   "n_shared": 18,
+   "table": [
+    [
+     16,
+     2
+    ],
+    [
+     69,
+     89
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 10.318840579710145,
+   "p": 0.00027271809723508416,
+   "flag_rate_shared": 0.8888888888888888,
+   "flag_rate_other": 0.43670886075949367,
+   "pass_task": true
+  },
+  {
+   "task": "d_prad_rb1",
+   "n_methods": 7,
+   "n_tumors": 484,
+   "n_shared": 27,
+   "table": [
+    [
+     22,
+     5
+    ],
+    [
+     226,
+     231
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 4.497345132743363,
+   "p": 0.001223379627571565,
+   "flag_rate_shared": 0.8148148148148148,
+   "flag_rate_other": 0.49452954048140046,
+   "pass_task": true
+  },
+  {
+   "task": "f_blca_tp53",
+   "n_methods": 9,
+   "n_tumors": 402,
+   "n_shared": 35,
+   "table": [
+    [
+     28,
+     7
+    ],
+    [
+     159,
+     208
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 5.232704402515723,
+   "p": 2.977978894175197e-05,
+   "flag_rate_shared": 0.8,
+   "flag_rate_other": 0.4332425068119891,
+   "pass_task": true
+  },
+  {
+   "task": "f_cesc_grade",
+   "n_methods": 9,
+   "n_tumors": 244,
+   "n_shared": 62,
+   "table": [
+    [
+     53,
+     9
+    ],
+    [
+     57,
+     125
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 12.914230019493177,
+   "p": 8.313336400464608e-14,
+   "flag_rate_shared": 0.8548387096774194,
+   "flag_rate_other": 0.3131868131868132,
+   "pass_task": true
+  },
+  {
+   "task": "f_cesc_pik3ca",
+   "n_methods": 9,
+   "n_tumors": 278,
+   "n_shared": 41,
+   "table": [
+    [
+     32,
+     9
+    ],
+    [
+     98,
+     139
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 5.043083900226757,
+   "p": 1.4469505065164282e-05,
+   "flag_rate_shared": 0.7804878048780488,
+   "flag_rate_other": 0.41350210970464135,
+   "pass_task": true
+  },
+  {
+   "task": "f_lihc_cna",
+   "n_methods": 9,
+   "n_tumors": 167,
+   "n_shared": 30,
+   "table": [
+    [
+     24,
+     6
+    ],
+    [
+     44,
+     93
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 8.454545454545455,
+   "p": 2.2210140712715417e-06,
+   "flag_rate_shared": 0.8,
+   "flag_rate_other": 0.32116788321167883,
+   "pass_task": true
+  },
+  {
+   "task": "f_lihc_grade",
+   "n_methods": 9,
+   "n_tumors": 346,
+   "n_shared": 107,
+   "table": [
+    [
+     94,
+     13
+    ],
+    [
+     110,
+     129
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 8.47972027972028,
+   "p": 2.377740767349017e-14,
+   "flag_rate_shared": 0.8785046728971962,
+   "flag_rate_other": 0.4602510460251046,
+   "pass_task": true
+  },
+  {
+   "task": "f_paad_grade",
+   "n_methods": 9,
+   "n_tumors": 173,
+   "n_shared": 55,
+   "table": [
+    [
+     44,
+     11
+    ],
+    [
+     57,
+     61
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 4.280701754385965,
+   "p": 6.918400283407973e-05,
+   "flag_rate_shared": 0.8,
+   "flag_rate_other": 0.4830508474576271,
+   "pass_task": true
+  },
+  {
+   "task": "f_paad_tp53",
+   "n_methods": 9,
+   "n_tumors": 169,
+   "n_shared": 19,
+   "table": [
+    [
+     19,
+     0
+    ],
+    [
+     54,
+     96
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": Infinity,
+   "p": 2.5915587390316292e-08,
+   "flag_rate_shared": 1.0,
+   "flag_rate_other": 0.36,
+   "pass_task": true
+  },
+  {
+   "task": "f_sarc_hist",
+   "n_methods": 9,
+   "n_tumors": 230,
+   "n_shared": 34,
+   "table": [
+    [
+     30,
+     4
+    ],
+    [
+     55,
+     141
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 19.227272727272727,
+   "p": 3.004619136060903e-11,
+   "flag_rate_shared": 0.8823529411764706,
+   "flag_rate_other": 0.28061224489795916,
+   "pass_task": true
+  },
+  {
+   "task": "f_sarc_tp53",
+   "n_methods": 9,
+   "n_tumors": 231,
+   "n_shared": 37,
+   "table": [
+    [
+     36,
+     1
+    ],
+    [
+     62,
+     132
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 76.64516129032258,
+   "p": 1.107010680158635e-14,
+   "flag_rate_shared": 0.972972972972973,
+   "flag_rate_other": 0.31958762886597936,
+   "pass_task": true
+  },
+  {
+   "task": "f_thca_cna",
+   "n_methods": 9,
+   "n_tumors": 470,
+   "n_shared": 49,
+   "table": [
+    [
+     44,
+     5
+    ],
+    [
+     183,
+     238
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 11.444808743169398,
+   "p": 1.610242286961273e-10,
+   "flag_rate_shared": 0.8979591836734694,
+   "flag_rate_other": 0.4346793349168646,
+   "pass_task": true
+  },
+  {
+   "task": "f_thca_hist",
+   "n_methods": 9,
+   "n_tumors": 489,
+   "n_shared": 62,
+   "table": [
+    [
+     44,
+     18
+    ],
+    [
+     223,
+     204
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 2.2361733931240657,
+   "p": 0.006156758082230507,
+   "flag_rate_shared": 0.7096774193548387,
+   "flag_rate_other": 0.522248243559719,
+   "pass_task": true
+  },
+  {
+   "task": "m_blca_cdkn2a",
+   "n_methods": 7,
+   "n_tumors": 401,
+   "n_shared": 15,
+   "table": [
+    [
+     13,
+     2
+    ],
+    [
+     163,
+     223
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 8.892638036809815,
+   "p": 0.0008167172363583485,
+   "flag_rate_shared": 0.8666666666666667,
+   "flag_rate_other": 0.422279792746114,
+   "pass_task": true
+  },
+  {
+   "task": "m_blca_pap",
+   "n_methods": 7,
+   "n_tumors": 399,
+   "n_shared": 73,
+   "table": [
+    [
+     60,
+     13
+    ],
+    [
+     117,
+     209
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 8.24457593688363,
+   "p": 4.752071873793506e-13,
+   "flag_rate_shared": 0.821917808219178,
+   "flag_rate_other": 0.3588957055214724,
+   "pass_task": true
+  },
+  {
+   "task": "m_hnsc_ccnd1",
+   "n_methods": 7,
+   "n_tumors": 506,
+   "n_shared": 14,
+   "table": [
+    [
+     11,
+     3
+    ],
+    [
+     235,
+     257
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 4.009929078014184,
+   "p": 0.028947918671951386,
+   "flag_rate_shared": 0.7857142857142857,
+   "flag_rate_other": 0.47764227642276424,
+   "pass_task": false
+  },
+  {
+   "task": "m_hnsc_grade",
+   "n_methods": 7,
+   "n_tumors": 483,
+   "n_shared": 111,
+   "table": [
+    [
+     85,
+     26
+    ],
+    [
+     230,
+     142
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 2.0183946488294313,
+   "p": 0.004434881858765673,
+   "flag_rate_shared": 0.7657657657657657,
+   "flag_rate_other": 0.6182795698924731,
+   "pass_task": true
+  },
+  {
+   "task": "m_hnsc_meth",
+   "n_methods": 7,
+   "n_tumors": 276,
+   "n_shared": 18,
+   "table": [
+    [
+     12,
+     6
+    ],
+    [
+     118,
+     140
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 2.3728813559322033,
+   "p": 0.09365796345601796,
+   "flag_rate_shared": 0.6666666666666666,
+   "flag_rate_other": 0.4573643410852713,
+   "pass_task": false
+  },
+  {
+   "task": "m_kirp_type",
+   "n_methods": 7,
+   "n_tumors": 152,
+   "n_shared": 29,
+   "table": [
+    [
+     27,
+     2
+    ],
+    [
+     26,
+     97
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 50.36538461538461,
+   "p": 3.9413603147852915e-13,
+   "flag_rate_shared": 0.9310344827586207,
+   "flag_rate_other": 0.21138211382113822,
+   "pass_task": true
+  },
+  {
+   "task": "m_lgg_idh",
+   "n_methods": 7,
+   "n_tumors": 506,
+   "n_shared": 0,
+   "table": [
+    [
+     0,
+     0
+    ],
+    [
+     159,
+     347
+    ]
+   ],
+   "status": "NOT TESTABLE (fewer than 8 shared errors)",
+   "odds_ratio": NaN,
+   "p": NaN,
+   "flag_rate_shared": NaN,
+   "flag_rate_other": NaN,
+   "pass_task": NaN
+  },
+  {
+   "task": "m_lgg_tert",
+   "n_methods": 7,
+   "n_tumors": 291,
+   "n_shared": 12,
+   "table": [
+    [
+     11,
+     1
+    ],
+    [
+     79,
+     200
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 27.848101265822784,
+   "p": 1.4118203568184107e-05,
+   "flag_rate_shared": 0.9166666666666666,
+   "flag_rate_other": 0.2831541218637993,
+   "pass_task": true
+  },
+  {
+   "task": "m_lihc_meth",
+   "n_methods": 7,
+   "n_tumors": 189,
+   "n_shared": 13,
+   "table": [
+    [
+     11,
+     2
+    ],
+    [
+     64,
+     112
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 9.625,
+   "p": 0.0008382099512657155,
+   "flag_rate_shared": 0.8461538461538461,
+   "flag_rate_other": 0.36363636363636365,
+   "pass_task": true
+  },
+  {
+   "task": "m_lihc_myc",
+   "n_methods": 7,
+   "n_tumors": 357,
+   "n_shared": 22,
+   "table": [
+    [
+     18,
+     4
+    ],
+    [
+     171,
+     164
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 4.315789473684211,
+   "p": 0.006898064579564484,
+   "flag_rate_shared": 0.8181818181818182,
+   "flag_rate_other": 0.5104477611940299,
+   "pass_task": true
+  },
+  {
+   "task": "m_pcpg_meth",
+   "n_methods": 7,
+   "n_tumors": 173,
+   "n_shared": 11,
+   "table": [
+    [
+     10,
+     1
+    ],
+    [
+     41,
+     121
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 29.51219512195122,
+   "p": 2.1354174130050523e-05,
+   "flag_rate_shared": 0.9090909090909091,
+   "flag_rate_other": 0.25308641975308643,
+   "pass_task": true
+  },
+  {
+   "task": "m_prad_gleason",
+   "n_methods": 7,
+   "n_tumors": 489,
+   "n_shared": 98,
+   "table": [
+    [
+     83,
+     15
+    ],
+    [
+     162,
+     229
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 7.821810699588477,
+   "p": 3.979039645133921e-15,
+   "flag_rate_shared": 0.8469387755102041,
+   "flag_rate_other": 0.4143222506393862,
+   "pass_task": true
+  },
+  {
+   "task": "m_prad_pten",
+   "n_methods": 7,
+   "n_tumors": 484,
+   "n_shared": 27,
+   "table": [
+    [
+     24,
+     3
+    ],
+    [
+     196,
+     261
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 10.653061224489797,
+   "p": 2.842267936643399e-06,
+   "flag_rate_shared": 0.8888888888888888,
+   "flag_rate_other": 0.4288840262582057,
+   "pass_task": true
+  },
+  {
+   "task": "m_thca_meth",
+   "n_methods": 7,
+   "n_tumors": 489,
+   "n_shared": 27,
+   "table": [
+    [
+     25,
+     2
+    ],
+    [
+     175,
+     287
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 20.5,
+   "p": 1.091441045822028e-08,
+   "flag_rate_shared": 0.9259259259259259,
+   "flag_rate_other": 0.3787878787878788,
+   "pass_task": true
+  },
+  {
+   "task": "m_thca_mrna",
+   "n_methods": 7,
+   "n_tumors": 477,
+   "n_shared": 33,
+   "table": [
+    [
+     32,
+     1
+    ],
+    [
+     99,
+     345
+    ]
+   ],
+   "status": "tested",
+   "odds_ratio": 111.51515151515152,
+   "p": 1.3189487790868004e-18,
+   "flag_rate_shared": 0.9696969696969697,
+   "flag_rate_other": 0.22297297297297297,
+   "pass_task": true
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+  "r_hnsc_cdkn2a": {
+    "n": 506,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 348,
+      "del": 158
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.979,
+    "features": {
+      "mrna": 20531,
+      "meth": 395466,
+      "mirna": 743
+    }
+  },
+  "r_hnsc_sox2": {
+    "n": 506,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 427,
+      "amp": 79
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.979,
+    "features": {
+      "mrna": 20531,
+      "meth": 395466,
+      "mirna": 743
+    }
+  },
+  "r_blca_ccnd1": {
+    "n": 401,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 356,
+      "amp": 45
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.983,
+    "features": {
+      "mrna": 20531,
+      "meth": 395350,
+      "mirna": 743
+    }
+  },
+  "r_prad_myc": {
+    "n": 484,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 445,
+      "amp": 39
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.99,
+    "features": {
+      "mrna": 20531,
+      "meth": 395744,
+      "mirna": 743
+    }
+  },
+  "r_cesc_sox2": {
+    "n": 290,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 248,
+      "amp": 42
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.99,
+    "features": {
+      "mrna": 20531,
+      "meth": 394676,
+      "mirna": 743
+    }
+  },
+  "r_sarc_cdkn2a": {
+    "n": 250,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 213,
+      "del": 37
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.988,
+    "features": {
+      "mrna": 20531,
+      "meth": 393917,
+      "mirna": 743
+    }
+  },
+  "r_lgg_cdkn2a": {
+    "n": 506,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 451,
+      "del": 55
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.992,
+    "features": {
+      "mrna": 20531,
+      "meth": 395455,
+      "mirna": 743
+    }
+  },
+  "r_esca_cdkn2a": {
+    "n": 180,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 109,
+      "del": 71
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.989,
+    "features": {
+      "mrna": 19076,
+      "meth": 394400,
+      "mirna": 743
+    }
+  },
+  "r_sarc_rb1": {
+    "n": 250,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 213,
+      "del": 37
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.988,
+    "features": {
+      "mrna": 20531,
+      "meth": 393917,
+      "mirna": 743
+    }
+  },
+  "r_esca_myc": {
+    "n": 180,
+    "k": 2,
+    "class": "driver",
+    "tier": "A",
+    "classes": {
+      "not": 141,
+      "amp": 39
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.989,
+    "features": {
+      "mrna": 19076,
+      "meth": 394400,
+      "mirna": 743
+    }
+  },
+  "r_sarc_meth": {
+    "n": 195,
+    "k": 4,
+    "class": "epigenetic",
+    "tier": "A",
+    "classes": {
+      "M1": 81,
+      "M3": 45,
+      "M4": 39,
+      "M5": 30
+    },
+    "dropped_classes_lt25": {
+      "M2": 11
+    },
+    "coverage_all3": 1.0,
+    "features": {
+      "mrna": 20531,
+      "meth": 394099,
+      "mirna": 743
+    }
+  },
+  "r_luad_meth": {
+    "n": 179,
+    "k": 3,
+    "class": "epigenetic",
+    "tier": "A",
+    "classes": {
+      "low ": 73,
+      "intermediate ": 69,
+      "high ": 37
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.989,
+    "features": {
+      "mrna": 20531,
+      "meth": 394845,
+      "mirna": 743
+    }
+  },
+  "r_ucec_meth": {
+    "n": 244,
+    "k": 4,
+    "class": "epigenetic",
+    "tier": "B",
+    "classes": {
+      "2": 69,
+      "3": 60,
+      "1": 58,
+      "4": 57
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.678,
+    "features": {
+      "mrna": 17507,
+      "meth": 395605,
+      "mirna": 743
+    }
+  },
+  "r_lihc_mrna": {
+    "n": 182,
+    "k": 4,
+    "class": "expression",
+    "tier": "A",
+    "classes": {
+      "1": 61,
+      "4": 50,
+      "5": 38,
+      "3": 33
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.978,
+    "features": {
+      "mrna": 20531,
+      "meth": 395479,
+      "mirna": 743
+    }
+  },
+  "r_cesc_hist": {
+    "n": 272,
+    "k": 2,
+    "class": "expression",
+    "tier": "A",
+    "classes": {
+      "CESC_SquamousCarcinoma": 229,
+      "CESC_AdenoCarcinoma": 43
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 1.0,
+    "features": {
+      "mrna": 20531,
+      "meth": 394592,
+      "mirna": 743
+    }
+  },
+  "r_paad_hist": {
+    "n": 176,
+    "k": 2,
+    "class": "expression",
+    "tier": "A",
+    "classes": {
+      "ductal": 146,
+      "other": 30
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.962,
+    "features": {
+      "mrna": 20531,
+      "meth": 393948,
+      "mirna": 743
+    }
+  },
+  "r_stad_lauren": {
+    "n": 209,
+    "k": 2,
+    "class": "expression",
+    "tier": "B",
+    "classes": {
+      "Intestinal": 151,
+      "Diffuse": 58
+    },
+    "dropped_classes_lt25": {
+      "Mixed": 19
+    },
+    "coverage_all3": 0.803,
+    "features": {
+      "mrna": 19076,
+      "meth": 393877,
+      "mirna": 743
+    }
+  },
+  "r_brca_lobular": {
+    "n": 678,
+    "k": 2,
+    "class": "expression",
+    "tier": "B",
+    "classes": {
+      "Infiltrating Ductal Carcinoma": 502,
+      "Infiltrating Lobular Carcinoma": 176
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.687,
+    "features": {
+      "mrna": 20531,
+      "meth": 395008,
+      "mirna": 743
+    }
+  },
+  "r_blca_hyper": {
+    "n": 404,
+    "k": 5,
+    "class": "epigenetic",
+    "tier": "A",
+    "classes": {
+      "1": 118,
+      "3": 94,
+      "5": 89,
+      "4": 54,
+      "2": 49
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.981,
+    "features": {
+      "mrna": 20531,
+      "meth": 395350,
+      "mirna": 743
+    }
+  },
+  "r_blca_hypo": {
+    "n": 404,
+    "k": 5,
+    "class": "epigenetic",
+    "tier": "A",
+    "classes": {
+      "1": 158,
+      "5": 82,
+      "3": 64,
+      "2": 64,
+      "4": 36
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.981,
+    "features": {
+      "mrna": 20531,
+      "meth": 395350,
+      "mirna": 743
+    }
+  },
+  "r_ucec_mrna": {
+    "n": 211,
+    "k": 3,
+    "class": "expression",
+    "tier": "B",
+    "classes": {
+      "1": 87,
+      "2": 72,
+      "3": 52
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.657,
+    "features": {
+      "mrna": 17507,
+      "meth": 395609,
+      "mirna": 743
+    }
+  },
+  "r_ucec_grade": {
+    "n": 404,
+    "k": 3,
+    "class": "expression",
+    "tier": "B",
+    "classes": {
+      "G3": 255,
+      "G2": 88,
+      "G1": 61
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 0.78,
+    "features": {
+      "mrna": 17507,
+      "meth": 395563,
+      "mirna": 743
+    }
+  },
+  "r_stad_grade": {
+    "n": 351,
+    "k": 2,
+    "class": "expression",
+    "tier": "B",
+    "classes": {
+      "G3": 220,
+      "G2": 131
+    },
+    "dropped_classes_lt25": {
+      "G1": 7
+    },
+    "coverage_all3": 0.825,
+    "features": {
+      "mrna": 19076,
+      "meth": 394699,
+      "mirna": 743
+    }
+  }
+}

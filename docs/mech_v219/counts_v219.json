@@ -1,0 +1,19 @@
+{
+  "n_hnsc_nsd1f": {
+    "n": 228,
+    "k": 2,
+    "class": "epigenetic",
+    "tier": "A",
+    "classes": {
+      "wt": 196,
+      "mut": 32
+    },
+    "dropped_classes_lt25": {},
+    "coverage_all3": 1.0,
+    "features": {
+      "mrna": 20531,
+      "meth": 395495,
+      "mirna": 743
+    }
+  }
+}

@@ -1,0 +1,4 @@
+718195847eeba955b00c5a9355cb004f  mssm-all_cancers-clinical-clinical_Pan-cancer.May2022.tsv.gz
+c98263541e80b4f7d0c0aa972474321c  bcm-ucec-transcriptomics-UCEC-gene_rsem_removed_circRNA_tumor_normal_UQ_log2(x+1)_BCM.txt.gz
+7b4e2e7172869d812255f9f7acf44f3d  bcm-ucec-proteomics-UCEC_proteomics_gene_abundance_log2_reference_intensity_normalized_Tumor.txt.gz
+d9ed7a5455338c83fd0c321f5572e29c  bcm-ucec-miRNA-UCEC_miRNAseq_mature_miRNA_RPM_log2_Tumor.txt.gz

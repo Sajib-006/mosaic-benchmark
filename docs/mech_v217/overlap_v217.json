@@ -1,0 +1,975 @@
+[
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "hnsc",
+  "n_shared": 276,
+  "V": 0.213,
+  "V_nocorr": 0.213
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "m_hnsc_ccnd1",
+  "n_shared": 506,
+  "V": 0.221,
+  "V_nocorr": 0.226
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "m_hnsc_meth",
+  "n_shared": 276,
+  "V": 0.06,
+  "V_nocorr": 0.06
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "m_hnsc_grade",
+  "n_shared": 479,
+  "V": 0.117,
+  "V_nocorr": 0.117
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "d_hnsc_egfr",
+  "n_shared": 506,
+  "V": 0.013,
+  "V_nocorr": 0.02
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "r_hnsc_sox2",
+  "n_shared": 506,
+  "V": 0.022,
+  "V_nocorr": 0.027
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "r_hnsc_myc",
+  "n_shared": 506,
+  "V": 0.022,
+  "V_nocorr": 0.029
+ },
+ {
+  "a": "r_hnsc_cdkn2a",
+  "b": "r_hnsc_fgfr1",
+  "n_shared": 506,
+  "V": 0.038,
+  "V_nocorr": 0.047
+ },
+ {
+  "a": "r_hnsc_sox2",
+  "b": "hnsc",
+  "n_shared": 276,
+  "V": 0.236,
+  "V_nocorr": 0.236
+ },
+ {
+  "a": "r_hnsc_sox2",
+  "b": "m_hnsc_ccnd1",
+  "n_shared": 506,
+  "V": 0.061,
+  "V_nocorr": 0.067
+ },
+ {
+  "a": "r_hnsc_sox2",
+  "b": "m_hnsc_meth",
+  "n_shared": 276,
+  "V": 0.32,
+  "V_nocorr": 0.32
+ },
+ {
+  "a": "r_hnsc_sox2",
+  "b": "m_hnsc_grade",
+  "n_shared": 479,
+  "V": 0.088,
+  "V_nocorr": 0.088
+ },
+ {
+  "a": "r_hnsc_sox2",
+  "b": "d_hnsc_egfr",
+  "n_shared": 506,
+  "V": 0.014,
+  "V_nocorr": 0.023
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "f_blca_tp53",
+  "n_shared": 399,
+  "V": 0.014,
+  "V_nocorr": 0.022
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 401,
+  "V": 0.106,
+  "V_nocorr": 0.115
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "m_blca_pap",
+  "n_shared": 396,
+  "V": 0.001,
+  "V_nocorr": 0.01
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "d_blca_e2f3",
+  "n_shared": 401,
+  "V": 0.099,
+  "V_nocorr": 0.11
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "r_blca_mdm2",
+  "n_shared": 401,
+  "V": 0.015,
+  "V_nocorr": 0.029
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "r_blca_rb1",
+  "n_shared": 401,
+  "V": 0.07,
+  "V_nocorr": 0.084
+ },
+ {
+  "a": "r_blca_ccnd1",
+  "b": "r_blca_fgfr1",
+  "n_shared": 401,
+  "V": 0.08,
+  "V_nocorr": 0.095
+ },
+ {
+  "a": "r_prad_myc",
+  "b": "prad",
+  "n_shared": 314,
+  "V": 0.128,
+  "V_nocorr": 0.128
+ },
+ {
+  "a": "r_prad_myc",
+  "b": "m_prad_pten",
+  "n_shared": 484,
+  "V": 0.033,
+  "V_nocorr": 0.043
+ },
+ {
+  "a": "r_prad_myc",
+  "b": "m_prad_gleason",
+  "n_shared": 484,
+  "V": 0.128,
+  "V_nocorr": 0.128
+ },
+ {
+  "a": "r_prad_myc",
+  "b": "d_prad_rb1",
+  "n_shared": 484,
+  "V": 0.005,
+  "V_nocorr": 0.018
+ },
+ {
+  "a": "r_cesc_sox2",
+  "b": "f_cesc_grade",
+  "n_shared": 241,
+  "V": 0.089,
+  "V_nocorr": 0.1
+ },
+ {
+  "a": "r_cesc_sox2",
+  "b": "f_cesc_pik3ca",
+  "n_shared": 275,
+  "V": 0.007,
+  "V_nocorr": 0.019
+ },
+ {
+  "a": "r_sarc_cdkn2a",
+  "b": "f_sarc_hist",
+  "n_shared": 228,
+  "V": 0.191,
+  "V_nocorr": 0.191
+ },
+ {
+  "a": "r_sarc_cdkn2a",
+  "b": "f_sarc_tp53",
+  "n_shared": 229,
+  "V": 0.06,
+  "V_nocorr": 0.072
+ },
+ {
+  "a": "r_sarc_cdkn2a",
+  "b": "r_sarc_rb1",
+  "n_shared": 250,
+  "V": 0.126,
+  "V_nocorr": 0.142
+ },
+ {
+  "a": "r_sarc_cdkn2a",
+  "b": "r_sarc_meth",
+  "n_shared": 195,
+  "V": 0.238,
+  "V_nocorr": 0.238
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "lgg",
+  "n_shared": 505,
+  "V": 0.214,
+  "V_nocorr": 0.221
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "m_lgg_tert",
+  "n_shared": 288,
+  "V": 0.141,
+  "V_nocorr": 0.152
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "m_lgg_idh",
+  "n_shared": 503,
+  "V": 0.465,
+  "V_nocorr": 0.473
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "d_lgg_codel",
+  "n_shared": 502,
+  "V": 0.227,
+  "V_nocorr": 0.234
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "r_lgg_egfr",
+  "n_shared": 506,
+  "V": 0.411,
+  "V_nocorr": 0.423
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "r_lgg_meth",
+  "n_shared": 483,
+  "V": 0.464,
+  "V_nocorr": 0.464
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "r_lgg_hist",
+  "n_shared": 506,
+  "V": 0.262,
+  "V_nocorr": 0.262
+ },
+ {
+  "a": "r_lgg_cdkn2a",
+  "b": "r_lgg_mrna",
+  "n_shared": 504,
+  "V": 0.436,
+  "V_nocorr": 0.436
+ },
+ {
+  "a": "r_esca_cdkn2a",
+  "b": "r_esca_myc",
+  "n_shared": 180,
+  "V": 0.024,
+  "V_nocorr": 0.038
+ },
+ {
+  "a": "r_sarc_rb1",
+  "b": "f_sarc_hist",
+  "n_shared": 228,
+  "V": 0.235,
+  "V_nocorr": 0.235
+ },
+ {
+  "a": "r_sarc_rb1",
+  "b": "f_sarc_tp53",
+  "n_shared": 229,
+  "V": 0.19,
+  "V_nocorr": 0.203
+ },
+ {
+  "a": "r_blca_mdm2",
+  "b": "f_blca_tp53",
+  "n_shared": 399,
+  "V": 0.263,
+  "V_nocorr": 0.271
+ },
+ {
+  "a": "r_blca_mdm2",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 401,
+  "V": 0.073,
+  "V_nocorr": 0.083
+ },
+ {
+  "a": "r_blca_mdm2",
+  "b": "m_blca_pap",
+  "n_shared": 396,
+  "V": 0.025,
+  "V_nocorr": 0.034
+ },
+ {
+  "a": "r_blca_mdm2",
+  "b": "d_blca_e2f3",
+  "n_shared": 401,
+  "V": 0.0,
+  "V_nocorr": 0.008
+ },
+ {
+  "a": "r_blca_mdm2",
+  "b": "r_blca_rb1",
+  "n_shared": 401,
+  "V": 0.053,
+  "V_nocorr": 0.068
+ },
+ {
+  "a": "r_hnsc_myc",
+  "b": "hnsc",
+  "n_shared": 276,
+  "V": 0.079,
+  "V_nocorr": 0.079
+ },
+ {
+  "a": "r_hnsc_myc",
+  "b": "m_hnsc_ccnd1",
+  "n_shared": 506,
+  "V": 0.065,
+  "V_nocorr": 0.073
+ },
+ {
+  "a": "r_hnsc_myc",
+  "b": "m_hnsc_meth",
+  "n_shared": 276,
+  "V": 0.069,
+  "V_nocorr": 0.069
+ },
+ {
+  "a": "r_hnsc_myc",
+  "b": "m_hnsc_grade",
+  "n_shared": 479,
+  "V": 0.023,
+  "V_nocorr": 0.023
+ },
+ {
+  "a": "r_hnsc_myc",
+  "b": "d_hnsc_egfr",
+  "n_shared": 506,
+  "V": 0.099,
+  "V_nocorr": 0.11
+ },
+ {
+  "a": "r_hnsc_myc",
+  "b": "r_hnsc_sox2",
+  "n_shared": 506,
+  "V": 0.037,
+  "V_nocorr": 0.047
+ },
+ {
+  "a": "r_blca_rb1",
+  "b": "f_blca_tp53",
+  "n_shared": 399,
+  "V": 0.087,
+  "V_nocorr": 0.096
+ },
+ {
+  "a": "r_blca_rb1",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 401,
+  "V": 0.111,
+  "V_nocorr": 0.12
+ },
+ {
+  "a": "r_blca_rb1",
+  "b": "m_blca_pap",
+  "n_shared": 396,
+  "V": 0.0,
+  "V_nocorr": 0.009
+ },
+ {
+  "a": "r_blca_rb1",
+  "b": "d_blca_e2f3",
+  "n_shared": 401,
+  "V": 0.164,
+  "V_nocorr": 0.176
+ },
+ {
+  "a": "r_blca_fgfr1",
+  "b": "f_blca_tp53",
+  "n_shared": 399,
+  "V": 0.054,
+  "V_nocorr": 0.064
+ },
+ {
+  "a": "r_blca_fgfr1",
+  "b": "m_blca_cdkn2a",
+  "n_shared": 401,
+  "V": 0.02,
+  "V_nocorr": 0.03
+ },
+ {
+  "a": "r_blca_fgfr1",
+  "b": "m_blca_pap",
+  "n_shared": 396,
+  "V": 0.0,
+  "V_nocorr": 0.003
+ },
+ {
+  "a": "r_blca_fgfr1",
+  "b": "d_blca_e2f3",
+  "n_shared": 401,
+  "V": 0.108,
+  "V_nocorr": 0.12
+ },
+ {
+  "a": "r_blca_fgfr1",
+  "b": "r_blca_mdm2",
+  "n_shared": 401,
+  "V": 0.017,
+  "V_nocorr": 0.033
+ },
+ {
+  "a": "r_blca_fgfr1",
+  "b": "r_blca_rb1",
+  "n_shared": 401,
+  "V": 0.081,
+  "V_nocorr": 0.096
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "hnsc",
+  "n_shared": 276,
+  "V": 0.09,
+  "V_nocorr": 0.09
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "m_hnsc_ccnd1",
+  "n_shared": 506,
+  "V": 0.05,
+  "V_nocorr": 0.06
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "m_hnsc_meth",
+  "n_shared": 276,
+  "V": 0.1,
+  "V_nocorr": 0.1
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "m_hnsc_grade",
+  "n_shared": 479,
+  "V": 0.098,
+  "V_nocorr": 0.098
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "d_hnsc_egfr",
+  "n_shared": 506,
+  "V": 0.08,
+  "V_nocorr": 0.093
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "r_hnsc_sox2",
+  "n_shared": 506,
+  "V": 0.008,
+  "V_nocorr": 0.019
+ },
+ {
+  "a": "r_hnsc_fgfr1",
+  "b": "r_hnsc_myc",
+  "n_shared": 506,
+  "V": 0.0,
+  "V_nocorr": 0.004
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "lgg",
+  "n_shared": 505,
+  "V": 0.255,
+  "V_nocorr": 0.263
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "m_lgg_tert",
+  "n_shared": 288,
+  "V": 0.139,
+  "V_nocorr": 0.152
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "m_lgg_idh",
+  "n_shared": 503,
+  "V": 0.561,
+  "V_nocorr": 0.57
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "d_lgg_codel",
+  "n_shared": 502,
+  "V": 0.197,
+  "V_nocorr": 0.205
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "r_lgg_meth",
+  "n_shared": 483,
+  "V": 0.581,
+  "V_nocorr": 0.581
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "r_lgg_hist",
+  "n_shared": 506,
+  "V": 0.202,
+  "V_nocorr": 0.202
+ },
+ {
+  "a": "r_lgg_egfr",
+  "b": "r_lgg_mrna",
+  "n_shared": 504,
+  "V": 0.538,
+  "V_nocorr": 0.538
+ },
+ {
+  "a": "r_sarc_cdk4",
+  "b": "f_sarc_hist",
+  "n_shared": 228,
+  "V": 0.736,
+  "V_nocorr": 0.736
+ },
+ {
+  "a": "r_sarc_cdk4",
+  "b": "f_sarc_tp53",
+  "n_shared": 229,
+  "V": 0.291,
+  "V_nocorr": 0.303
+ },
+ {
+  "a": "r_sarc_cdk4",
+  "b": "r_sarc_cdkn2a",
+  "n_shared": 250,
+  "V": 0.119,
+  "V_nocorr": 0.133
+ },
+ {
+  "a": "r_sarc_cdk4",
+  "b": "r_sarc_rb1",
+  "n_shared": 250,
+  "V": 0.178,
+  "V_nocorr": 0.193
+ },
+ {
+  "a": "r_sarc_cdk4",
+  "b": "r_sarc_meth",
+  "n_shared": 195,
+  "V": 0.389,
+  "V_nocorr": 0.389
+ },
+ {
+  "a": "r_lihc_ccnd1",
+  "b": "f_lihc_grade",
+  "n_shared": 341,
+  "V": 0.029,
+  "V_nocorr": 0.029
+ },
+ {
+  "a": "r_lihc_ccnd1",
+  "b": "f_lihc_cna",
+  "n_shared": 167,
+  "V": 0.024,
+  "V_nocorr": 0.024
+ },
+ {
+  "a": "r_lihc_ccnd1",
+  "b": "m_lihc_myc",
+  "n_shared": 357,
+  "V": 0.013,
+  "V_nocorr": 0.03
+ },
+ {
+  "a": "r_lihc_ccnd1",
+  "b": "m_lihc_meth",
+  "n_shared": 184,
+  "V": 0.098,
+  "V_nocorr": 0.098
+ },
+ {
+  "a": "r_lihc_ccnd1",
+  "b": "d_lihc_8p",
+  "n_shared": 301,
+  "V": 0.021,
+  "V_nocorr": 0.035
+ },
+ {
+  "a": "r_lihc_ccnd1",
+  "b": "r_lihc_mrna",
+  "n_shared": 179,
+  "V": 0.261,
+  "V_nocorr": 0.261
+ },
+ {
+  "a": "r_brca_erbb2",
+  "b": "brca_tcga",
+  "n_shared": 757,
+  "V": 0.467,
+  "V_nocorr": 0.467
+ },
+ {
+  "a": "r_brca_erbb2",
+  "b": "r_brca_meth",
+  "n_shared": 475,
+  "V": 0.222,
+  "V_nocorr": 0.222
+ },
+ {
+  "a": "r_brca_erbb2",
+  "b": "r_brca_lobular",
+  "n_shared": 669,
+  "V": 0.079,
+  "V_nocorr": 0.085
+ },
+ {
+  "a": "r_stad_erbb2",
+  "b": "stad",
+  "n_shared": 336,
+  "V": 0.244,
+  "V_nocorr": 0.244
+ },
+ {
+  "a": "r_stad_erbb2",
+  "b": "r_stad_lauren",
+  "n_shared": 207,
+  "V": 0.112,
+  "V_nocorr": 0.129
+ },
+ {
+  "a": "r_ucec_myc",
+  "b": "ucec",
+  "n_shared": 398,
+  "V": 0.3,
+  "V_nocorr": 0.3
+ },
+ {
+  "a": "r_lusc_cdkn2a",
+  "b": "r_lusc_sox2",
+  "n_shared": 356,
+  "V": 0.069,
+  "V_nocorr": 0.076
+ },
+ {
+  "a": "r_sarc_meth",
+  "b": "f_sarc_hist",
+  "n_shared": 190,
+  "V": 0.462,
+  "V_nocorr": 0.462
+ },
+ {
+  "a": "r_sarc_meth",
+  "b": "f_sarc_tp53",
+  "n_shared": 179,
+  "V": 0.361,
+  "V_nocorr": 0.361
+ },
+ {
+  "a": "r_sarc_meth",
+  "b": "r_sarc_rb1",
+  "n_shared": 195,
+  "V": 0.185,
+  "V_nocorr": 0.185
+ },
+ {
+  "a": "r_lgg_meth",
+  "b": "lgg",
+  "n_shared": 485,
+  "V": 0.31,
+  "V_nocorr": 0.31
+ },
+ {
+  "a": "r_lgg_meth",
+  "b": "m_lgg_tert",
+  "n_shared": 279,
+  "V": 0.734,
+  "V_nocorr": 0.734
+ },
+ {
+  "a": "r_lgg_meth",
+  "b": "m_lgg_idh",
+  "n_shared": 483,
+  "V": 0.992,
+  "V_nocorr": 0.992
+ },
+ {
+  "a": "r_lgg_meth",
+  "b": "d_lgg_codel",
+  "n_shared": 479,
+  "V": 0.779,
+  "V_nocorr": 0.779
+ },
+ {
+  "a": "r_lgg_meth",
+  "b": "r_lgg_mrna",
+  "n_shared": 483,
+  "V": 0.601,
+  "V_nocorr": 0.601
+ },
+ {
+  "a": "r_brca_meth",
+  "b": "brca_tcga",
+  "n_shared": 482,
+  "V": 0.4,
+  "V_nocorr": 0.4
+ },
+ {
+  "a": "r_ucec_meth",
+  "b": "ucec",
+  "n_shared": 233,
+  "V": 0.499,
+  "V_nocorr": 0.499
+ },
+ {
+  "a": "r_ucec_meth",
+  "b": "r_ucec_myc",
+  "n_shared": 240,
+  "V": 0.337,
+  "V_nocorr": 0.337
+ },
+ {
+  "a": "r_stad_cimp",
+  "b": "stad",
+  "n_shared": 216,
+  "V": 0.827,
+  "V_nocorr": 0.827
+ },
+ {
+  "a": "r_stad_cimp",
+  "b": "r_stad_erbb2",
+  "n_shared": 233,
+  "V": 0.144,
+  "V_nocorr": 0.144
+ },
+ {
+  "a": "r_stad_cimp",
+  "b": "r_stad_lauren",
+  "n_shared": 209,
+  "V": 0.181,
+  "V_nocorr": 0.181
+ },
+ {
+  "a": "r_lihc_mrna",
+  "b": "f_lihc_grade",
+  "n_shared": 179,
+  "V": 0.268,
+  "V_nocorr": 0.268
+ },
+ {
+  "a": "r_lihc_mrna",
+  "b": "f_lihc_cna",
+  "n_shared": 162,
+  "V": 0.325,
+  "V_nocorr": 0.325
+ },
+ {
+  "a": "r_lihc_mrna",
+  "b": "m_lihc_myc",
+  "n_shared": 179,
+  "V": 0.156,
+  "V_nocorr": 0.156
+ },
+ {
+  "a": "r_lihc_mrna",
+  "b": "m_lihc_meth",
+  "n_shared": 182,
+  "V": 0.35,
+  "V_nocorr": 0.35
+ },
+ {
+  "a": "r_lihc_mrna",
+  "b": "d_lihc_8p",
+  "n_shared": 151,
+  "V": 0.135,
+  "V_nocorr": 0.135
+ },
+ {
+  "a": "r_cesc_hist",
+  "b": "f_cesc_grade",
+  "n_shared": 227,
+  "V": 0.101,
+  "V_nocorr": 0.114
+ },
+ {
+  "a": "r_cesc_hist",
+  "b": "f_cesc_pik3ca",
+  "n_shared": 272,
+  "V": 0.067,
+  "V_nocorr": 0.078
+ },
+ {
+  "a": "r_cesc_hist",
+  "b": "r_cesc_sox2",
+  "n_shared": 272,
+  "V": 0.073,
+  "V_nocorr": 0.087
+ },
+ {
+  "a": "r_lgg_hist",
+  "b": "lgg",
+  "n_shared": 508,
+  "V": 0.253,
+  "V_nocorr": 0.253
+ },
+ {
+  "a": "r_lgg_hist",
+  "b": "m_lgg_tert",
+  "n_shared": 291,
+  "V": 0.407,
+  "V_nocorr": 0.407
+ },
+ {
+  "a": "r_lgg_hist",
+  "b": "m_lgg_idh",
+  "n_shared": 506,
+  "V": 0.226,
+  "V_nocorr": 0.226
+ },
+ {
+  "a": "r_lgg_hist",
+  "b": "d_lgg_codel",
+  "n_shared": 502,
+  "V": 0.604,
+  "V_nocorr": 0.604
+ },
+ {
+  "a": "r_lgg_hist",
+  "b": "r_lgg_meth",
+  "n_shared": 486,
+  "V": 0.349,
+  "V_nocorr": 0.349
+ },
+ {
+  "a": "r_lgg_hist",
+  "b": "r_lgg_mrna",
+  "n_shared": 506,
+  "V": 0.396,
+  "V_nocorr": 0.396
+ },
+ {
+  "a": "r_lgg_mrna",
+  "b": "lgg",
+  "n_shared": 505,
+  "V": 0.281,
+  "V_nocorr": 0.281
+ },
+ {
+  "a": "r_lgg_mrna",
+  "b": "m_lgg_tert",
+  "n_shared": 290,
+  "V": 0.684,
+  "V_nocorr": 0.684
+ },
+ {
+  "a": "r_lgg_mrna",
+  "b": "m_lgg_idh",
+  "n_shared": 503,
+  "V": 0.822,
+  "V_nocorr": 0.822
+ },
+ {
+  "a": "r_lgg_mrna",
+  "b": "d_lgg_codel",
+  "n_shared": 500,
+  "V": 0.777,
+  "V_nocorr": 0.777
+ },
+ {
+  "a": "r_ucec_hist",
+  "b": "ucec",
+  "n_shared": 378,
+  "V": 0.655,
+  "V_nocorr": 0.655
+ },
+ {
+  "a": "r_ucec_hist",
+  "b": "r_ucec_myc",
+  "n_shared": 391,
+  "V": 0.293,
+  "V_nocorr": 0.303
+ },
+ {
+  "a": "r_ucec_hist",
+  "b": "r_ucec_meth",
+  "n_shared": 233,
+  "V": 0.607,
+  "V_nocorr": 0.607
+ },
+ {
+  "a": "r_stad_lauren",
+  "b": "stad",
+  "n_shared": 192,
+  "V": 0.479,
+  "V_nocorr": 0.479
+ },
+ {
+  "a": "r_brca_lobular",
+  "b": "brca_tcga",
+  "n_shared": 678,
+  "V": 0.397,
+  "V_nocorr": 0.397
+ },
+ {
+  "a": "r_brca_lobular",
+  "b": "r_brca_meth",
+  "n_shared": 427,
+  "V": 0.227,
+  "V_nocorr": 0.227
+ },
+ {
+  "a": "r_paad_hist",
+  "b": "f_paad_grade",
+  "n_shared": 172,
+  "V": 0.218,
+  "V_nocorr": 0.218
+ },
+ {
+  "a": "r_paad_hist",
+  "b": "f_paad_tp53",
+  "n_shared": 168,
+  "V": 0.174,
+  "V_nocorr": 0.19
+ },
+ {
+  "a": "r_paad_hist",
+  "b": "d_paad_cdkn2a",
+  "n_shared": 175,
+  "V": 0.025,
+  "V_nocorr": 0.042
+ },
+ {
+  "a": "r_thca_braf",
+  "b": "f_thca_hist",
+  "n_shared": 384,
+  "V": 0.574,
+  "V_nocorr": 0.574
+ },
+ {
+  "a": "r_thca_braf",
+  "b": "f_thca_cna",
+  "n_shared": 372,
+  "V": 0.206,
+  "V_nocorr": 0.206
+ },
+ {
+  "a": "r_thca_braf",
+  "b": "m_thca_meth",
+  "n_shared": 388,
+  "V": 0.789,
+  "V_nocorr": 0.789
+ },
+ {
+  "a": "r_thca_braf",
+  "b": "m_thca_mrna",
+  "n_shared": 388,
+  "V": 0.965,
+  "V_nocorr": 0.965
+ }
+]

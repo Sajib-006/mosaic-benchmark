@@ -1,0 +1,334 @@
+{
+ "tasks_2a": 63,
+ "P2": {
+  "n_epigenetic": 13,
+  "n_other": 42,
+  "mean_share_epigenetic": 0.8928510403154533,
+  "mean_share_driver_expression": 0.9968069771240833,
+  "p_one_sided": 1.2781071256431831e-05,
+  "pass": true
+ },
+ "share_kept_mean": [
+  {
+   "row": "enet_concat",
+   "mode": "mask",
+   "cond": "drop_meth",
+   "mean": 0.8892758254572748,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "mask",
+   "cond": "drop_meth_mirna",
+   "mean": 0.877961145222562,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "mask",
+   "cond": "drop_mirna",
+   "mean": 0.9953206213905654,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "mask",
+   "cond": "drop_mrna",
+   "mean": 0.7836802433453846,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "refit",
+   "cond": "drop_meth",
+   "mean": 0.981344655813466,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "refit",
+   "cond": "drop_meth_mirna",
+   "mean": 0.9840120251325972,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "refit",
+   "cond": "drop_mirna",
+   "mean": 1.0008588986113214,
+   "count": 63
+  },
+  {
+   "row": "enet_concat",
+   "mode": "refit",
+   "cond": "drop_mrna",
+   "mean": 0.9408236843928605,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "mask",
+   "cond": "drop_meth",
+   "mean": 0.8608237036783492,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "mask",
+   "cond": "drop_meth_mirna",
+   "mean": 0.850096132336308,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "mask",
+   "cond": "drop_mirna",
+   "mean": 1.0031574330106956,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "mask",
+   "cond": "drop_mrna",
+   "mean": 0.7917458400856807,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "refit",
+   "cond": "drop_meth",
+   "mean": 0.9794431859650525,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "refit",
+   "cond": "drop_meth_mirna",
+   "mean": 0.9870007763795879,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "refit",
+   "cond": "drop_mirna",
+   "mean": 1.0066285792786118,
+   "count": 63
+  },
+  {
+   "row": "l2_concat",
+   "mode": "refit",
+   "cond": "drop_mrna",
+   "mean": 0.9507708660846778,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "drop",
+   "cond": "drop_meth",
+   "mean": 0.9773378160730636,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "drop",
+   "cond": "drop_meth_mirna",
+   "mean": 0.9922953768169657,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "drop",
+   "cond": "drop_mirna",
+   "mean": 1.00425870892231,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "drop",
+   "cond": "drop_mrna",
+   "mean": 0.9554177882519241,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "mask",
+   "cond": "drop_meth",
+   "mean": 0.92756568498097,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "mask",
+   "cond": "drop_meth_mirna",
+   "mean": 0.6520972089376148,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "mask",
+   "cond": "drop_mirna",
+   "mean": 0.9803750325378009,
+   "count": 63
+  },
+  {
+   "row": "late_equal",
+   "mode": "mask",
+   "cond": "drop_mrna",
+   "mean": 0.9138779023658484,
+   "count": 63
+  },
+  {
+   "row": "mrna_only_lr",
+   "mode": "drop",
+   "cond": "drop_meth",
+   "mean": 1.0,
+   "count": 63
+  },
+  {
+   "row": "mrna_only_lr",
+   "mode": "drop",
+   "cond": "drop_meth_mirna",
+   "mean": 1.0,
+   "count": 63
+  },
+  {
+   "row": "mrna_only_lr",
+   "mode": "drop",
+   "cond": "drop_mirna",
+   "mean": 1.0,
+   "count": 63
+  },
+  {
+   "row": "mrna_only_lr",
+   "mode": "drop",
+   "cond": "drop_mrna",
+   "mean": NaN,
+   "count": 0
+  },
+  {
+   "row": "xgboost",
+   "mode": "mask",
+   "cond": "drop_meth",
+   "mean": 0.7833066139041224,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "mask",
+   "cond": "drop_meth_mirna",
+   "mean": 0.7528401220323844,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "mask",
+   "cond": "drop_mirna",
+   "mean": 0.9770188782288788,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "mask",
+   "cond": "drop_mrna",
+   "mean": 0.6802387801471736,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "refit",
+   "cond": "drop_meth",
+   "mean": 0.96986118167225,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "refit",
+   "cond": "drop_meth_mirna",
+   "mean": 0.9703132693879396,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "refit",
+   "cond": "drop_mirna",
+   "mean": 0.9969730587499221,
+   "count": 63
+  },
+  {
+   "row": "xgboost",
+   "mode": "refit",
+   "cond": "drop_mrna",
+   "mean": 0.9330573031115195,
+   "count": 63
+  }
+ ],
+ "loses_most_when": {
+  "enet_concat": {
+   "cond": "drop_mrna",
+   "mean_share_kept": 0.7836802433453846
+  },
+  "l2_concat": {
+   "cond": "drop_mrna",
+   "mean_share_kept": 0.7917458400856807
+  },
+  "late_equal": {
+   "cond": "drop_mrna",
+   "mean_share_kept": 0.9554177882519241
+  },
+  "mrna_only_lr": {
+   "cond": "drop_meth",
+   "mean_share_kept": 1.0
+  },
+  "xgboost": {
+   "cond": "drop_mrna",
+   "mean_share_kept": 0.6802387801471736
+  }
+ },
+ "tasks_2b": 10,
+ "allpat": {
+  "enet_concat": {
+   "mean_ratio": 1.0066220693481682,
+   "lo": 0.9969328312856486,
+   "hi": 1.0171607985779882,
+   "helps": false,
+   "n_tasks": 10,
+   "tasks_ratio_gt1": 6
+  },
+  "l2_concat": {
+   "mean_ratio": 0.9980177967756954,
+   "lo": 0.993572025972508,
+   "hi": 1.0030887168549072,
+   "helps": false,
+   "n_tasks": 10,
+   "tasks_ratio_gt1": 5
+  },
+  "late_equal": {
+   "mean_ratio": 1.0055675065791756,
+   "lo": 0.9954302646685614,
+   "hi": 1.0160518397451754,
+   "helps": false,
+   "n_tasks": 10,
+   "tasks_ratio_gt1": 7
+  },
+  "mrna_only_lr": {
+   "mean_ratio": 1.0112328298055384,
+   "lo": 1.000587175584201,
+   "hi": 1.0240258735598686,
+   "helps": true,
+   "n_tasks": 10,
+   "tasks_ratio_gt1": 7
+  },
+  "xgboost": {
+   "mean_ratio": 1.007284667181832,
+   "lo": 0.9925275572322757,
+   "hi": 1.020328798608381,
+   "helps": false,
+   "n_tasks": 10,
+   "tasks_ratio_gt1": 7
+  }
+ },
+ "mrna_all_vs_le_cc": {
+  "mrna_all_mean_f1": 0.8025178082129599,
+  "le_cc_mean_f1": 0.8059678548139392
+ }
+}

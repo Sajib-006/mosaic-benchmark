@@ -1,0 +1,13 @@
+{
+  "host": "fal003",
+  "cpu": "x86_64",
+  "n_cpu": 64,
+  "python": "3.12.1",
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "xgboost": "3.2.0",
+  "device": "cuda",
+  "gpu": "NVIDIA A30",
+  "cuda_visible": "0",
+  "note": "shared server; these timings are for bookkeeping only, not for the paper"
+}
