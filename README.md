@@ -1,4 +1,4 @@
-# Gene expression alone matches multi-omic late fusion for cancer classification inside and outside TCGA
+# Gene expression models are statistically equivalent to multi-omic fusion for cancer classification across TCGA and external cohorts
 
 Code and result files for the paper. Version 1.0.
 
