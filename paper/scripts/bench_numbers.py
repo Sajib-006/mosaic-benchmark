@@ -302,6 +302,9 @@ rows11 = ['LE', 'late_stack', 'l2_concat', 'enet_concat', 'svm_rbf', 'xgboost', 
 NSIMPLE = len(SIMP); NDEEP = len(rows11) - NSIMPLE
 BUDGET, PERMS = 20, 10000   # plan constants: tuning budget per classifier and within-fold permutations (docs/PREREG_stats_v218.md)
 M.update(ClfWord=word(len(rows11), True), SimpleWord=word(NSIMPLE, True), DeepWord=word(NDEEP), Budget=BUDGET, Perms=f'{PERMS:,}', FoldsShort=10, GradeWord=word(int(M['GradeN'])))
+_mr = a3_[a3_.row == 'mrna_only_lr'].task.nunique()
+M.update(TaskTcga=int((a3_.task.unique() != 'rosmap').sum()), MrnaRowN=_mr, MrnaMissN=a3_.task.nunique() - _mr, MrnaExtraN=len(extra), OtherSimpleWord=word(NSIMPLE - 1),
+         BrcaMrnaOld=g(mt.loc['brca', 'mrna']), TbrcaMrnaOld=g(mt.loc['brca_tcga', 'mrna']))
 mdz = pd.read_csv(R / 'paper/numbers/method_designs.csv')
 M.update(DesignsWord=word(len(mdz), True), SafetyWord=word(int((mdz.rule_that_stopped_it == 'safety rule').sum()), True), BorrowWord=word(int((mdz['round'] == 'v211').sum()), True),
          OldSetsWord=word(int(re.search(r'(\d+) old sets', mdz.set_index('design').detail['ARB-LST']).group(1))), DffSetsWord=word(mdz.set_index('design').detail['DFF'].split(' more than')[0].count(' and ') + 1))

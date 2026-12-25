@@ -41,7 +41,7 @@ def fig1():
         ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle='round,pad=0.005,rounding_size=0.01', fc=fc, ec=ec, lw=0.6))
         ax.text(x + w / 2, y + h / 2, txt, ha='center', va='center', fontsize=fs, fontweight='bold' if bold else 'normal', linespacing=1.25)
     ax = fig.add_subplot(gs[0]); ax.axis('off'); ax.set_xlim(0, 1); ax.set_ylim(0, 1); letter(ax, 'a', 0, 1.0); title(ax, 'Tasks and cohorts')
-    ax.text(0.17, 0.93, 'TCGA tasks (training and test)', ha='center', fontweight='bold'); ax.text(0.72, 0.93, 'Cohorts outside TCGA (scored once)', ha='center', fontweight='bold')
+    ax.text(0.17, 0.93, 'TCGA and ROSMAP tasks (training and test)', ha='center', fontweight='bold'); ax.text(0.72, 0.93, 'Cohorts outside TCGA (scored once)', ha='center', fontweight='bold')
     box(ax, 0.01, 0.62, 0.32, 0.24, '42 benchmark tasks\n16 design, 11 held-out, 15 panel', '#dbe9f5', BLUE)
     box(ax, 0.01, 0.33, 0.32, 0.22, '23 new panel tasks\nclass map fixed before they were built', '#dbe9f5', BLUE)
     box(ax, 0.01, 0.04, 0.32, 0.22, '30 task sets rebuilt in TCGA\nsame labels as the 30 outside tasks', '#dbe9f5', BLUE)
