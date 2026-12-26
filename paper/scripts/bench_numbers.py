@@ -199,8 +199,8 @@ M.update(WinLeAll=int((A2.best_row == 'LE').sum()), HeldRows=int(A2[A2.group == 
 rg = pd.read_csv(R / 'paper/numbers/regret_tasks_with_deep_rows.csv').set_index('row')
 for k, r_ in dict(Enet='enet_concat', Mrna='mrna_only_lr', Le='LE', Stack='late_stack', Ltwo='l2_concat', Xgb='xgboost', Svm='svm_rbf', Cmgl='cmgl', Mmd='mmdynamics', Tab='tabpfnwide', Mog='mogonet').items(): M[f'Reg{k}'] = g(rg.loc[r_, 'mean_regret'])
 M.update(RegMrnaN=int(rg.loc['mrna_only_lr', 'n']), RegDeepN=int(rg.loc['LE', 'n']), RegFourN=int(rg.loc['mogonet', 'n']))
-dv = pd.read_csv(R / 'paper/numbers/deep_vs_best_simple.csv'); M.update(DeepPairs=len(dv), DeepWins=int((dv.ratio >= 1).sum()))
-for k, r_ in dict(Mmd='mmdynamics', Cmgl='cmgl', Mog='mogonet', Tab='tabpfnwide').items(): M[f'Med{k}'] = g(dv[dv.deep == r_].ratio.median())
+dv = pd.read_csv(R / 'paper/numbers/deep_vs_best_simple.csv'); M.update(DeepPairs=len(dv), DeepWins=int((dv.ratio >= 1).sum()), DeepBelow=int((dv.ratio < 1).sum()))
+for k, r_ in dict(Mmd='mmdynamics', Cmgl='cmgl', Mog='mogonet', Tab='tabpfnwide').items(): M[f'Med{k}'] = g(dv[(dv.deep == r_) & (dv.ratio < 1)].ratio.median())  # only comparisons below the best simple model
 dd_ = dv.set_index(['task', 'deep'])
 M.update(BrcaMmd=g(dd_.loc[('brca', 'mmdynamics'), 'deep_f1']), BrcaCmgl=g(dd_.loc[('brca', 'cmgl'), 'deep_f1']), BrcaTab=g(dd_.loc[('brca', 'tabpfnwide'), 'deep_f1']), BrcaBest=g(dd_.loc[('brca', 'cmgl'), 'best_simple_f1']),
          TbrcaCmgl=g(dd_.loc[('brca_tcga', 'cmgl'), 'deep_f1']), TbrcaBest=g(dd_.loc[('brca_tcga', 'cmgl'), 'best_simple_f1']), PradMmd=g(dd_.loc[('prad', 'mmdynamics'), 'deep_f1']), PradCmgl=g(dd_.loc[('prad', 'cmgl'), 'deep_f1']),

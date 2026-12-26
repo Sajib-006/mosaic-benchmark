@@ -98,7 +98,7 @@ def fig2():
         rows.append(((r.analysis.split(' (')[0] if 'S' in r.analysis[-5:] else r.analysis).replace('With v220 tasks', 'With the 10 earlier tasks'), r.ratio, r.ci90_low, r.ci90_high, BLUE))
     rows.append((f"Macro-F1 at least 0.65 (post hoc)", dv['outside_tie_f1_0.65_ratio'], dv['outside_tie_f1_0.65_lo'], dv['outside_tie_f1_0.65_hi'], BLUE))
     v = S['S7']['vs_INT']; rows.append(('Against the cross-validation pick', v['ratio'], *v['ci90_ratio'], BLUE))
-    h = S['S7']['vs_best_other_hindsight']; rows.append(('Best other row (hindsight)', h['ratio'], *h['ci90_ratio'], GREY))
+    h = S['S7']['vs_best_other_hindsight']; rows.append(('Best of four rows (hindsight)', h['ratio'], *h['ci90_ratio'], GREY))
     band(ax, False)
     for i, (n, r, lo, hi, c) in enumerate(rows[::-1]):
         ax.plot([lo, hi], [i, i], color=c, lw=1.2); ax.scatter(r, i, s=14, color=c, zorder=3, lw=0)
@@ -201,8 +201,9 @@ def fig5():
     for c in co:
         for flag, colr in [(False, '#b5b5b5'), (True, ORANGE)]:
             s = ml[(ml.cohort == c) & (ml.msi == flag)]; ax.scatter(s.mlh1_beta, s.mlh1_expr, s=7, marker=mk[c], color=colr, lw=0, alpha=0.8)
-    ax.scatter([], [], color=ORANGE, s=8, label='MSI'); ax.scatter([], [], color='#b5b5b5', s=8, label='other'); ax.legend(frameon=False, fontsize=6, loc='upper right'); ax.set_xlabel('MLH1 promoter methylation (beta)'); ax.set_ylabel('MLH1 mRNA (log2)')
-    ax.text(0.02, 0.03, ', '.join(f'{c.upper()}' for c in co), transform=ax.transAxes, fontsize=5.5)
+    ax.scatter([], [], color=ORANGE, s=8, label='MSI'); ax.scatter([], [], color='#b5b5b5', s=8, label='other'); ax.set_xlabel('MLH1 promoter methylation (beta)'); ax.set_ylabel('MLH1 mRNA (log2)')
+    for c in co: ax.scatter([], [], color='#555', s=8, marker=mk[c], lw=0, label=c.upper())
+    ax.set_ylim(2.6, 13.2); ax.legend(frameon=False, fontsize=6, loc='upper right', ncol=2, handletextpad=0.1, labelspacing=0.25, columnspacing=0.8)
     pos = [(0, slice(2, 4)), (0, slice(4, 6)), (1, slice(0, 2))]
     spec = [('meth_beta', 'mrna', 'MLH1 methylation (beta)', 'MLH1 mRNA (log2)', 'b', 'Methylation to mRNA', float(FN['rho_mr'].replace('$-$', '-'))), ('mrna', 'protein', 'MLH1 mRNA (log2)', 'MLH1 protein (log ratio)', 'c', 'mRNA to protein', float(FN['rho_rp'])), ('meth_beta', 'protein', 'MLH1 methylation (beta)', 'MLH1 protein (log ratio)', 'd', 'Methylation to protein', float(FN['rho_mp'].replace('$-$', '-')))]
     for (r, c), (xc, yc, xl, yl, nm, ttl, rho) in zip(pos, spec):

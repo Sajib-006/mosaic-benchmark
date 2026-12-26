@@ -1,4 +1,4 @@
-# Gene expression models are statistically equivalent to multi-omic fusion for cancer classification across TCGA and external cohorts
+# Gene expression models are statistically equivalent to multi-omic late fusion for cancer classification across TCGA and external cohorts
 
 Code and result files for the paper. Version 1.0.
 
