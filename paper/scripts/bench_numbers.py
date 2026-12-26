@@ -348,6 +348,30 @@ M.update(AucRatio=g(_ap['ratio']), AucLo=g(_ap['ci90_ratio'][0]), AucHi=g(_ap['c
          AucMrna=g(_A['mean_auroc_mrna']), AucLe=g(_A['mean_auroc_le']))
 assert M['MaskBenchN'] + M['VNew'] == M['MaskN'] and max(_plo, _phi) < 0.05
 print('plain SE one-sided p: low', _plo, 'high', _phi)
+# post hoc: the primary test read at a 3 percent margin (cohort-cluster TOST as in scripts/score_transfer_v222.py, and the plain standard error)
+_coh = np.array([J['S10'][t]['cohort'] for t in J['y']])
+def _cluster_p(delta):
+    mu = _y.mean(); V = 0.0
+    for c in np.unique(_coh):
+        i = _coh == c; V += (_y[i] - mu).sum() ** 2 / (1 - i.sum() / _n)
+    se, df = np.sqrt(V) / _n, len(np.unique(_coh)) - 1
+    return max(stats.t.sf((mu + delta) / se, df), stats.t.cdf((mu - delta) / se, df))
+assert abs(_cluster_p(_d) - J['primary']['p_tost']) < 1e-9
+_d3 = -np.log(0.97)
+_p3 = _cluster_p(_d3)
+_p3plain = max(stats.t.sf((_y.mean() + _d3) / _se, _n - 1), stats.t.cdf((_y.mean() - _d3) / _se, _n - 1))
+M.update(MargThreePct=3, MargThreeP=p2(_p3), MargThreePlainP=p2(_p3plain))
+print('3 percent margin p: cluster', _p3, 'plain', _p3plain)
+# mutation labels among the outside driver tasks (docs/transfer_v222/tasklist_v222.json)
+_TL = json.load(open(R / 'docs/transfer_v222/tasklist_v222.json'))['tasks']
+M['OutDrvMut'] = sum(t['class'] == 'driver' and t['kind'] == 'mut' for t in _TL)
+assert sum(t['class'] == 'driver' for t in _TL) == int(M['DrvN'])
+# settings tried by the two deep models with fewer than the full budget (scripts/run_deep_baselines_v193.py; CMGL warmup_knn_k candidates)
+_deep = (R / 'scripts/run_deep_baselines_v193.py').read_text()
+_nk = len(re.search(r'KS = \[([0-9, ]+)\]', _deep).group(1).split(','))
+_nadj = len(re.search(r'for a, k in itertools.product\(\[([0-9, ]+)\], KS\)', _deep).group(1).split(','))
+_ncm = len(re.search(r'k-nearest-neighbour search \(([0-9, ]+)\)', _deep).group(1).split(','))
+M.update(BudgetMogoWord=word(_nadj * _nk), BudgetCmglWord=word(_ncm))
 json.dump({'inner_cv_pick': M['VInner'], 'outside_p': M['VOutP'], 'rho_mr': M['RhoMR'], 'rho_rp': M['RhoRP'], 'rho_mp': M['RhoMP'], 'well_n': M['WellN'],
            'cohort_counts': pd.Series([S['S10'][t]['cohort'] for t in tasks]).value_counts().to_dict(), 'ten_n': int(M['TenN']), 'tier_n': int(M['TierN']), 'tier_coh': int(M['TierCoh']),
            'wd_tasks': int(M['TaskDes'])}, open(OUT / 'figure_numbers.json', 'w'), indent=1)
