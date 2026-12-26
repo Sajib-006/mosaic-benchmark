@@ -1,0 +1,125 @@
+{
+ "n_rows": 508,
+ "A1_pancan_subtype": {
+  "n": 501,
+  "table_rows_grp_cols_IDHmut_IDHwt": {
+   "G-CIMP-like": [
+    390,
+    0
+   ],
+   "CIMP-low": [
+    19,
+    92
+   ]
+  },
+  "G-CIMP-like_share_IDHmut": 1.0,
+  "CIMP-low_share_IDHwt": 0.8288288288288288,
+  "agreement": 0.9620758483033932,
+  "fisher_p": 4.4496893599715816e-82,
+  "odds": Infinity
+ },
+ "A1_ceccarelli_IDH_STATUS": {
+  "n": 505,
+  "table_rows_grp_cols_IDHmut_IDHwt": {
+   "G-CIMP-like": [
+    391,
+    0
+   ],
+   "CIMP-low": [
+    20,
+    94
+   ]
+  },
+  "G-CIMP-like_share_IDHmut": 1.0,
+  "CIMP-low_share_IDHwt": 0.8245614035087719,
+  "agreement": 0.9603960396039604,
+  "fisher_p": 8.416530021834973e-83,
+  "odds": Infinity
+ },
+ "A2_codel": {
+  "n_codel": 167,
+  "in_Gcimp_like": 165,
+  "share_in_Gcimp_like": 0.9880239520958084,
+  "codel_by_group": {
+   "G-CIMP-like": 165,
+   "CIMP-low": 2
+  }
+ },
+ "subtype_by_group": {
+  "LGG_IDHmut-codel": {
+   "CIMP-low": 2,
+   "G-CIMP-like": 165
+  },
+  "LGG_IDHmut-non-codel": {
+   "CIMP-low": 17,
+   "G-CIMP-like": 225
+  },
+  "LGG_IDHwt": {
+   "CIMP-low": 92,
+   "G-CIMP-like": 0
+  }
+ },
+ "A3": {
+  "n_mut": 409,
+  "IDHmut_all": {
+   "n_G3": 189,
+   "n_G2": 220,
+   "E2F_TARGETS": {
+    "G3_minus_G2": 0.2937329217700769,
+    "p": 4.657382302817866e-08
+   },
+   "G2M": {
+    "G3_minus_G2": 0.2715165320452525,
+    "p": 2.044129257969282e-08
+   },
+   "IMMUNE_SCORE": {
+    "G3_minus_G2": 0.1653039776196224,
+    "p": 0.037886629665644954
+   },
+   "IFNG_RESPONSE": {
+    "G3_minus_G2": 0.15445366966377344,
+    "p": 0.0061334817832371545
+   }
+  },
+  "IDHmut_noncodel": {
+   "n_G3": 115,
+   "n_G2": 127,
+   "E2F_TARGETS": {
+    "G3_minus_G2": 0.3155054288495378,
+    "p": 8.842355716843158e-05
+   },
+   "G2M": {
+    "G3_minus_G2": 0.29563167885092984,
+    "p": 3.8984603090903245e-05
+   },
+   "IMMUNE_SCORE": {
+    "G3_minus_G2": 0.21620392722514895,
+    "p": 0.051278956158615156
+   },
+   "IFNG_RESPONSE": {
+    "G3_minus_G2": 0.16032761966850392,
+    "p": 0.04367737221749449
+   }
+  },
+  "IDHwt": {
+   "n_G3": 72,
+   "n_G2": 20,
+   "E2F_TARGETS": {
+    "G3_minus_G2": 1.0323223831555555,
+    "p": 2.1539655654819697e-08
+   },
+   "G2M": {
+    "G3_minus_G2": 0.9497001397583333,
+    "p": 1.9308088200653176e-08
+   },
+   "IMMUNE_SCORE": {
+    "G3_minus_G2": 0.6481570471805556,
+    "p": 0.0018734653770008285
+   },
+   "IFNG_RESPONSE": {
+    "G3_minus_G2": 0.6006260078583333,
+    "p": 2.1809219872191787e-05
+   }
+  }
+ }
+}

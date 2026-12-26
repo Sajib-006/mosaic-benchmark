@@ -13,6 +13,7 @@ ledger entries. Plan and freeze commits are listed with dates in `GIT_LOG.txt`.
 | v211 | QAGG, Q-aggregation, 10 sets | Stopped by the safety rule (colorectal) | E01, E02, E03, E04, E05, E06, E07 | SCREEN_RESULT_v211.md | 438c8582f3a74fb0868b46e63e6c97542113fdee59ab1ee91445c65333a2c6c7 |
 | v211 | EBSEL, empirical Bayes selection, 10 sets | Stopped by the safety rule (colorectal) | E01, E02, E03, E04, E05, E06, E07 | SCREEN_RESULT_v211.md | 438c8582f3a74fb0868b46e63e6c97542113fdee59ab1ee91445c65333a2c6c7 |
 | v213 | DFF, driver-first gate, 10 sets | Dropped (rules K0a and K0c) | E10, E11 | PILOT_RESULT_v213_driverfirst.md | none |
+| v213 | Three early biology checks (glioma, CPTAC-3 endometrial, MSKCC prostate) | Glioma and endometrial checks passed. Prostate check failed: AUROC 0.90 (bar 0.95), ERG-high group 39.3% (bar 40 to 60%) | none | BIO_FINDINGS_v212.md | none |
 | v214 | BRM, biology-routed model choice, 15 tasks | Killed (K2, safety failed on 2 tasks) | none | RESULT_v214_biology_routing.md | none |
 | v215 | DoseSplit, copy-number labels, 7 of 10 tasks run | Stopped by the gain rule G1 | E12 | RESULT_v215_new_method.md | none |
 | Biology B1 | Six tests (B1a to B1f) | 4 passed (B1a to B1d), 2 failed (B1e near miss, B1f not testable) | E13 | RESULT_bio_v216.md | none |

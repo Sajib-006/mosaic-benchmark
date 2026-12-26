@@ -1,0 +1,27 @@
+{
+ "n_tumor_with_expr": 150,
+ "ERG_high_share_kmeans2": 0.3933333333333333,
+ "n_high": 59,
+ "centers": [
+  7.374188507142858,
+  10.477987261915255
+ ],
+ "skew": 0.5011767478668672,
+ "ERG_high_share_top_cut": 0.2866666666666667,
+ "ERG_FUSION_ACGH": {
+  "n": 150,
+  "n_pos": 35,
+  "AUC": 0.8968944099378882,
+  "p": 1.2825999475882931e-12,
+  "ERGhigh_calls_pos_share": 0.9428571428571428,
+  "ERGhigh_calls_neg_share": 0.22608695652173913
+ },
+ "ERG_FUSION_GEX": {
+  "n": 150,
+  "n_pos": 74,
+  "AUC": 1.0,
+  "p": 4.166551437036652e-26,
+  "ERGhigh_calls_pos_share": 0.7972972972972973,
+  "ERGhigh_calls_neg_share": 0.0
+ }
+}

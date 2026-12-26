@@ -156,7 +156,7 @@ tables with one row per patient.
 - Per-patient predictions for ROSMAP.
 - Per-patient predictions of the outside tests, the standard analyses and the
   readability test. Their scored files are in `docs/` and `figures/`.
-- Code for methods that were stopped by their own rules. Their plan and result
+- Most of the code for methods that were stopped by their own rules. Their plan and result
   files are in `docs/`.
 
 ## License

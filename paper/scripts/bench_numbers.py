@@ -200,7 +200,7 @@ rg = pd.read_csv(R / 'paper/numbers/regret_tasks_with_deep_rows.csv').set_index(
 for k, r_ in dict(Enet='enet_concat', Mrna='mrna_only_lr', Le='LE', Stack='late_stack', Ltwo='l2_concat', Xgb='xgboost', Svm='svm_rbf', Cmgl='cmgl', Mmd='mmdynamics', Tab='tabpfnwide', Mog='mogonet').items(): M[f'Reg{k}'] = g(rg.loc[r_, 'mean_regret'])
 M.update(RegMrnaN=int(rg.loc['mrna_only_lr', 'n']), RegDeepN=int(rg.loc['LE', 'n']), RegFourN=int(rg.loc['mogonet', 'n']))
 dv = pd.read_csv(R / 'paper/numbers/deep_vs_best_simple.csv'); M.update(DeepPairs=len(dv), DeepWins=int((dv.ratio >= 1).sum()), DeepBelow=int((dv.ratio < 1).sum()))
-for k, r_ in dict(Mmd='mmdynamics', Cmgl='cmgl', Mog='mogonet', Tab='tabpfnwide').items(): M[f'Med{k}'] = g(dv[(dv.deep == r_) & (dv.ratio < 1)].ratio.median())  # only comparisons below the best simple model
+for k, r_ in dict(Mmd='mmdynamics', Cmgl='cmgl', Mog='mogonet', Tab='tabpfnwide').items(): M[f'Med{k}'] = g(dv[dv.deep == r_].ratio.median())  # over all comparisons, as in the figure
 dd_ = dv.set_index(['task', 'deep'])
 M.update(BrcaMmd=g(dd_.loc[('brca', 'mmdynamics'), 'deep_f1']), BrcaCmgl=g(dd_.loc[('brca', 'cmgl'), 'deep_f1']), BrcaTab=g(dd_.loc[('brca', 'tabpfnwide'), 'deep_f1']), BrcaBest=g(dd_.loc[('brca', 'cmgl'), 'best_simple_f1']),
          TbrcaCmgl=g(dd_.loc[('brca_tcga', 'cmgl'), 'deep_f1']), TbrcaBest=g(dd_.loc[('brca_tcga', 'cmgl'), 'best_simple_f1']), PradMmd=g(dd_.loc[('prad', 'mmdynamics'), 'deep_f1']), PradCmgl=g(dd_.loc[('prad', 'cmgl'), 'deep_f1']),
@@ -361,6 +361,15 @@ _d3 = -np.log(0.97)
 _p3 = _cluster_p(_d3)
 _p3plain = max(stats.t.sf((_y.mean() + _d3) / _se, _n - 1), stats.t.cdf((_y.mean() - _d3) / _se, _n - 1))
 M.update(MargThreePct=3, MargThreeP=p2(_p3), MargThreePlainP=p2(_p3plain))
+# post hoc: mRNA-only against elastic net on all three omics, same outside tasks and cohort-cluster test
+_en = tost([np.log(max(J['S10'][t]['f1']['mrna_only_lr'], 0.01) / max(J['S10'][t]['f1']['enet_concat'], 0.01)) for t in J['y']], _coh)
+M.update(OutEnRatio=g(_en['ratio']), OutEnLo=g(_en['lo']), OutEnHi=g(_en['hi']), OutEnP=p2(_en['p']))
+assert _en['p'] < 0.05 and _en['hi'] < 1
+# first round of biology checks (scripts/bioval_*_v213.py), bars as listed in Methods
+_bv = R / 'artifacts/bench_v213/bioval'; _bl, _bm, _bp = [json.load(open(_bv / f'{n}_check.json')) for n in ('lgg_idh', 'ucec_cptac_msi', 'prad_msk_erg')]
+M.update(FirstLggWt=g(100 * _bl['A1_pancan_subtype']['CIMP-low_share_IDHwt'], 0), FirstLggMut=g(100 * _bl['A1_pancan_subtype']['G-CIMP-like_share_IDHmut'], 0), FirstLggCodel=g(100 * _bl['A2_codel']['share_in_Gcimp_like'], 0),
+         FirstMsiShare=g(100 * _bm['share_beta_gt_0.3']['MSI'], 0), FirstMssShare=g(100 * _bm['share_beta_gt_0.3']['other'], 0),
+         FirstErgAuc=g(_bp['ERG_FUSION_ACGH']['AUC'], 2), FirstErgHigh=g(100 * _bp['ERG_high_share_kmeans2'], 1), FoldsKidney=int(A2.set_index('task').loc['kipan', 'n_folds']))
 print('3 percent margin p: cluster', _p3, 'plain', _p3plain)
 # mutation labels among the outside driver tasks (docs/transfer_v222/tasklist_v222.json)
 _TL = json.load(open(R / 'docs/transfer_v222/tasklist_v222.json'))['tasks']

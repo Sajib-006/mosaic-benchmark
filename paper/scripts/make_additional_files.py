@@ -17,6 +17,9 @@ glog = (Z / 'GIT_LOG.txt').read_text().splitlines()
 def pilot(ver, test, rules, ids, extra=''):
     h = (R / f'docs/FREEZE_{ver}_pilot.hash').read_text().split()[0]; c = next(l.split()[0] for l in glog if f'{ver} pilot result' in l)
     return [ver, test, f'Stopped by its rules ({rules}){extra}', ids, f'RESULT_{ver}_pilot.md', f'freeze sha256 {h}; result commit {c}']
+rows = [x for x in rows if x[0] not in ('v225', 'v227') and not x[1].startswith('Three early biology')]   # added below, also when the ledger already has them
+i = next(k for k, x in enumerate(rows) if x[0] == 'v213') + 1
+rows.insert(i, ['v213', 'Three early biology checks (glioma, CPTAC-3 endometrial, MSKCC prostate)', 'Glioma and endometrial checks passed. Prostate check failed: AUROC 0.90 (bar 0.95), ERG-high group 39.3% (bar 40 to 60%)', 'none', 'BIO_FINDINGS_v212.md', 'none'])
 i = next(k for k, x in enumerate(rows) if x[0] == 'v223') + 1
 rows[i:i] = [pilot('v225', 'Pilot of a protein layer test in CPTAC cohorts, 48 tasks', 'K1, K2, K4', 'E73, E74, E75, E76', ', main test not run, no claim'),
              pilot('v227', 'Pilot of the planted-signal test, 8 labels', 'K1, K2', 'E88, E89, E90, E91, E92', ', design changed before the main test (v228), no claim')]
